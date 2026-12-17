@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="530" viewBox="0 0 1088 530" role="img" aria-labelledby="title desc">
+<title id="title">DataAgent-OPD test results</title>
+<desc id="desc">R2 accuracy on 82 common tasks. T0 63/82, B0 22/82, B1 30/82, A1 4/82, A2 37/82. Correct answers on 79 tasks shared across both rounds. B0 21 to 21, B1 31 to 30, A1 25 to 4, A2 31 to 36.</desc>
+<rect x="1" y="1" width="1086" height="528" rx="18" fill="#FFFFFF" stroke="#D1DDE6" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="14" y="374" width="1060" height="58" rx="9" fill="#E9F7F3"/>
+<text x="30" y="47" font-size="29" fill="#162E43" font-weight="bold" text-anchor="start">R2 test accuracy</text>
+<text x="601" y="47" font-size="29" fill="#162E43" font-weight="bold" text-anchor="start">Correct answers by round</text>
+<text x="30" y="79" font-size="19" fill="#496176" font-weight="normal" text-anchor="start">82 of 85 tasks valid for all five models</text>
+<text x="601" y="79" font-size="19" fill="#496176" font-weight="normal" text-anchor="start">79 of 85 tasks paired across all four students</text>
+<text x="30" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="start">Model</text>
+<text x="455" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="end">Correct</text>
+<text x="551" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="end">Accuracy</text>
+<text x="615" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="middle">R1</text>
+<text x="678" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="middle">R2</text>
+<text x="747" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="middle">Gains</text>
+<text x="816" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="middle">Losses</text>
+<text x="916" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="end">Δ pp</text>
+<text x="1058" y="120" font-size="17" fill="#496176" font-weight="bold" text-anchor="end">95% CI</text>
+<path d="M28 134 L1060 134" stroke="#DCE5EC" stroke-width="1.4"/>
+<path d="M28 193 L1060 193" stroke="#DCE5EC" stroke-width="1.4"/>
+<path d="M575 26 L575 432" stroke="#DCE5EC" stroke-width="1.4"/>
+<text x="30" y="170" font-size="20" fill="#162E43" font-weight="bold" text-anchor="start">T0</text>
+<text x="76" y="170" font-size="20" fill="#162E43" font-weight="normal" text-anchor="start">Teacher (9B)</text>
+<rect x="236" y="156" width="143.00" height="14" rx="3" fill="#E6EDF2"/>
+<rect x="236" y="156" width="109.87" height="14" rx="3" fill="#24435C"/>
+<text x="455" y="170" font-size="20" fill="#162E43" font-weight="normal" text-anchor="end">63/82</text>
+<text x="551" y="170" font-size="21" fill="#162E43" font-weight="bold" text-anchor="end">76.8%</text>
+<text x="601" y="170" font-size="19" fill="#496176" font-weight="normal" text-anchor="start">Teacher evaluated in R2 only</text>
+<text x="30" y="230" font-size="20" fill="#162E43" font-weight="bold" text-anchor="start">B0</text>
+<text x="76" y="230" font-size="20" fill="#162E43" font-weight="normal" text-anchor="start">Base (2B)</text>
+<rect x="236" y="216" width="143.00" height="14" rx="3" fill="#E6EDF2"/>
+<rect x="236" y="216" width="38.37" height="14" rx="3" fill="#708CA5"/>
+<text x="455" y="230" font-size="20" fill="#162E43" font-weight="normal" text-anchor="end">22/82</text>
+<text x="551" y="230" font-size="21" fill="#162E43" font-weight="bold" text-anchor="end">26.8%</text>
+<text x="615" y="230" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">21</text>
+<text x="678" y="230" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">21</text>
+<text x="747" y="230" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">0</text>
+<text x="816" y="230" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">0</text>
+<path d="M638 223 h16 m-5 -5 l5 5 -5 5" fill="none" stroke="#72879A" stroke-width="1.8"/>
+<text x="916" y="230" font-size="21" fill="#162E43" font-weight="bold" text-anchor="end">0.0</text>
+<text x="1058" y="230" font-size="18" fill="#162E43" font-weight="normal" text-anchor="end">[0.0, 0.0]</text>
+<text x="30" y="290" font-size="20" fill="#162E43" font-weight="bold" text-anchor="start">B1</text>
+<text x="76" y="290" font-size="20" fill="#162E43" font-weight="normal" text-anchor="start">Offline SFT</text>
+<rect x="236" y="276" width="143.00" height="14" rx="3" fill="#E6EDF2"/>
+<rect x="236" y="276" width="52.32" height="14" rx="3" fill="#708CA5"/>
+<text x="455" y="290" font-size="20" fill="#162E43" font-weight="normal" text-anchor="end">30/82</text>
+<text x="551" y="290" font-size="21" fill="#162E43" font-weight="bold" text-anchor="end">36.6%</text>
+<text x="615" y="290" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">31</text>
+<text x="678" y="290" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">30</text>
+<text x="747" y="290" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">8</text>
+<text x="816" y="290" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">9</text>
+<path d="M638 283 h16 m-5 -5 l5 5 -5 5" fill="none" stroke="#72879A" stroke-width="1.8"/>
+<text x="916" y="290" font-size="21" fill="#162E43" font-weight="bold" text-anchor="end">−1.3</text>
+<text x="1058" y="290" font-size="18" fill="#162E43" font-weight="normal" text-anchor="end">[−11.6, +7.7]</text>
+<text x="30" y="350" font-size="20" fill="#162E43" font-weight="bold" text-anchor="start">A1</text>
+<text x="76" y="350" font-size="20" fill="#162E43" font-weight="normal" text-anchor="start">First-turn OPD</text>
+<rect x="236" y="336" width="143.00" height="14" rx="3" fill="#E6EDF2"/>
+<rect x="236" y="336" width="6.98" height="14" rx="3" fill="#708CA5"/>
+<text x="455" y="350" font-size="20" fill="#162E43" font-weight="normal" text-anchor="end">4/82</text>
+<text x="551" y="350" font-size="21" fill="#162E43" font-weight="bold" text-anchor="end">4.9%</text>
+<text x="615" y="350" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">25</text>
+<text x="678" y="350" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">4</text>
+<text x="747" y="350" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">0</text>
+<text x="816" y="350" font-size="20" fill="#162E43" font-weight="normal" text-anchor="middle">21</text>
+<path d="M638 343 h16 m-5 -5 l5 5 -5 5" fill="none" stroke="#72879A" stroke-width="1.8"/>
+<text x="916" y="350" font-size="21" fill="#A33B19" font-weight="bold" text-anchor="end">−26.6</text>
+<text x="1058" y="350" font-size="18" fill="#162E43" font-weight="normal" text-anchor="end">[−37.0, −15.8]</text>
+<text x="30" y="410" font-size="20" fill="#006858" font-weight="bold" text-anchor="start">A2</text>
+<text x="76" y="410" font-size="20" fill="#006858" font-weight="bold" text-anchor="start">Multi-turn OPD</text>
+<rect x="236" y="396" width="143.00" height="14" rx="3" fill="#CBE7E0"/>
+<rect x="236" y="396" width="64.52" height="14" rx="3" fill="#006858"/>
+<text x="455" y="410" font-size="20" fill="#006858" font-weight="normal" text-anchor="end">37/82</text>
+<text x="551" y="410" font-size="21" fill="#006858" font-weight="bold" text-anchor="end">45.1%</text>
+<text x="615" y="410" font-size="20" fill="#006858" font-weight="normal" text-anchor="middle">31</text>
+<text x="678" y="410" font-size="20" fill="#006858" font-weight="normal" text-anchor="middle">36</text>
+<text x="747" y="410" font-size="20" fill="#006858" font-weight="normal" text-anchor="middle">8</text>
+<text x="816" y="410" font-size="20" fill="#006858" font-weight="normal" text-anchor="middle">3</text>
+<path d="M638 403 h16 m-5 -5 l5 5 -5 5" fill="none" stroke="#72879A" stroke-width="1.8"/>
+<text x="916" y="410" font-size="21" fill="#006858" font-weight="bold" text-anchor="end">+6.3</text>
+<text x="1058" y="410" font-size="18" fill="#006858" font-weight="normal" text-anchor="end">[−3.5, +15.2]</text>
+<text x="30" y="470" font-size="19" fill="#162E43" font-weight="bold" text-anchor="start">R2 on 82 tasks</text>
+<text x="200" y="470" font-size="19" fill="#162E43" font-weight="normal" text-anchor="start">Multi-turn OPD vs. offline SFT +8.5 pp (95% CI −1.3 to +20.0 pp). The interval includes zero.</text>
+<text x="30" y="504" font-size="17" fill="#496176" font-weight="normal" text-anchor="start">pp = percentage points     •     5,000 paired bootstrap draws by source cluster     •     One training seed</text>
+</g>
+</svg>

@@ -1,0 +1,61 @@
+{
+ "n": 720,
+ "groups": {
+  "B1": {
+   "group": "B1",
+   "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+   "step": 244,
+   "cursor": 720,
+   "consumed": 481,
+   "pending": [],
+   "slot": 0,
+   "path": "/opt/dataagent-opd/r2/r2_20261216T031400Z/checkpoints/B1/0/state.pt",
+   "parent": false,
+   "sha256": "9a646a696e8712adf4fd6a939df488050a5c7abbff87d2662e4be19521ced24c",
+   "bytes": 22582327070,
+   "seconds": 62.0479052066803,
+   "at": 1797489928.5916147,
+   "phase": "boundary"
+  },
+  "A1": {
+   "group": "A1",
+   "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+   "step": 359,
+   "cursor": 720,
+   "consumed": 715,
+   "pending": [],
+   "slot": 0,
+   "path": "/opt/dataagent-opd/r2/r2_20261216T031400Z/checkpoints/A1/0/state.pt",
+   "parent": false,
+   "sha256": "dbd53b8bc701b2a87eb6ea14cf1f5c58708048d25122d740932fedba62d07380",
+   "bytes": 22582327070,
+   "seconds": 60.02858257293701,
+   "at": 1797490647.8984416,
+   "phase": "boundary"
+  },
+  "A2": {
+   "group": "A2",
+   "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+   "step": 355,
+   "cursor": 720,
+   "consumed": 710,
+   "pending": [],
+   "slot": 2,
+   "path": "/opt/dataagent-opd/r2/r2_20261216T031400Z/checkpoints/A2/2/state.pt",
+   "parent": false,
+   "sha256": "d219f46778ebc5ce09582cc0509eee2cf62145e09b43b2a68df8e2f1e88f6892",
+   "bytes": 22582327070,
+   "seconds": 47.340569734573364,
+   "at": 1797491677.4921417,
+   "phase": "boundary"
+  }
+ },
+ "hashes": {
+  "B0": "5d8ee78c163e0188d55e4a8f9b6b74a41d5963509f57ac771afd57f94c10197e",
+  "B1": "c89e7940395df041ed3530a7f7fb887c6ab7a4edb0a0940699e08e6d8042b150",
+  "A1": "17e3778ebc2be240be356c8e0e2e1d536fccec7ba86c0b50b264d07e9334a0a8",
+  "A2": "34fc7d2d4d0810afd9d78bf171e9070d0f75624cbd633731fbdfb355e8403036"
+ },
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "at": 1797491716.3947034
+}

@@ -1,0 +1,27 @@
+{
+ "group": "A1",
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "old_plan": "ec61cc3b6e9a2251b6e4e65e023a72aef267b3a78f554798b705c7b8c36010ef",
+ "old": "p3_1797356122",
+ "entry": {
+  "group": "A1",
+  "step": 31,
+  "cursor": 64,
+  "consumed": 61,
+  "parent": true,
+  "path": "checkpoints/formal_p3_1797356122/A1/state.pt",
+  "sha256": "33f45335ab94fca3dd59073221fe7cd3bf6494785b6e76100e497b34f9d75252",
+  "plan": "ec61cc3b6e9a2251b6e4e65e023a72aef267b3a78f554798b705c7b8c36010ef",
+  "pending": []
+ },
+ "parent_report_sha": "e527749231046095ed7857d68451068b962cdd9bf6fc512dd3fd5a3e1f1366ec",
+ "allowed_changes": [
+  "run, storage, parent import, absolute budget",
+  "candidate order extended, stages and timing gates",
+  "B1 independent frozen replica pair and sorted disk replay",
+  "sandbox generic dependencies prewarmed and failure diagnostics",
+  "atomic rolling snapshots",
+  "cross-round and diagnostic analysis"
+ ],
+ "validated": true
+}

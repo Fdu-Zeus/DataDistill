@@ -1,0 +1,3 @@
+{"at": 1797491731.4666533, "event": "launch", "pid": 3295109, "student_lock": {"n": 720, "sha256": "ec827e11a4f0a6afca7bec28051cdec6e82a635fca85169a17a11f9385d86f4d", "phase": "start_eval", "at": 1797491730.1249626}, "release_samples": [{"at": 1797491724.1211863, "used_mib": {"1": 0, "2": 0, "6": 0, "7": 0}, "released": true}, {"at": 1797491731.4574883, "used_mib": {"1": 0, "2": 0, "6": 0, "7": 0}, "released": true}], "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567", "supplement": "d8921c48723364cf7234e681ee5ef46f9cff47005d33bcc59720607f00bf0c4e"}
+{"at": 1797492684.0658789, "event": "cumulative_40h", "remaining_s": 24155.934121131897}
+{"at": 1797500164.3955443, "event": "completed", "reason": "done", "child_returncode": 0}

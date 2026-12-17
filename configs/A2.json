@@ -1,0 +1,8 @@
+{
+  "group": "A2",
+  "seed": 42,
+  "model": "Qwen/Qwen3.5-2B",
+  "base": "ec61cc3b6e9a2251b6e4e65e023a72aef267b3a78f554798b705c7b8c36010ef",
+  "training": true,
+  "supervision": "all student turns reverse KL"
+}

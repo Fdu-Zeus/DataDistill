@@ -1,0 +1,9 @@
+{"at": 1797391834.955396, "event": "launch", "job": 1, "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567", "pid": 1863022}
+{"at": 1797398483.6482782, "event": "control_exit", "job": 1, "exit_code": 124, "reason": "SIGTERM"}
+{"at": 1797398494.3257759, "event": "launch", "job": 2, "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567", "pid": 1866474}
+{"at": 1797401566.2534337, "event": "log_signal", "file": "train_A1.log", "signal": "worker", "hits": 1}
+{"at": 1797416870.8957634, "event": "log_signal", "file": "demo1.log", "signal": "worker", "hits": 1}
+{"at": 1797453233.8169947, "event": "log_signal", "file": "demo6.log", "signal": "worker", "hits": 1}
+{"at": 1797479736.1519828, "event": "log_signal", "file": "demo1.log", "signal": "worker", "hits": 1}
+{"at": 1797492670.30516, "event": "cumulative_40h", "remaining_s": 24169.694839954376}
+{"at": 1797510881.7460334, "event": "control_exit", "job": 2, "exit_code": 0, "reason": "control_exit"}

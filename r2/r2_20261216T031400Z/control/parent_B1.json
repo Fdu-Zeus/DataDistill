@@ -1,0 +1,110 @@
+{
+  "group": "B1",
+  "old": "p3_1797356122",
+  "path": "checkpoints/formal_p3_1797356122/B1/state.pt",
+  "sha256": "6e0681fc410254f0c1e5c30400c935a6fd52966ed572c6f8021ec56c06ccd498",
+  "mtime_ns": 1797364858207249307,
+  "bytes": 22582339614,
+  "parent_plan": "ec61cc3b6e9a2251b6e4e65e023a72aef267b3a78f554798b705c7b8c36010ef",
+  "training": {
+    "run": "p3_1797356122",
+    "group": "B1",
+    "plan": "ec61cc3b6e9a2251b6e4e65e023a72aef267b3a78f554798b705c7b8c36010ef",
+    "candidates": 64,
+    "rollouts": 64,
+    "exposures": 39,
+    "env_failures": 7,
+    "teacher_before": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+    "teacher_after": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+    "student_before": "5d8ee78c163e0188d55e4a8f9b6b74a41d5963509f57ac771afd57f94c10197e",
+    "student_after": "ccb6913b46f540d374039989ee5267afb430f6b09dbb8929b62e95eee8c98ad3",
+    "student_generated_tokens": 0,
+    "teacher_generated_tokens": 38812,
+    "teacher_scoring_tokens": 0,
+    "teacher_context_tokens": 0,
+    "loss_tokens": 14645,
+    "steps": 20,
+    "wall_s": 8709.779143571854,
+    "gpu_hours_upper": 19.355064763493008,
+    "cpu_s": 60.627069,
+    "cpu_samples": 64,
+    "tool_seconds": 12.027188569307327,
+    "rollout_seconds": 8031.458793722093,
+    "update_seconds": 101.21762830391526,
+    "mean_token_loss": 0.26037934047750905,
+    "checkpoint": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/B1/state.pt",
+    "export": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/B1/model",
+    "steps_sha": "00a3b9a68b4fa461beff3eb92cb635ba41e890a076e0e84df13521d6345778c4",
+    "episodes_sha": "7afa42280272817d5190cd347d596743fa222c58f14278bddb0245155f84d6fd",
+    "peak_mib": [
+      10633.6,
+      9621.2,
+      9584.2,
+      9700.0,
+      5141.6,
+      5238.9,
+      5271.3,
+      5302.9
+    ],
+    "reserved_mib": [
+      15586.0,
+      12774.0,
+      12664.0,
+      9702.0,
+      5154.0,
+      5256.0,
+      5320.0,
+      5352.0
+    ],
+    "host_max_rss_mib": 20874.33203125
+  },
+  "step": 20,
+  "consumed": 39,
+  "cursor": 64,
+  "tail_batch": 1,
+  "pending": 0,
+  "settings_verified": true,
+  "bf16": "ccb6913b46f540d374039989ee5267afb430f6b09dbb8929b62e95eee8c98ad3",
+  "master": "04278f828d5f07ea5725620f526dbbb64da88e18ea1c5399443f5fac92dd0db6",
+  "moments": "da3a08918b264d329cb08540e55c2c98845040f91395fc6f12726d5981c8a150",
+  "export": {
+    "model.safetensors": "35f944e7e025a3df73b66abbd8e8e59ea71e3930fcbc266ad7eb499b2a67055a"
+  },
+  "optimizer_devices": {
+    "cuda:3": 6102712324,
+    "cuda:4": 4043477084,
+    "cuda:5": 4119990264,
+    "cuda:6": 4145450816,
+    "cuda:7": 4170271848,
+    "cpu": 5184
+  },
+  "rng_cuda": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+  ],
+  "scheduler": {
+    "base_lrs": [
+      2e-06
+    ],
+    "last_epoch": 20,
+    "_step_count": 21,
+    "_is_initial": false,
+    "_get_lr_called_within_step": false,
+    "_last_lr": [
+      2e-06
+    ],
+    "lr_lambdas": [
+      null
+    ]
+  },
+  "lr": 2e-06,
+  "names_count": 320,
+  "seconds": 387.1196153499186,
+  "torch": "2.8.0+cu128"
+}

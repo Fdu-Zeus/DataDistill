@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "plan.json": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+    "analysis/training.json": "94cc5c0ead39b17fd8cb193fb97c7669594fcc125a73307f004b6e30b77533aa",
+    "final_lock.json": "ec827e11a4f0a6afca7bec28051cdec6e82a635fca85169a17a11f9385d86f4d",
+    "manifests/r2_data_audit.json": "f99e3b549f29e452fca0d7f393cf0fabcb7b69f3137319d42335039ebd56f485",
+    "manifests/candidates.json": "a2843cebc5160688f25a00518f827bfad39b74a868a041017c889f00f95dd6a3",
+    "analysis/train_tasks.csv": "5114f7a5a2e6580f39cc7f070e7c1aeead9642427eb5b45418bd2057bb2c6610",
+    "analysis/train_steps.csv": "4ba01b94853b44991017fc078f2485754d5421e1b678f38dfaa2abdc313372f8",
+    "results.json": "aabef826a99771511b1a6b8d9320933a4452f0bc5e10136068044764007755eb",
+    "t0/plan.json": "d8921c48723364cf7234e681ee5ef46f9cff47005d33bcc59720607f00bf0c4e",
+    "t0/analysis/results.json": "983992def9e9de02780ca81f255ef2be658e52049dfc760f605acf13d3e6fd8c"
+  },
+  "report_sha256": "83e56cbcb7bca3b47b1ac4cdb8c16f47cb2194a35239f1c7d23117b9625acf12",
+  "script_sha256": "83ef7c7aaad5b431201cc355f45171df7f6f33a7f82e07a6389279a75ebec3bb",
+  "round_csv_sha256": "1a8d8b26238d7db8930e1c30b39e5fc3e18530acd4a6e28d675ec93e120f7dc4"
+}

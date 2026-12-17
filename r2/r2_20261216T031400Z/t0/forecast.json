@@ -1,0 +1,32 @@
+{
+ "at": 1797500131.3650675,
+ "split": "dev",
+ "done": 38,
+ "remaining_s": 0.0,
+ "mean_s": 151.98533516288128,
+ "speedup": 1.8924072592448322,
+ "students": {
+  "B0": {
+   "positions": 123,
+   "wall_sum": 6850.002703521401,
+   "estimated_seconds": 0.0
+  },
+  "B1": {
+   "positions": 34,
+   "wall_sum": 1117.2051926478744,
+   "estimated_seconds": 3012.605850181125
+  },
+  "A1": {
+   "positions": 0,
+   "wall_sum": 0,
+   "estimated_seconds": 2321.707849673927
+  },
+  "A2": {
+   "positions": 0,
+   "wall_sum": 0,
+   "estimated_seconds": 2980.783577993512
+  }
+ },
+ "students_left_s": 8315.097277848563,
+ "critical_finish_bj": "2026-12-17T19:54:06+08:00"
+}

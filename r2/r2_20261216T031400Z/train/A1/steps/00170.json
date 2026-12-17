@@ -1,0 +1,52 @@
+{
+ "group": "A1",
+ "optimizer_step": 170,
+ "policy_step": 169,
+ "loss": 0.04414241115857915,
+ "loss_tokens": 123,
+ "grad_norm": 3.4053212897498297,
+ "learning_rate": 2e-06,
+ "gradient_tensors": 320,
+ "batch": 2,
+ "ids": [
+  "0030_890_30890976_qa_4",
+  "0021_145_21145195_qa_3"
+ ],
+ "sequence_tokens": 6769,
+ "student_generated_tokens": 933,
+ "teacher_context_tokens": 6769,
+ "teacher_scoring_tokens": 123,
+ "update_seconds": 9.751585591584444,
+ "peak_mib": [
+  12699.2,
+  9632.2,
+  9592.3,
+  7760.0,
+  5141.6,
+  5238.9,
+  5271.3,
+  5302.9
+ ],
+ "reserved_mib": [
+  15078.0,
+  11644.0,
+  11630.0,
+  8732.0,
+  5142.0,
+  5256.0,
+  5320.0,
+  5304.0
+ ],
+ "host_max_rss_mib": 23456.89453125,
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "run": "r2_20261216T031400Z",
+ "indices": [
+  340,
+  341
+ ],
+ "stage": 448,
+ "before_step": 169,
+ "tail": false,
+ "fp32_changed": null,
+ "at": 1797440348.7705
+}

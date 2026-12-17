@@ -1,0 +1,146 @@
+[
+  {
+    "rank": 0,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 20.967207849025726,
+    "16777216_bytes_median_ms": 15.89185744524002,
+    "peak": 26740224,
+    "result": "PASS"
+  },
+  {
+    "rank": 1,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 20.96835896372795,
+    "16777216_bytes_median_ms": 15.854481607675552,
+    "peak": 26740224,
+    "result": "PASS"
+  },
+  {
+    "rank": 2,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 16.21115207672119,
+    "16777216_bytes_median_ms": 8.08987021446228,
+    "peak": 26740224,
+    "result": "PASS"
+  },
+  {
+    "rank": 3,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 11.661283671855927,
+    "16777216_bytes_median_ms": 8.92772525548935,
+    "peak": 26740224,
+    "result": "PASS"
+  },
+  {
+    "rank": 4,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 20.71969211101532,
+    "16777216_bytes_median_ms": 12.858960777521133,
+    "peak": 26740224,
+    "result": "PASS"
+  },
+  {
+    "rank": 5,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 20.943745970726013,
+    "16777216_bytes_median_ms": 12.001339346170425,
+    "peak": 26740224,
+    "result": "PASS"
+  },
+  {
+    "rank": 6,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 16.42664521932602,
+    "16777216_bytes_median_ms": 11.602185666561127,
+    "peak": 26740224,
+    "result": "PASS"
+  },
+  {
+    "rank": 7,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "free": 21038628864,
+    "total": 21474836480,
+    "torch": "2.4.0",
+    "cuda": "12.4",
+    "nccl": [
+      2,
+      20,
+      5
+    ],
+    "bf16": true,
+    "2_bytes_median_ms": 16.21105521917343,
+    "16777216_bytes_median_ms": 11.705975979566574,
+    "peak": 26740224,
+    "result": "PASS"
+  }
+]

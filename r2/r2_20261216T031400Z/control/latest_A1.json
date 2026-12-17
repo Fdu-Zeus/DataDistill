@@ -1,0 +1,16 @@
+{
+ "group": "A1",
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "step": 359,
+ "cursor": 720,
+ "consumed": 715,
+ "pending": [],
+ "slot": 0,
+ "path": "/opt/dataagent-opd/r2/r2_20261216T031400Z/checkpoints/A1/0/state.pt",
+ "parent": false,
+ "sha256": "dbd53b8bc701b2a87eb6ea14cf1f5c58708048d25122d740932fedba62d07380",
+ "bytes": 22582327070,
+ "seconds": 60.02858257293701,
+ "at": 1797490647.8984416,
+ "phase": "boundary"
+}

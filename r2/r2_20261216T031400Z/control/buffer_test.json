@@ -1,0 +1,11 @@
+{
+ "at": 1797392578.9828737,
+ "duration": 55.186012983322144,
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "master": "04278f828d5f07ea5725620f526dbbb64da88e18ea1c5399443f5fac92dd0db6",
+ "checkpoint": "6e0681fc410254f0c1e5c30400c935a6fd52966ed572c6f8021ec56c06ccd498",
+ "step": 20,
+ "consumed": 39,
+ "tensors": 320,
+ "cpu_only": true
+}

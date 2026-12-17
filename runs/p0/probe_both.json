@@ -1,0 +1,91 @@
+{
+  "torch": "2.8.0+cu128",
+  "transformers": "5.8.1",
+  "cuda": "12.8",
+  "models": {
+    "2B": {
+      "counts": {
+        "language": 1881825088,
+        "vision": 331416576,
+        "mtp": 60828160
+      },
+      "tokenizer_size": 248077,
+      "pad": 248044,
+      "im_end": 248046,
+      "template_sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "default_matches_disabled": true,
+      "probe_context_tokens": 326,
+      "input_ids_sha256": "c6c6ec6d3fdeb8e8d9e5b588dbc3294c5f121ad454dd8947e3e3034833465d89",
+      "loaded": 1881825088,
+      "by_device": {
+        "cuda:0": 1881825088
+      },
+      "trainable": 1881825088,
+      "eos_config": 248044,
+      "language_vocab": 248320,
+      "load_seconds": 50.210933558642864,
+      "missing": 0,
+      "unexpected": 0,
+      "mismatched": 0,
+      "logits_shape": [
+        1,
+        2,
+        248320
+      ],
+      "finite": true,
+      "forward_seconds": 3.363571897149086,
+      "generated": 8,
+      "generation_seconds": 0.5205738805234432,
+      "peak_mib": {
+        "0": 3651.9
+      },
+      "reserved_mib": {
+        "0": 3682.0
+      }
+    },
+    "9B": {
+      "counts": {
+        "language": 8953803264,
+        "mtp": 243290624,
+        "vision": 456010480
+      },
+      "tokenizer_size": 248077,
+      "pad": 248044,
+      "im_end": 248046,
+      "template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "default_matches_disabled": false,
+      "probe_context_tokens": 326,
+      "input_ids_sha256": "c6c6ec6d3fdeb8e8d9e5b588dbc3294c5f121ad454dd8947e3e3034833465d89",
+      "loaded": 8953803264,
+      "by_device": {
+        "cuda:1": 4476899584,
+        "cuda:2": 4476903680
+      },
+      "trainable": 0,
+      "eos_config": 248044,
+      "language_vocab": 248320,
+      "load_seconds": 139.20963464304805,
+      "missing": 0,
+      "unexpected": 0,
+      "mismatched": 0,
+      "logits_shape": [
+        1,
+        2,
+        248320
+      ],
+      "finite": true,
+      "forward_seconds": 1.8477257378399372,
+      "peak_mib": {
+        "1": 8731.02,
+        "2": 12419.03
+      },
+      "reserved_mib": {
+        "1": 8932.0,
+        "2": 12812.0
+      }
+    }
+  },
+  "vocab_equal": true,
+  "tool_history_ids_equal": true,
+  "maxrss_kib": 19575012
+}

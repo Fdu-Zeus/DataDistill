@@ -1,0 +1,6541 @@
+{
+  "groups": [
+    "B0",
+    "B1",
+    "A1",
+    "A2"
+  ],
+  "bootstrap": {
+    "seed": 42,
+    "draws": 5000,
+    "unit": "cluster"
+  },
+  "input_sha256": {
+    "B0_dev.jsonl": "72cb134c0c48ad9e56027756ca6d0068e1c4cd6b7332a584dc6c4b170e187679",
+    "B1_dev.jsonl": "ccf877c2213e7ed427aaa55a06ea2cd84ad9df2f847cc3503e8dd60bc0e01d4b",
+    "A1_dev.jsonl": "b4fe249a4dad0bbeed139918fe14b3dd1bbe449bba5f7ffdc5d0dad4e9d81cab",
+    "A2_dev.jsonl": "b20a6f25cbfff7f15681e5e2115dd2d6adcf75d8f460eaea9f5937cb0a876064",
+    "B0_test.jsonl": "e1d995f0a2e2577e9cdd39e49811cbc39e210a15b35221a4be06562f901ca060",
+    "B1_test.jsonl": "26eede40940e4e20607ef5995efa3857a1b41e06c273ea4ac5eb475fdf947076",
+    "A1_test.jsonl": "02ddd0e6aa6188229f7a26b4b3b21a8e66ad8454d1efc463da145e75ec84e56e",
+    "A2_test.jsonl": "e484e9163ec14c4034f315f9d6232fe3b164a124374de479f68e1db00c2d631e"
+  },
+  "manifest_checked": true,
+  "dev": {
+    "assigned": 38,
+    "common_valid": 36,
+    "common_clusters": 25,
+    "groups": {
+      "B0": {
+        "assigned": 38,
+        "valid": {
+          "tasks": 37,
+          "successes": 5,
+          "success_rate": 0.13513513513513514
+        },
+        "common": {
+          "tasks": 36,
+          "successes": 5,
+          "success_rate": 0.1388888888888889
+        },
+        "success_bounds_all": [
+          0.13157894736842105,
+          0.15789473684210525
+        ],
+        "environment_failures": 1,
+        "environment_failure_ids": [
+          "0011_000_11000770_qa_5"
+        ],
+        "timeouts": 0,
+        "invalid_outputs": 24,
+        "stop_reasons": {
+          "token_limit": 18,
+          "submit_answer": 12,
+          "text": 1,
+          "turn_limit": 6,
+          "env_failure": 1
+        },
+        "grade_methods": {
+          "invalid": 24,
+          "exact": 5,
+          "miss": 8,
+          "environment_failure": 1
+        },
+        "behavior": {
+          "tool_calls": 223,
+          "mean_tool_calls": 6.027027027027027,
+          "invalid_tool_calls": 6,
+          "python_calls": 205,
+          "mean_python_calls": 5.54054054054054,
+          "python_errors": 78,
+          "python_error_rate": 0.3804878048780488,
+          "submitted": 12,
+          "submit_rate": 0.32432432432432434,
+          "answered": 13,
+          "answer_rate": 0.35135135135135137,
+          "turn_limit_rate": 0.16216216216216217,
+          "token_limit_rate": 0.4864864864864865,
+          "mean_generated_tokens": 1322.945945945946,
+          "mean_total_tokens": 15018.756756756757
+        },
+        "recovery": {
+          "eligible": 17,
+          "corrected": 7,
+          "recovered": 1,
+          "rate": 0.058823529411764705,
+          "eligible_ids": [
+            "0000_988_988342_qa_4",
+            "0000_988_988657_qa_4",
+            "0000_991_991010_qa_2",
+            "0000_994_994384_qa_5",
+            "0001_036_1036744_qa_1",
+            "0001_044_1044175_qa_3",
+            "0001_082_1082305_qa_1",
+            "0001_116_1116342_qa_5",
+            "0001_548_1548552_qa_1",
+            "0001_574_1574525_qa_2",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1",
+            "0011_081_11081921_qa_1",
+            "0011_587_11587142_qa_5",
+            "0013_695_13695761_qa_1",
+            "0015_168_15168316_qa_4",
+            "0015_628_15628139_qa_5"
+          ],
+          "corrected_ids": [
+            "0000_988_988657_qa_4",
+            "0001_036_1036744_qa_1",
+            "0001_082_1082305_qa_1",
+            "0001_548_1548552_qa_1",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1",
+            "0011_587_11587142_qa_5"
+          ],
+          "recovered_ids": [
+            "0000_988_988657_qa_4"
+          ],
+          "errors_by_source": {
+            "noaa/seismic-waves": 1,
+            "timemagazine/magazine-covers": 1,
+            "tamber/steam-video-games": 2,
+            "zusmani/uberdrives": 2,
+            "uciml/mushroom-classification": 2,
+            "thec03u5/fifa-18-demo-player-dataset": 1,
+            "rtatman/the-umass-global-english-on-twitter-dataset": 1,
+            "zusmani/us-mass-shootings-last-50-years": 2,
+            "uciml/autompg-dataset": 1,
+            "dorbicycle/world-foodfeed-production": 1,
+            "mylesoneill/world-university-rankings": 1,
+            "blastchar/telco-customer-churn": 1,
+            "becksddf/churn-in-telecoms-dataset": 1
+          }
+        },
+        "valid_by_source": {
+          "noaa/seismic-waves": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "timemagazine/magazine-covers": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "tamber/steam-video-games": {
+            "tasks": 4,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "abcsds/pokemongo": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "zusmani/uberdrives": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rojour/boston-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/mushroom-classification": {
+            "tasks": 5,
+            "successes": 1,
+            "success_rate": 0.2
+          },
+          "thec03u5/fifa-18-demo-player-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "crawford/gene-expression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rtatman/the-umass-global-english-on-twitter-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "zusmani/us-mass-shootings-last-50-years": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "gagazet/path-of-exile-league-statistic": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/indian-liver-patient-records": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "timoboz/migration-nz": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "rouseguy/bankbalanced": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "muonneutrino/us-census-demographic-data": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "andonians/random-linear-regression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/red-wine-quality-cortez-et-al-2009": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/autompg-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "shebrahimi/financial-distress": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "dorbicycle/world-foodfeed-production": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "maitree/wine-quality-selection": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/world-university-rankings": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/breast-cancer-wisconsin-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "blastchar/telco-customer-churn": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "yuqing01/breast-cancer": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "becksddf/churn-in-telecoms-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_2c7e32c7d324c4303286": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_0fe920fe6f158dfd3903": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_b00ea1c789cc588eb394": {
+            "tasks": 4,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a1affc4f4c43aaab37ea": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_a93ed16e25b1a5d804dc": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_3ee9309adb4c3d699338": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f1774a0d0056744be2b3": {
+            "tasks": 5,
+            "successes": 1,
+            "success_rate": 0.2
+          },
+          "cluster_caac35f2032577e10867": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_123d9c4dd96da152d8f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6617d14a219945265edc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_245e899a9a273ebd4a85": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_fd2870a868f94279ee33": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6831306981e85f4fe728": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_0c37a139de546cef1792": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1a2f9c83b404ea35e719": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6d1b27f9c1cfc1e0a194": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_4be85b65a39e31fd9755": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ea6df8bf344ff2fa8e0f": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1affef3fc3dd8b5d89da": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac4adc12c7b51ea87c8d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1d49bb697bb244af2355": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ef1a55240ac310b3a2ae": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_332cde9d08a97cbd5003": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a492a2bb0868034a2cbb": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_b2c794a285d44cf7a496": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_231917de17fa66e96e5d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 38,
+            "total": 508547,
+            "mean": 13382.815789473685
+          },
+          "generated_tokens": {
+            "n": 38,
+            "total": 49186,
+            "mean": 1294.3684210526317
+          },
+          "observation_tokens": {
+            "n": 38,
+            "total": 57907,
+            "mean": 1523.8684210526317
+          },
+          "total_tokens": {
+            "n": 38,
+            "total": 557733,
+            "mean": 14677.184210526315
+          },
+          "episode_seconds": {
+            "n": 38,
+            "total": 1530.1979612894356,
+            "mean": 40.26836740235357
+          },
+          "generation_seconds": {
+            "n": 38,
+            "total": 1413.0204961262643,
+            "mean": 37.184749898059586
+          },
+          "tool_seconds": {
+            "n": 38,
+            "total": 58.76766764372587,
+            "mean": 1.5465175695717335
+          },
+          "cpu_seconds": {
+            "n": 38,
+            "total": 94.99153999999999,
+            "mean": 2.4997773684210527
+          },
+          "startup_seconds": {
+            "n": 38,
+            "total": 53.25096624344587,
+            "mean": 1.4013412169327861
+          },
+          "wall_seconds": {
+            "n": 38,
+            "total": 1569.4177704192698,
+            "mean": 41.30046764261236
+          }
+        }
+      },
+      "B1": {
+        "assigned": 38,
+        "valid": {
+          "tasks": 36,
+          "successes": 8,
+          "success_rate": 0.2222222222222222
+        },
+        "common": {
+          "tasks": 36,
+          "successes": 8,
+          "success_rate": 0.2222222222222222
+        },
+        "success_bounds_all": [
+          0.21052631578947367,
+          0.2631578947368421
+        ],
+        "environment_failures": 2,
+        "environment_failure_ids": [
+          "0011_000_11000770_qa_5",
+          "0011_081_11081921_qa_1"
+        ],
+        "timeouts": 0,
+        "invalid_outputs": 20,
+        "stop_reasons": {
+          "turn_limit": 13,
+          "submit_answer": 15,
+          "text": 1,
+          "token_limit": 7,
+          "env_failure": 2
+        },
+        "grade_methods": {
+          "invalid": 20,
+          "miss": 8,
+          "exact": 7,
+          "numeric_scaled": 1,
+          "environment_failure": 2
+        },
+        "behavior": {
+          "tool_calls": 244,
+          "mean_tool_calls": 6.777777777777778,
+          "invalid_tool_calls": 13,
+          "python_calls": 216,
+          "mean_python_calls": 6.0,
+          "python_errors": 43,
+          "python_error_rate": 0.19907407407407407,
+          "submitted": 15,
+          "submit_rate": 0.4166666666666667,
+          "answered": 16,
+          "answer_rate": 0.4444444444444444,
+          "turn_limit_rate": 0.3611111111111111,
+          "token_limit_rate": 0.19444444444444445,
+          "mean_generated_tokens": 1158.8333333333333,
+          "mean_total_tokens": 13248.416666666666
+        },
+        "recovery": {
+          "eligible": 13,
+          "corrected": 9,
+          "recovered": 0,
+          "rate": 0.0,
+          "eligible_ids": [
+            "0000_988_988342_qa_4",
+            "0000_991_991010_qa_3",
+            "0000_994_994384_qa_5",
+            "0001_044_1044175_qa_3",
+            "0001_574_1574525_qa_2",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1",
+            "0011_000_11000770_qa_4",
+            "0011_587_11587142_qa_5",
+            "0012_556_12556896_qa_3",
+            "0015_124_15124276_qa_2",
+            "0015_168_15168316_qa_4",
+            "0016_971_16971389_qa_2"
+          ],
+          "corrected_ids": [
+            "0000_988_988342_qa_4",
+            "0000_991_991010_qa_3",
+            "0000_994_994384_qa_5",
+            "0001_574_1574525_qa_2",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1",
+            "0011_587_11587142_qa_5",
+            "0012_556_12556896_qa_3",
+            "0016_971_16971389_qa_2"
+          ],
+          "recovered_ids": [],
+          "errors_by_source": {
+            "noaa/seismic-waves": 1,
+            "tamber/steam-video-games": 2,
+            "zusmani/uberdrives": 1,
+            "rtatman/the-umass-global-english-on-twitter-dataset": 1,
+            "zusmani/us-mass-shootings-last-50-years": 2,
+            "uciml/red-wine-quality-cortez-et-al-2009": 1,
+            "dorbicycle/world-foodfeed-production": 1,
+            "maitree/wine-quality-selection": 1,
+            "uciml/breast-cancer-wisconsin-data": 1,
+            "blastchar/telco-customer-churn": 1,
+            "uciml/mushroom-classification": 1
+          }
+        },
+        "valid_by_source": {
+          "noaa/seismic-waves": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "timemagazine/magazine-covers": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "tamber/steam-video-games": {
+            "tasks": 4,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "abcsds/pokemongo": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "zusmani/uberdrives": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "rojour/boston-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/mushroom-classification": {
+            "tasks": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          },
+          "thec03u5/fifa-18-demo-player-dataset": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "crawford/gene-expression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rtatman/the-umass-global-english-on-twitter-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "zusmani/us-mass-shootings-last-50-years": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "gagazet/path-of-exile-league-statistic": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/indian-liver-patient-records": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "timoboz/migration-nz": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rouseguy/bankbalanced": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "muonneutrino/us-census-demographic-data": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "andonians/random-linear-regression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/red-wine-quality-cortez-et-al-2009": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "shebrahimi/financial-distress": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "dorbicycle/world-foodfeed-production": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "maitree/wine-quality-selection": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/world-university-rankings": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/breast-cancer-wisconsin-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "blastchar/telco-customer-churn": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "yuqing01/breast-cancer": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "becksddf/churn-in-telecoms-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_2c7e32c7d324c4303286": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_0fe920fe6f158dfd3903": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_b00ea1c789cc588eb394": {
+            "tasks": 4,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a1affc4f4c43aaab37ea": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_a93ed16e25b1a5d804dc": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_3ee9309adb4c3d699338": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f1774a0d0056744be2b3": {
+            "tasks": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          },
+          "cluster_caac35f2032577e10867": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_123d9c4dd96da152d8f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6617d14a219945265edc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_245e899a9a273ebd4a85": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_fd2870a868f94279ee33": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6831306981e85f4fe728": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_0c37a139de546cef1792": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1a2f9c83b404ea35e719": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6d1b27f9c1cfc1e0a194": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_4be85b65a39e31fd9755": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ea6df8bf344ff2fa8e0f": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac4adc12c7b51ea87c8d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1d49bb697bb244af2355": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ef1a55240ac310b3a2ae": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_332cde9d08a97cbd5003": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a492a2bb0868034a2cbb": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_b2c794a285d44cf7a496": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_231917de17fa66e96e5d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 38,
+            "total": 457066,
+            "mean": 12028.052631578947
+          },
+          "generated_tokens": {
+            "n": 38,
+            "total": 43853,
+            "mean": 1154.0263157894738
+          },
+          "observation_tokens": {
+            "n": 38,
+            "total": 40897,
+            "mean": 1076.2368421052631
+          },
+          "total_tokens": {
+            "n": 38,
+            "total": 500919,
+            "mean": 13182.078947368422
+          },
+          "episode_seconds": {
+            "n": 38,
+            "total": 1285.4459688961506,
+            "mean": 33.82752549726712
+          },
+          "generation_seconds": {
+            "n": 38,
+            "total": 1232.6237627752125,
+            "mean": 32.43746744145296
+          },
+          "tool_seconds": {
+            "n": 38,
+            "total": 3.4443279430270195,
+            "mean": 0.09064020902702682
+          },
+          "cpu_seconds": {
+            "n": 38,
+            "total": 37.30303,
+            "mean": 0.9816586842105263
+          },
+          "startup_seconds": {
+            "n": 38,
+            "total": 48.102334279567,
+            "mean": 1.2658509020938684
+          },
+          "wall_seconds": {
+            "n": 38,
+            "total": 1336.5311420373619,
+            "mean": 35.171872158877946
+          }
+        }
+      },
+      "A1": {
+        "assigned": 38,
+        "valid": {
+          "tasks": 38,
+          "successes": 9,
+          "success_rate": 0.23684210526315788
+        },
+        "common": {
+          "tasks": 36,
+          "successes": 9,
+          "success_rate": 0.25
+        },
+        "success_bounds_all": [
+          0.23684210526315788,
+          0.23684210526315788
+        ],
+        "environment_failures": 0,
+        "environment_failure_ids": [],
+        "timeouts": 0,
+        "invalid_outputs": 26,
+        "stop_reasons": {
+          "turn_limit": 20,
+          "submit_answer": 12,
+          "token_limit": 6
+        },
+        "grade_methods": {
+          "invalid": 26,
+          "exact": 8,
+          "numeric_scaled": 1,
+          "miss": 3
+        },
+        "behavior": {
+          "tool_calls": 301,
+          "mean_tool_calls": 7.921052631578948,
+          "invalid_tool_calls": 20,
+          "python_calls": 269,
+          "mean_python_calls": 7.078947368421052,
+          "python_errors": 43,
+          "python_error_rate": 0.15985130111524162,
+          "submitted": 12,
+          "submit_rate": 0.3157894736842105,
+          "answered": 12,
+          "answer_rate": 0.3157894736842105,
+          "turn_limit_rate": 0.5263157894736842,
+          "token_limit_rate": 0.15789473684210525,
+          "mean_generated_tokens": 572.421052631579,
+          "mean_total_tokens": 15833.947368421053
+        },
+        "recovery": {
+          "eligible": 9,
+          "corrected": 5,
+          "recovered": 1,
+          "rate": 0.1111111111111111,
+          "eligible_ids": [
+            "0001_036_1036744_qa_1",
+            "0001_044_1044175_qa_3",
+            "0001_551_1551019_qa_3",
+            "0001_574_1574525_qa_2",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1",
+            "0011_000_11000770_qa_5",
+            "0011_587_11587142_qa_5",
+            "0015_168_15168316_qa_4"
+          ],
+          "corrected_ids": [
+            "0001_036_1036744_qa_1",
+            "0001_044_1044175_qa_3",
+            "0001_551_1551019_qa_3",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1"
+          ],
+          "recovered_ids": [
+            "0001_044_1044175_qa_3"
+          ],
+          "errors_by_source": {
+            "zusmani/uberdrives": 2,
+            "crawford/gene-expression": 1,
+            "rtatman/the-umass-global-english-on-twitter-dataset": 1,
+            "zusmani/us-mass-shootings-last-50-years": 2,
+            "uciml/red-wine-quality-cortez-et-al-2009": 1,
+            "dorbicycle/world-foodfeed-production": 1,
+            "blastchar/telco-customer-churn": 1
+          }
+        },
+        "valid_by_source": {
+          "noaa/seismic-waves": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "timemagazine/magazine-covers": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "tamber/steam-video-games": {
+            "tasks": 4,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "abcsds/pokemongo": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "zusmani/uberdrives": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "rojour/boston-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/mushroom-classification": {
+            "tasks": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          },
+          "thec03u5/fifa-18-demo-player-dataset": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "crawford/gene-expression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rtatman/the-umass-global-english-on-twitter-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "zusmani/us-mass-shootings-last-50-years": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "gagazet/path-of-exile-league-statistic": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/indian-liver-patient-records": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "timoboz/migration-nz": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rouseguy/bankbalanced": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "muonneutrino/us-census-demographic-data": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "andonians/random-linear-regression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/red-wine-quality-cortez-et-al-2009": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/autompg-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "shebrahimi/financial-distress": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "dorbicycle/world-foodfeed-production": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "maitree/wine-quality-selection": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/world-university-rankings": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/breast-cancer-wisconsin-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "blastchar/telco-customer-churn": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "yuqing01/breast-cancer": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "becksddf/churn-in-telecoms-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_2c7e32c7d324c4303286": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_0fe920fe6f158dfd3903": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_b00ea1c789cc588eb394": {
+            "tasks": 4,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a1affc4f4c43aaab37ea": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_a93ed16e25b1a5d804dc": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_3ee9309adb4c3d699338": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f1774a0d0056744be2b3": {
+            "tasks": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          },
+          "cluster_caac35f2032577e10867": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_123d9c4dd96da152d8f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6617d14a219945265edc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_245e899a9a273ebd4a85": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_fd2870a868f94279ee33": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6831306981e85f4fe728": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_0c37a139de546cef1792": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1a2f9c83b404ea35e719": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6d1b27f9c1cfc1e0a194": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_4be85b65a39e31fd9755": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ea6df8bf344ff2fa8e0f": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1affef3fc3dd8b5d89da": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac4adc12c7b51ea87c8d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1d49bb697bb244af2355": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ef1a55240ac310b3a2ae": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_332cde9d08a97cbd5003": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a492a2bb0868034a2cbb": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_b2c794a285d44cf7a496": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_231917de17fa66e96e5d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 38,
+            "total": 579938,
+            "mean": 15261.526315789473
+          },
+          "generated_tokens": {
+            "n": 38,
+            "total": 21752,
+            "mean": 572.421052631579
+          },
+          "observation_tokens": {
+            "n": 38,
+            "total": 64776,
+            "mean": 1704.6315789473683
+          },
+          "total_tokens": {
+            "n": 38,
+            "total": 601690,
+            "mean": 15833.947368421053
+          },
+          "episode_seconds": {
+            "n": 38,
+            "total": 674.8401727899909,
+            "mean": 17.758951915526076
+          },
+          "generation_seconds": {
+            "n": 38,
+            "total": 621.9749696813524,
+            "mean": 16.367762360035588
+          },
+          "tool_seconds": {
+            "n": 38,
+            "total": 6.336268723011017,
+            "mean": 0.1667439137634478
+          },
+          "cpu_seconds": {
+            "n": 38,
+            "total": 32.039103000000004,
+            "mean": 0.8431342894736842
+          },
+          "startup_seconds": {
+            "n": 38,
+            "total": 32.34248425439,
+            "mean": 0.8511180066944737
+          },
+          "wall_seconds": {
+            "n": 38,
+            "total": 700.4301993325353,
+            "mean": 18.432373666645663
+          }
+        }
+      },
+      "A2": {
+        "assigned": 38,
+        "valid": {
+          "tasks": 37,
+          "successes": 10,
+          "success_rate": 0.2702702702702703
+        },
+        "common": {
+          "tasks": 36,
+          "successes": 10,
+          "success_rate": 0.2777777777777778
+        },
+        "success_bounds_all": [
+          0.2631578947368421,
+          0.2894736842105263
+        ],
+        "environment_failures": 1,
+        "environment_failure_ids": [
+          "0011_000_11000770_qa_5"
+        ],
+        "timeouts": 0,
+        "invalid_outputs": 23,
+        "stop_reasons": {
+          "turn_limit": 19,
+          "submit_answer": 14,
+          "token_limit": 4,
+          "env_failure": 1
+        },
+        "grade_methods": {
+          "invalid": 23,
+          "exact": 9,
+          "miss": 4,
+          "numeric": 1,
+          "environment_failure": 1
+        },
+        "behavior": {
+          "tool_calls": 279,
+          "mean_tool_calls": 7.54054054054054,
+          "invalid_tool_calls": 19,
+          "python_calls": 246,
+          "mean_python_calls": 6.648648648648648,
+          "python_errors": 33,
+          "python_error_rate": 0.13414634146341464,
+          "submitted": 14,
+          "submit_rate": 0.3783783783783784,
+          "answered": 14,
+          "answer_rate": 0.3783783783783784,
+          "turn_limit_rate": 0.5135135135135135,
+          "token_limit_rate": 0.10810810810810811,
+          "mean_generated_tokens": 594.5405405405405,
+          "mean_total_tokens": 13615.18918918919
+        },
+        "recovery": {
+          "eligible": 9,
+          "corrected": 6,
+          "recovered": 2,
+          "rate": 0.2222222222222222,
+          "eligible_ids": [
+            "0000_991_991010_qa_2",
+            "0001_036_1036744_qa_1",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1",
+            "0011_587_11587142_qa_5",
+            "0013_695_13695761_qa_1",
+            "0015_124_15124276_qa_2",
+            "0015_168_15168316_qa_4",
+            "0016_971_16971389_qa_2"
+          ],
+          "corrected_ids": [
+            "0000_991_991010_qa_2",
+            "0001_036_1036744_qa_1",
+            "0001_586_1586397_qa_4",
+            "0001_594_1594994_qa_1",
+            "0011_587_11587142_qa_5",
+            "0016_971_16971389_qa_2"
+          ],
+          "recovered_ids": [
+            "0001_036_1036744_qa_1",
+            "0001_586_1586397_qa_4"
+          ],
+          "errors_by_source": {
+            "tamber/steam-video-games": 1,
+            "zusmani/uberdrives": 1,
+            "zusmani/us-mass-shootings-last-50-years": 2,
+            "dorbicycle/world-foodfeed-production": 1,
+            "mylesoneill/world-university-rankings": 1,
+            "uciml/breast-cancer-wisconsin-data": 1,
+            "blastchar/telco-customer-churn": 1,
+            "uciml/mushroom-classification": 1
+          }
+        },
+        "valid_by_source": {
+          "noaa/seismic-waves": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "timemagazine/magazine-covers": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "tamber/steam-video-games": {
+            "tasks": 4,
+            "successes": 1,
+            "success_rate": 0.25
+          },
+          "abcsds/pokemongo": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "zusmani/uberdrives": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "rojour/boston-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/mushroom-classification": {
+            "tasks": 5,
+            "successes": 2,
+            "success_rate": 0.4
+          },
+          "thec03u5/fifa-18-demo-player-dataset": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "crawford/gene-expression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rtatman/the-umass-global-english-on-twitter-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "zusmani/us-mass-shootings-last-50-years": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "gagazet/path-of-exile-league-statistic": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/indian-liver-patient-records": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "timoboz/migration-nz": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rouseguy/bankbalanced": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "muonneutrino/us-census-demographic-data": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "andonians/random-linear-regression": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/red-wine-quality-cortez-et-al-2009": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/autompg-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "shebrahimi/financial-distress": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "dorbicycle/world-foodfeed-production": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "maitree/wine-quality-selection": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/world-university-rankings": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/breast-cancer-wisconsin-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "blastchar/telco-customer-churn": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "yuqing01/breast-cancer": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "becksddf/churn-in-telecoms-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_2c7e32c7d324c4303286": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_0fe920fe6f158dfd3903": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_b00ea1c789cc588eb394": {
+            "tasks": 4,
+            "successes": 1,
+            "success_rate": 0.25
+          },
+          "cluster_a1affc4f4c43aaab37ea": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_a93ed16e25b1a5d804dc": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_3ee9309adb4c3d699338": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f1774a0d0056744be2b3": {
+            "tasks": 5,
+            "successes": 2,
+            "success_rate": 0.4
+          },
+          "cluster_caac35f2032577e10867": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_123d9c4dd96da152d8f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6617d14a219945265edc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_245e899a9a273ebd4a85": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_fd2870a868f94279ee33": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6831306981e85f4fe728": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_0c37a139de546cef1792": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1a2f9c83b404ea35e719": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6d1b27f9c1cfc1e0a194": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_4be85b65a39e31fd9755": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ea6df8bf344ff2fa8e0f": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1affef3fc3dd8b5d89da": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac4adc12c7b51ea87c8d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1d49bb697bb244af2355": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ef1a55240ac310b3a2ae": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_332cde9d08a97cbd5003": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a492a2bb0868034a2cbb": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_b2c794a285d44cf7a496": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_231917de17fa66e96e5d": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 38,
+            "total": 483445,
+            "mean": 12722.236842105263
+          },
+          "generated_tokens": {
+            "n": 38,
+            "total": 22113,
+            "mean": 581.921052631579
+          },
+          "observation_tokens": {
+            "n": 38,
+            "total": 48796,
+            "mean": 1284.1052631578948
+          },
+          "total_tokens": {
+            "n": 38,
+            "total": 505558,
+            "mean": 13304.157894736842
+          },
+          "episode_seconds": {
+            "n": 38,
+            "total": 763.1606821976602,
+            "mean": 20.083175847306848
+          },
+          "generation_seconds": {
+            "n": 38,
+            "total": 684.602604854852,
+            "mean": 18.015858022496104
+          },
+          "tool_seconds": {
+            "n": 38,
+            "total": 4.5887757912278175,
+            "mean": 0.12075725766388994
+          },
+          "cpu_seconds": {
+            "n": 38,
+            "total": 41.02641199999999,
+            "mean": 1.0796424210526314
+          },
+          "startup_seconds": {
+            "n": 38,
+            "total": 61.94032260030508,
+            "mean": 1.6300084894817126
+          },
+          "wall_seconds": {
+            "n": 38,
+            "total": 805.2037868201733,
+            "mean": 21.18957333737298
+          }
+        }
+      }
+    },
+    "paired": {
+      "B0": {
+        "counts": {
+          "both_fail": 25,
+          "improved": 6,
+          "regressed": 1,
+          "both_success": 4,
+          "unpaired": 2
+        },
+        "tasks": 36,
+        "clusters": 25,
+        "delta": 0.1388888888888889,
+        "cluster_ci95": [
+          0.0,
+          0.2564102564102564
+        ],
+        "source_macro_delta": 0.09423076923076923,
+        "by_source": {
+          "noaa/seismic-waves": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "timemagazine/magazine-covers": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "tamber/steam-video-games": {
+            "tasks": 4,
+            "delta": 0.25
+          },
+          "abcsds/pokemongo": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zusmani/uberdrives": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "rojour/boston-results": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/mushroom-classification": {
+            "tasks": 5,
+            "delta": 0.2
+          },
+          "thec03u5/fifa-18-demo-player-dataset": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "crawford/gene-expression": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rtatman/the-umass-global-english-on-twitter-dataset": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zusmani/us-mass-shootings-last-50-years": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "gagazet/path-of-exile-league-statistic": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/indian-liver-patient-records": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "timoboz/migration-nz": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "rouseguy/bankbalanced": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "muonneutrino/us-census-demographic-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "andonians/random-linear-regression": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/red-wine-quality-cortez-et-al-2009": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "shebrahimi/financial-distress": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "dorbicycle/world-foodfeed-production": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "maitree/wine-quality-selection": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mylesoneill/world-university-rankings": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/breast-cancer-wisconsin-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "blastchar/telco-customer-churn": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "yuqing01/breast-cancer": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "becksddf/churn-in-telecoms-dataset": {
+            "tasks": 1,
+            "delta": 0
+          }
+        },
+        "by_cluster": {
+          "cluster_2c7e32c7d324c4303286": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_0fe920fe6f158dfd3903": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_b00ea1c789cc588eb394": {
+            "tasks": 4,
+            "delta": 0.25
+          },
+          "cluster_a1affc4f4c43aaab37ea": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a93ed16e25b1a5d804dc": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_3ee9309adb4c3d699338": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_f1774a0d0056744be2b3": {
+            "tasks": 5,
+            "delta": 0.2
+          },
+          "cluster_caac35f2032577e10867": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_123d9c4dd96da152d8f2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6617d14a219945265edc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_245e899a9a273ebd4a85": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_fd2870a868f94279ee33": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6831306981e85f4fe728": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_0c37a139de546cef1792": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "cluster_1a2f9c83b404ea35e719": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6d1b27f9c1cfc1e0a194": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_4be85b65a39e31fd9755": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ea6df8bf344ff2fa8e0f": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ac4adc12c7b51ea87c8d": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1d49bb697bb244af2355": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ef1a55240ac310b3a2ae": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_332cde9d08a97cbd5003": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a492a2bb0868034a2cbb": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_b2c794a285d44cf7a496": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_231917de17fa66e96e5d": {
+            "tasks": 1,
+            "delta": 0
+          }
+        }
+      },
+      "B1": {
+        "counts": {
+          "both_fail": 25,
+          "improved": 3,
+          "regressed": 1,
+          "both_success": 7,
+          "unpaired": 2
+        },
+        "tasks": 36,
+        "clusters": 25,
+        "delta": 0.05555555555555555,
+        "cluster_ci95": [
+          -0.0425531914893617,
+          0.17142857142857143
+        ],
+        "source_macro_delta": 0.05961538461538461,
+        "by_source": {
+          "noaa/seismic-waves": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "timemagazine/magazine-covers": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "tamber/steam-video-games": {
+            "tasks": 4,
+            "delta": 0.25
+          },
+          "abcsds/pokemongo": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zusmani/uberdrives": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "rojour/boston-results": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/mushroom-classification": {
+            "tasks": 5,
+            "delta": -0.2
+          },
+          "thec03u5/fifa-18-demo-player-dataset": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crawford/gene-expression": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rtatman/the-umass-global-english-on-twitter-dataset": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zusmani/us-mass-shootings-last-50-years": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "gagazet/path-of-exile-league-statistic": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/indian-liver-patient-records": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "timoboz/migration-nz": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rouseguy/bankbalanced": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "muonneutrino/us-census-demographic-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "andonians/random-linear-regression": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/red-wine-quality-cortez-et-al-2009": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "shebrahimi/financial-distress": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "dorbicycle/world-foodfeed-production": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "maitree/wine-quality-selection": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mylesoneill/world-university-rankings": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/breast-cancer-wisconsin-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "blastchar/telco-customer-churn": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "yuqing01/breast-cancer": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "becksddf/churn-in-telecoms-dataset": {
+            "tasks": 1,
+            "delta": 0
+          }
+        },
+        "by_cluster": {
+          "cluster_2c7e32c7d324c4303286": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_0fe920fe6f158dfd3903": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_b00ea1c789cc588eb394": {
+            "tasks": 4,
+            "delta": 0.25
+          },
+          "cluster_a1affc4f4c43aaab37ea": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a93ed16e25b1a5d804dc": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_3ee9309adb4c3d699338": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_f1774a0d0056744be2b3": {
+            "tasks": 5,
+            "delta": -0.2
+          },
+          "cluster_caac35f2032577e10867": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_123d9c4dd96da152d8f2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6617d14a219945265edc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_245e899a9a273ebd4a85": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_fd2870a868f94279ee33": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6831306981e85f4fe728": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_0c37a139de546cef1792": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1a2f9c83b404ea35e719": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6d1b27f9c1cfc1e0a194": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_4be85b65a39e31fd9755": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ea6df8bf344ff2fa8e0f": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ac4adc12c7b51ea87c8d": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1d49bb697bb244af2355": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ef1a55240ac310b3a2ae": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_332cde9d08a97cbd5003": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a492a2bb0868034a2cbb": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_b2c794a285d44cf7a496": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_231917de17fa66e96e5d": {
+            "tasks": 1,
+            "delta": 0
+          }
+        }
+      },
+      "A1": {
+        "counts": {
+          "both_fail": 24,
+          "improved": 3,
+          "regressed": 2,
+          "both_success": 7,
+          "unpaired": 2
+        },
+        "tasks": 36,
+        "clusters": 25,
+        "delta": 0.027777777777777776,
+        "cluster_ci95": [
+          -0.05555555555555555,
+          0.12121212121212122
+        ],
+        "source_macro_delta": 0.021153846153846155,
+        "by_source": {
+          "noaa/seismic-waves": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "timemagazine/magazine-covers": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "tamber/steam-video-games": {
+            "tasks": 4,
+            "delta": 0.25
+          },
+          "abcsds/pokemongo": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zusmani/uberdrives": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "rojour/boston-results": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/mushroom-classification": {
+            "tasks": 5,
+            "delta": -0.2
+          },
+          "thec03u5/fifa-18-demo-player-dataset": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crawford/gene-expression": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rtatman/the-umass-global-english-on-twitter-dataset": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zusmani/us-mass-shootings-last-50-years": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "gagazet/path-of-exile-league-statistic": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/indian-liver-patient-records": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "timoboz/migration-nz": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rouseguy/bankbalanced": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "muonneutrino/us-census-demographic-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "andonians/random-linear-regression": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/red-wine-quality-cortez-et-al-2009": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "shebrahimi/financial-distress": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "dorbicycle/world-foodfeed-production": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "maitree/wine-quality-selection": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mylesoneill/world-university-rankings": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/breast-cancer-wisconsin-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "blastchar/telco-customer-churn": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "yuqing01/breast-cancer": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "becksddf/churn-in-telecoms-dataset": {
+            "tasks": 1,
+            "delta": 0
+          }
+        },
+        "by_cluster": {
+          "cluster_2c7e32c7d324c4303286": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_0fe920fe6f158dfd3903": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_b00ea1c789cc588eb394": {
+            "tasks": 4,
+            "delta": 0.25
+          },
+          "cluster_a1affc4f4c43aaab37ea": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a93ed16e25b1a5d804dc": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_3ee9309adb4c3d699338": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_f1774a0d0056744be2b3": {
+            "tasks": 5,
+            "delta": -0.2
+          },
+          "cluster_caac35f2032577e10867": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_123d9c4dd96da152d8f2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6617d14a219945265edc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_245e899a9a273ebd4a85": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_fd2870a868f94279ee33": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6831306981e85f4fe728": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_0c37a139de546cef1792": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1a2f9c83b404ea35e719": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6d1b27f9c1cfc1e0a194": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_4be85b65a39e31fd9755": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ea6df8bf344ff2fa8e0f": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ac4adc12c7b51ea87c8d": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1d49bb697bb244af2355": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ef1a55240ac310b3a2ae": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_332cde9d08a97cbd5003": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a492a2bb0868034a2cbb": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_b2c794a285d44cf7a496": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_231917de17fa66e96e5d": {
+            "tasks": 1,
+            "delta": 0
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "assigned": 85,
+    "common_valid": 80,
+    "common_clusters": 51,
+    "groups": {
+      "B0": {
+        "assigned": 85,
+        "valid": {
+          "tasks": 83,
+          "successes": 21,
+          "success_rate": 0.25301204819277107
+        },
+        "common": {
+          "tasks": 80,
+          "successes": 21,
+          "success_rate": 0.2625
+        },
+        "success_bounds_all": [
+          0.24705882352941178,
+          0.27058823529411763
+        ],
+        "environment_failures": 2,
+        "environment_failure_ids": [
+          "0000_651_651325_qa_3",
+          "0001_481_1481274_qa_3"
+        ],
+        "timeouts": 0,
+        "invalid_outputs": 47,
+        "stop_reasons": {
+          "submit_answer": 30,
+          "token_limit": 35,
+          "turn_limit": 12,
+          "text": 6,
+          "env_failure": 2
+        },
+        "grade_methods": {
+          "exact": 19,
+          "invalid": 47,
+          "miss": 15,
+          "environment_failure": 2,
+          "numeric": 2
+        },
+        "behavior": {
+          "tool_calls": 386,
+          "mean_tool_calls": 4.650602409638554,
+          "invalid_tool_calls": 15,
+          "python_calls": 341,
+          "mean_python_calls": 4.108433734939759,
+          "python_errors": 163,
+          "python_error_rate": 0.4780058651026393,
+          "submitted": 30,
+          "submit_rate": 0.3614457831325301,
+          "answered": 36,
+          "answer_rate": 0.43373493975903615,
+          "turn_limit_rate": 0.14457831325301204,
+          "token_limit_rate": 0.42168674698795183,
+          "mean_generated_tokens": 1600.5301204819277,
+          "mean_total_tokens": 11141.0
+        },
+        "recovery": {
+          "eligible": 47,
+          "corrected": 30,
+          "recovered": 10,
+          "rate": 0.2127659574468085,
+          "eligible_ids": [
+            "0000_407_407872_qa_4",
+            "0000_458_458419_qa_3",
+            "0000_461_461615_qa_4",
+            "0000_526_526379_qa_1",
+            "0000_528_528067_qa_5",
+            "0000_541_541073_qa_1",
+            "0000_545_545324_qa_1",
+            "0000_549_549519_qa_1",
+            "0000_582_582934_qa_3",
+            "0000_603_603758_qa_1",
+            "0000_621_621324_qa_4",
+            "0000_649_649690_qa_4",
+            "0000_651_651325_qa_4",
+            "0000_682_682562_qa_2",
+            "0000_684_684849_qa_2",
+            "0000_684_684849_qa_3",
+            "0000_730_730302_qa_3",
+            "0000_731_731312_qa_3",
+            "0000_731_731973_qa_5",
+            "0000_761_761305_qa_2",
+            "0000_780_780974_qa_2",
+            "0000_791_791422_qa_3",
+            "0000_812_812048_qa_2",
+            "0000_816_816225_qa_3",
+            "0000_822_822279_qa_1",
+            "0000_838_838183_qa_2",
+            "0000_840_840617_qa_3",
+            "0000_847_847719_qa_3",
+            "0000_847_847719_qa_5",
+            "0000_856_856349_qa_4",
+            "0000_965_965367_qa_3",
+            "0001_004_1004716_qa_5",
+            "0001_069_1069844_qa_2",
+            "0001_176_1176622_qa_1",
+            "0001_181_1181828_qa_3",
+            "0001_238_1238983_qa_2",
+            "0001_264_1264151_qa_2",
+            "0001_325_1325260_qa_1",
+            "0001_364_1364973_qa_2",
+            "0001_436_1436410_qa_4",
+            "0001_665_1665514_qa_2",
+            "0001_668_1668567_qa_4",
+            "0001_672_1672543_qa_5",
+            "0001_892_1892658_qa_3",
+            "0001_893_1893978_qa_5",
+            "0001_895_1895893_qa_2",
+            "0001_912_1912867_qa_2"
+          ],
+          "corrected_ids": [
+            "0000_407_407872_qa_4",
+            "0000_458_458419_qa_3",
+            "0000_528_528067_qa_5",
+            "0000_545_545324_qa_1",
+            "0000_549_549519_qa_1",
+            "0000_582_582934_qa_3",
+            "0000_603_603758_qa_1",
+            "0000_649_649690_qa_4",
+            "0000_651_651325_qa_4",
+            "0000_682_682562_qa_2",
+            "0000_684_684849_qa_2",
+            "0000_684_684849_qa_3",
+            "0000_731_731312_qa_3",
+            "0000_780_780974_qa_2",
+            "0000_791_791422_qa_3",
+            "0000_812_812048_qa_2",
+            "0000_822_822279_qa_1",
+            "0000_838_838183_qa_2",
+            "0000_840_840617_qa_3",
+            "0000_847_847719_qa_3",
+            "0000_847_847719_qa_5",
+            "0000_856_856349_qa_4",
+            "0000_965_965367_qa_3",
+            "0001_176_1176622_qa_1",
+            "0001_238_1238983_qa_2",
+            "0001_264_1264151_qa_2",
+            "0001_665_1665514_qa_2",
+            "0001_672_1672543_qa_5",
+            "0001_893_1893978_qa_5",
+            "0001_895_1895893_qa_2"
+          ],
+          "recovered_ids": [
+            "0000_528_528067_qa_5",
+            "0000_603_603758_qa_1",
+            "0000_684_684849_qa_2",
+            "0000_731_731312_qa_3",
+            "0000_822_822279_qa_1",
+            "0000_838_838183_qa_2",
+            "0000_840_840617_qa_3",
+            "0000_847_847719_qa_5",
+            "0001_176_1176622_qa_1",
+            "0001_264_1264151_qa_2"
+          ],
+          "errors_by_source": {
+            "crowdflower/twitter-airline-sentiment": 1,
+            "uciml/el-nino-dataset": 1,
+            "gregorut/videogamesales": 3,
+            "uciml/adult-census-income": 2,
+            "blackecho/italy-earthquakes": 1,
+            "fbi-us/california-crime": 1,
+            "nsrose7224/crowdedness-at-the-campus-gym": 1,
+            "washingtonpost/police-shootings": 2,
+            "rio2016/olympic-games": 1,
+            "uciml/zoo-animal-classification": 1,
+            "rush4ratio/video-game-sales-with-ratings": 2,
+            "the-guardian/the-counted": 1,
+            "cms/hospital-general-information": 2,
+            "bazuka/census2001": 2,
+            "notgibs/500-greatest-albums-of-all-time-rolling-stone": 1,
+            "electoralcommission/brexit-results": 1,
+            "cbp/illegal-immigrants": 1,
+            "usdpic/execution-database": 1,
+            "sammy123/lower-back-pain-symptoms-dataset": 1,
+            "sovannt/world-bank-youth-unemployment": 1,
+            "uciml/sms-spam-collection-dataset": 1,
+            "uciml/glass": 5,
+            "benhamner/clinton-trump-tweets": 1,
+            "seanlahman/the-history-of-baseball": 1,
+            "anjalichappidi/tobacco-consumption": 1,
+            "jmataya/missingmigrants": 1,
+            "breana/bird-strikes": 1,
+            "mylesoneill/game-of-thrones": 1,
+            "mcdonalds/nutrition-facts": 1,
+            "crawford/80-cereals": 5,
+            "wduckett/moneyball-mlb-stats-19622012": 1,
+            "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": 1
+          }
+        },
+        "valid_by_source": {
+          "freecodecamp/2016-new-coder-survey-": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "crowdflower/twitter-airline-sentiment": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "berkeleyearth/climate-change-earth-surface-temperature-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sfu-summit/starcraft-ii-replay-analysis": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "uciml/el-nino-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "gregorut/videogamesales": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "fivethirtyeight/police-officer-deaths-in-the-us": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/adult-census-income": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "socathie/kickstarter-project-statistics": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "blackecho/italy-earthquakes": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "fbi-us/california-crime": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "nsrose7224/crowdedness-at-the-campus-gym": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "aljarah/xapi-edu-data": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "washingtonpost/police-shootings": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "yasiradnan/crime-classifcication": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "rio2016/olympic-games": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "zed9941/top-500-indian-cities": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "uciml/zoo-animal-classification": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rush4ratio/video-game-sales-with-ratings": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "the-guardian/the-counted": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cms/hospital-general-information": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "bazuka/census2001": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "notgibs/500-greatest-albums-of-all-time-rolling-stone": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "electoralcommission/brexit-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cbp/illegal-immigrants": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usgs/earthquake-database": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usdpic/execution-database": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sammy123/lower-back-pain-symptoms-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sovannt/world-bank-youth-unemployment": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "uciml/sms-spam-collection-dataset": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "uciml/glass": {
+            "tasks": 5,
+            "successes": 2,
+            "success_rate": 0.4
+          },
+          "benhamner/clinton-trump-tweets": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "seanlahman/the-history-of-baseball": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usdot/pipeline-accidents": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "primaryobjects/voicegender": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "ankit2106/uttar-pradesh-assembly-elections-2017": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "edx/course-study": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "anjalichappidi/tobacco-consumption": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "jmataya/missingmigrants": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "unsdsn/world-happiness": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "breana/bird-strikes": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "manasgarg/ipl": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "umichigan/world-religions": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/game-of-thrones": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mcdonalds/nutrition-facts": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "karthickveerakumar/boston-housing": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "datasnaek/league-of-legends": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "osmi/mental-health-in-tech-survey": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "crawford/80-cereals": {
+            "tasks": 6,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "residentmario/us-veteran-suicides": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "wduckett/moneyball-mlb-stats-19622012": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rtatman/5day-data-challenge-signup-survey-responses": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_994a94fa4fedf2b0f99b": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_7ff4db0726c38143d2ef": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a84427901c903dc0f5ab": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_34260de278e39a82c7d4": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_033516a2d7c3ddd763c8": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_51ad9386c54b6a123371": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "cluster_857ead3c1fbb400efbc9": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c0f0b6a17212fcf3a84c": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_183155d86fb060ded1cc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_d204472f64d71029696a": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_e86a5c051fbd7969f747": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_676e751e1e2a056fda16": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_5f395cc26d7561b7b5a2": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_82bf0e6b53b38f3e83fe": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_81c015ca2b59222f0cbe": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_f333b13e88e0cefe7c0b": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_fc719d6b766a98608b0c": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_cbe13273dcc2f07670d1": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_6165b83e0686dab5152a": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_5a336d06bef9adcf0c07": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_afa695e19f336f0a2f60": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "cluster_67f52a1809168182a3be": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c9e7d5f1c0a4f8402f94": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1b2148c393ae0e457322": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8856dd22028874a66ba1": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_2984080c38ab28e71d00": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_77bf50719ad324a1a6ef": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f073d68705b8759ef7e9": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac512ee400c02763db92": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "cluster_8fd3119724ae5bfc928c": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_bda9315aa2a1129758fe": {
+            "tasks": 5,
+            "successes": 2,
+            "success_rate": 0.4
+          },
+          "cluster_53b9bf25b6967d78c6ec": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9546827c9e51536cf058": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_096b09eb21f2f9a23a73": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_085dd75b9176933ef1f8": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_831abe2dba23dff41f64": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c319529b932d0845a284": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_41edfd4ddf0d334a28a2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_e7f3845320ade19f98db": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_0cbddb6ba935f79efe7a": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1cbac27a33a8a4348730": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_901bd306030f44defef4": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8e38476e61b9e2dd4a58": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_70a8ccbc8c2db99bec4a": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_340cedf26024426ee9b8": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_5ded53c3a15647600923": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_729121da0107ecd1b2fc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ec07d5d3680fe334f4f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_7861c1c5503e79b78f00": {
+            "tasks": 8,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_3429ac61a340084da5dc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9078f38ea8680ba35ade": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9f754875bc49c565c74c": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 85,
+            "total": 795377,
+            "mean": 9357.376470588235
+          },
+          "generated_tokens": {
+            "n": 85,
+            "total": 133526,
+            "mean": 1570.894117647059
+          },
+          "observation_tokens": {
+            "n": 85,
+            "total": 85222,
+            "mean": 1002.6117647058824
+          },
+          "total_tokens": {
+            "n": 85,
+            "total": 928903,
+            "mean": 10928.270588235295
+          },
+          "episode_seconds": {
+            "n": 85,
+            "total": 3861.4590769968927,
+            "mean": 45.4289303176105
+          },
+          "generation_seconds": {
+            "n": 85,
+            "total": 3737.1461385712028,
+            "mean": 43.966425159661206
+          },
+          "tool_seconds": {
+            "n": 85,
+            "total": 20.085063245147467,
+            "mean": 0.23629486170761727
+          },
+          "cpu_seconds": {
+            "n": 85,
+            "total": 100.26876600000001,
+            "mean": 1.1796325411764705
+          },
+          "startup_seconds": {
+            "n": 85,
+            "total": 90.0326567441225,
+            "mean": 1.0592077264014412
+          },
+          "wall_seconds": {
+            "n": 85,
+            "total": 3948.7934378758073,
+            "mean": 46.4563933867742
+          }
+        }
+      },
+      "B1": {
+        "assigned": 85,
+        "valid": {
+          "tasks": 81,
+          "successes": 31,
+          "success_rate": 0.38271604938271603
+        },
+        "common": {
+          "tasks": 80,
+          "successes": 31,
+          "success_rate": 0.3875
+        },
+        "success_bounds_all": [
+          0.36470588235294116,
+          0.4117647058823529
+        ],
+        "environment_failures": 4,
+        "environment_failure_ids": [
+          "0000_537_537525_qa_4",
+          "0000_651_651325_qa_3",
+          "0000_731_731973_qa_4",
+          "0001_481_1481274_qa_3"
+        ],
+        "timeouts": 1,
+        "invalid_outputs": 37,
+        "stop_reasons": {
+          "submit_answer": 43,
+          "turn_limit": 16,
+          "text": 1,
+          "env_failure": 4,
+          "token_limit": 21
+        },
+        "grade_methods": {
+          "exact": 26,
+          "miss": 13,
+          "invalid": 37,
+          "environment_failure": 4,
+          "numeric": 4,
+          "math_verify": 1
+        },
+        "behavior": {
+          "tool_calls": 490,
+          "mean_tool_calls": 6.049382716049383,
+          "invalid_tool_calls": 16,
+          "python_calls": 431,
+          "mean_python_calls": 5.320987654320987,
+          "python_errors": 61,
+          "python_error_rate": 0.14153132250580047,
+          "submitted": 43,
+          "submit_rate": 0.5308641975308642,
+          "answered": 44,
+          "answer_rate": 0.5432098765432098,
+          "turn_limit_rate": 0.19753086419753085,
+          "token_limit_rate": 0.25925925925925924,
+          "mean_generated_tokens": 1138.3950617283951,
+          "mean_total_tokens": 12629.814814814816
+        },
+        "recovery": {
+          "eligible": 25,
+          "corrected": 21,
+          "recovered": 7,
+          "rate": 0.28,
+          "eligible_ids": [
+            "0000_458_458419_qa_1",
+            "0000_458_458419_qa_3",
+            "0000_473_473331_qa_1",
+            "0000_651_651325_qa_4",
+            "0000_682_682562_qa_1",
+            "0000_682_682562_qa_2",
+            "0000_731_731312_qa_3",
+            "0000_731_731973_qa_5",
+            "0000_812_812048_qa_1",
+            "0000_812_812048_qa_2",
+            "0000_838_838183_qa_2",
+            "0000_856_856349_qa_4",
+            "0000_965_965367_qa_2",
+            "0001_238_1238983_qa_2",
+            "0001_264_1264151_qa_2",
+            "0001_325_1325260_qa_1",
+            "0001_364_1364973_qa_2",
+            "0001_439_1439907_qa_3",
+            "0001_446_1446067_qa_1",
+            "0001_640_1640467_qa_2",
+            "0001_668_1668567_qa_4",
+            "0001_892_1892658_qa_3",
+            "0001_895_1895893_qa_2",
+            "0001_904_1904638_qa_1",
+            "0001_918_1918012_qa_1"
+          ],
+          "corrected_ids": [
+            "0000_458_458419_qa_1",
+            "0000_458_458419_qa_3",
+            "0000_473_473331_qa_1",
+            "0000_651_651325_qa_4",
+            "0000_682_682562_qa_1",
+            "0000_682_682562_qa_2",
+            "0000_731_731312_qa_3",
+            "0000_731_731973_qa_5",
+            "0000_812_812048_qa_1",
+            "0000_812_812048_qa_2",
+            "0000_838_838183_qa_2",
+            "0000_856_856349_qa_4",
+            "0001_238_1238983_qa_2",
+            "0001_264_1264151_qa_2",
+            "0001_325_1325260_qa_1",
+            "0001_364_1364973_qa_2",
+            "0001_446_1446067_qa_1",
+            "0001_640_1640467_qa_2",
+            "0001_895_1895893_qa_2",
+            "0001_904_1904638_qa_1",
+            "0001_918_1918012_qa_1"
+          ],
+          "recovered_ids": [
+            "0000_651_651325_qa_4",
+            "0000_682_682562_qa_2",
+            "0000_731_731312_qa_3",
+            "0000_731_731973_qa_5",
+            "0000_838_838183_qa_2",
+            "0001_325_1325260_qa_1",
+            "0001_895_1895893_qa_2"
+          ],
+          "errors_by_source": {
+            "uciml/el-nino-dataset": 2,
+            "fivethirtyeight/police-officer-deaths-in-the-us": 1,
+            "rush4ratio/video-game-sales-with-ratings": 2,
+            "the-guardian/the-counted": 2,
+            "notgibs/500-greatest-albums-of-all-time-rolling-stone": 1,
+            "sammy123/lower-back-pain-symptoms-dataset": 2,
+            "uciml/sms-spam-collection-dataset": 1,
+            "benhamner/clinton-trump-tweets": 1,
+            "seanlahman/the-history-of-baseball": 1,
+            "anjalichappidi/tobacco-consumption": 1,
+            "jmataya/missingmigrants": 1,
+            "breana/bird-strikes": 1,
+            "mylesoneill/game-of-thrones": 1,
+            "karthickveerakumar/boston-housing": 1,
+            "nsrose7224/crowdedness-at-the-campus-gym": 1,
+            "osmi/mental-health-in-tech-survey": 1,
+            "crawford/80-cereals": 3,
+            "wduckett/moneyball-mlb-stats-19622012": 1,
+            "rtatman/5day-data-challenge-signup-survey-responses": 1
+          }
+        },
+        "valid_by_source": {
+          "freecodecamp/2016-new-coder-survey-": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "crowdflower/twitter-airline-sentiment": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "berkeleyearth/climate-change-earth-surface-temperature-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sfu-summit/starcraft-ii-replay-analysis": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "uciml/el-nino-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "gregorut/videogamesales": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "fivethirtyeight/police-officer-deaths-in-the-us": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/adult-census-income": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "blackecho/italy-earthquakes": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "fbi-us/california-crime": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "nsrose7224/crowdedness-at-the-campus-gym": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "aljarah/xapi-edu-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "washingtonpost/police-shootings": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "yasiradnan/crime-classifcication": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "rio2016/olympic-games": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "zed9941/top-500-indian-cities": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "uciml/zoo-animal-classification": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "rush4ratio/video-game-sales-with-ratings": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "the-guardian/the-counted": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cms/hospital-general-information": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "bazuka/census2001": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "notgibs/500-greatest-albums-of-all-time-rolling-stone": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "electoralcommission/brexit-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cbp/illegal-immigrants": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usgs/earthquake-database": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "usdpic/execution-database": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sammy123/lower-back-pain-symptoms-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sovannt/world-bank-youth-unemployment": {
+            "tasks": 3,
+            "successes": 1,
+            "success_rate": 0.3333333333333333
+          },
+          "uciml/sms-spam-collection-dataset": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "uciml/glass": {
+            "tasks": 5,
+            "successes": 4,
+            "success_rate": 0.8
+          },
+          "benhamner/clinton-trump-tweets": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "seanlahman/the-history-of-baseball": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usdot/pipeline-accidents": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "primaryobjects/voicegender": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "ankit2106/uttar-pradesh-assembly-elections-2017": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "edx/course-study": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "anjalichappidi/tobacco-consumption": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "jmataya/missingmigrants": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "unsdsn/world-happiness": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "breana/bird-strikes": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "manasgarg/ipl": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "umichigan/world-religions": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/game-of-thrones": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mcdonalds/nutrition-facts": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "karthickveerakumar/boston-housing": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "datasnaek/league-of-legends": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "osmi/mental-health-in-tech-survey": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "crawford/80-cereals": {
+            "tasks": 6,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "residentmario/us-veteran-suicides": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "wduckett/moneyball-mlb-stats-19622012": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "rtatman/5day-data-challenge-signup-survey-responses": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_994a94fa4fedf2b0f99b": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_7ff4db0726c38143d2ef": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_a84427901c903dc0f5ab": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_34260de278e39a82c7d4": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_033516a2d7c3ddd763c8": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_51ad9386c54b6a123371": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "cluster_857ead3c1fbb400efbc9": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c0f0b6a17212fcf3a84c": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_d204472f64d71029696a": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_e86a5c051fbd7969f747": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_676e751e1e2a056fda16": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_5f395cc26d7561b7b5a2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_82bf0e6b53b38f3e83fe": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_81c015ca2b59222f0cbe": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_f333b13e88e0cefe7c0b": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_fc719d6b766a98608b0c": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_cbe13273dcc2f07670d1": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_6165b83e0686dab5152a": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_5a336d06bef9adcf0c07": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_afa695e19f336f0a2f60": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "cluster_67f52a1809168182a3be": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c9e7d5f1c0a4f8402f94": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1b2148c393ae0e457322": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8856dd22028874a66ba1": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_2984080c38ab28e71d00": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_77bf50719ad324a1a6ef": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f073d68705b8759ef7e9": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac512ee400c02763db92": {
+            "tasks": 3,
+            "successes": 1,
+            "success_rate": 0.3333333333333333
+          },
+          "cluster_8fd3119724ae5bfc928c": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_bda9315aa2a1129758fe": {
+            "tasks": 5,
+            "successes": 4,
+            "success_rate": 0.8
+          },
+          "cluster_53b9bf25b6967d78c6ec": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9546827c9e51536cf058": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_096b09eb21f2f9a23a73": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_085dd75b9176933ef1f8": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_831abe2dba23dff41f64": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c319529b932d0845a284": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_41edfd4ddf0d334a28a2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_e7f3845320ade19f98db": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_0cbddb6ba935f79efe7a": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_1cbac27a33a8a4348730": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_901bd306030f44defef4": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8e38476e61b9e2dd4a58": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_70a8ccbc8c2db99bec4a": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_340cedf26024426ee9b8": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_5ded53c3a15647600923": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_729121da0107ecd1b2fc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ec07d5d3680fe334f4f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_7861c1c5503e79b78f00": {
+            "tasks": 8,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_3429ac61a340084da5dc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9078f38ea8680ba35ade": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_9f754875bc49c565c74c": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 85,
+            "total": 937531,
+            "mean": 11029.776470588235
+          },
+          "generated_tokens": {
+            "n": 85,
+            "total": 93135,
+            "mean": 1095.7058823529412
+          },
+          "observation_tokens": {
+            "n": 85,
+            "total": 97425,
+            "mean": 1146.1764705882354
+          },
+          "total_tokens": {
+            "n": 85,
+            "total": 1030666,
+            "mean": 12125.482352941177
+          },
+          "episode_seconds": {
+            "n": 85,
+            "total": 2767.4764833040535,
+            "mean": 32.55854686240063
+          },
+          "generation_seconds": {
+            "n": 85,
+            "total": 2599.8121310546994,
+            "mean": 30.58602507123176
+          },
+          "tool_seconds": {
+            "n": 85,
+            "total": 40.93186052516103,
+            "mean": 0.4815513002960121
+          },
+          "cpu_seconds": {
+            "n": 85,
+            "total": 111.923465,
+            "mean": 1.3167466470588236
+          },
+          "startup_seconds": {
+            "n": 85,
+            "total": 102.964744143188,
+            "mean": 1.2113499310963294
+          },
+          "wall_seconds": {
+            "n": 85,
+            "total": 2878.209438405931,
+            "mean": 33.86128751065801
+          }
+        }
+      },
+      "A1": {
+        "assigned": 85,
+        "valid": {
+          "tasks": 83,
+          "successes": 25,
+          "success_rate": 0.30120481927710846
+        },
+        "common": {
+          "tasks": 80,
+          "successes": 25,
+          "success_rate": 0.3125
+        },
+        "success_bounds_all": [
+          0.29411764705882354,
+          0.3176470588235294
+        ],
+        "environment_failures": 2,
+        "environment_failure_ids": [
+          "0000_651_651325_qa_3",
+          "0001_481_1481274_qa_3"
+        ],
+        "timeouts": 0,
+        "invalid_outputs": 54,
+        "stop_reasons": {
+          "submit_answer": 29,
+          "turn_limit": 42,
+          "env_failure": 2,
+          "token_limit": 12
+        },
+        "grade_methods": {
+          "exact": 23,
+          "miss": 4,
+          "invalid": 54,
+          "environment_failure": 2,
+          "numeric": 2
+        },
+        "behavior": {
+          "tool_calls": 639,
+          "mean_tool_calls": 7.698795180722891,
+          "invalid_tool_calls": 42,
+          "python_calls": 568,
+          "mean_python_calls": 6.843373493975903,
+          "python_errors": 85,
+          "python_error_rate": 0.14964788732394366,
+          "submitted": 29,
+          "submit_rate": 0.3493975903614458,
+          "answered": 29,
+          "answer_rate": 0.3493975903614458,
+          "turn_limit_rate": 0.5060240963855421,
+          "token_limit_rate": 0.14457831325301204,
+          "mean_generated_tokens": 501.0,
+          "mean_total_tokens": 14676.301204819278
+        },
+        "recovery": {
+          "eligible": 17,
+          "corrected": 8,
+          "recovered": 2,
+          "rate": 0.11764705882352941,
+          "eligible_ids": [
+            "0000_458_458419_qa_1",
+            "0000_458_458419_qa_3",
+            "0000_603_603758_qa_1",
+            "0000_682_682562_qa_1",
+            "0000_682_682562_qa_2",
+            "0000_731_731312_qa_3",
+            "0000_816_816225_qa_3",
+            "0000_838_838183_qa_2",
+            "0001_069_1069844_qa_2",
+            "0001_102_1102505_qa_1",
+            "0001_176_1176622_qa_1",
+            "0001_264_1264151_qa_2",
+            "0001_364_1364973_qa_2",
+            "0001_446_1446067_qa_1",
+            "0001_640_1640467_qa_2",
+            "0001_892_1892658_qa_3",
+            "0001_912_1912867_qa_2"
+          ],
+          "corrected_ids": [
+            "0000_458_458419_qa_3",
+            "0000_603_603758_qa_1",
+            "0000_731_731312_qa_3",
+            "0000_816_816225_qa_3",
+            "0001_102_1102505_qa_1",
+            "0001_176_1176622_qa_1",
+            "0001_264_1264151_qa_2",
+            "0001_446_1446067_qa_1"
+          ],
+          "recovered_ids": [
+            "0000_731_731312_qa_3",
+            "0001_264_1264151_qa_2"
+          ],
+          "errors_by_source": {
+            "uciml/el-nino-dataset": 2,
+            "rio2016/olympic-games": 1,
+            "the-guardian/the-counted": 2,
+            "notgibs/500-greatest-albums-of-all-time-rolling-stone": 1,
+            "uciml/adult-census-income": 1,
+            "uciml/sms-spam-collection-dataset": 1,
+            "bazuka/census2001": 1,
+            "ankit2106/uttar-pradesh-assembly-elections-2017": 1,
+            "gregorut/videogamesales": 1,
+            "jmataya/missingmigrants": 1,
+            "mylesoneill/game-of-thrones": 1,
+            "nsrose7224/crowdedness-at-the-campus-gym": 1,
+            "osmi/mental-health-in-tech-survey": 1,
+            "crawford/80-cereals": 1,
+            "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": 1
+          }
+        },
+        "valid_by_source": {
+          "freecodecamp/2016-new-coder-survey-": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "crowdflower/twitter-airline-sentiment": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "berkeleyearth/climate-change-earth-surface-temperature-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sfu-summit/starcraft-ii-replay-analysis": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/el-nino-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "gregorut/videogamesales": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "fivethirtyeight/police-officer-deaths-in-the-us": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/adult-census-income": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "socathie/kickstarter-project-statistics": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "blackecho/italy-earthquakes": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "fbi-us/california-crime": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "nsrose7224/crowdedness-at-the-campus-gym": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "aljarah/xapi-edu-data": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "washingtonpost/police-shootings": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "yasiradnan/crime-classifcication": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "rio2016/olympic-games": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "zed9941/top-500-indian-cities": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "uciml/zoo-animal-classification": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "rush4ratio/video-game-sales-with-ratings": {
+            "tasks": 3,
+            "successes": 1,
+            "success_rate": 0.3333333333333333
+          },
+          "the-guardian/the-counted": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cms/hospital-general-information": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "bazuka/census2001": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "notgibs/500-greatest-albums-of-all-time-rolling-stone": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "electoralcommission/brexit-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cbp/illegal-immigrants": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usgs/earthquake-database": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "usdpic/execution-database": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sammy123/lower-back-pain-symptoms-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sovannt/world-bank-youth-unemployment": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "uciml/sms-spam-collection-dataset": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/glass": {
+            "tasks": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          },
+          "benhamner/clinton-trump-tweets": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "seanlahman/the-history-of-baseball": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usdot/pipeline-accidents": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "primaryobjects/voicegender": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "ankit2106/uttar-pradesh-assembly-elections-2017": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "edx/course-study": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "anjalichappidi/tobacco-consumption": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "jmataya/missingmigrants": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "unsdsn/world-happiness": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "breana/bird-strikes": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "manasgarg/ipl": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "umichigan/world-religions": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/game-of-thrones": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mcdonalds/nutrition-facts": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "karthickveerakumar/boston-housing": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "datasnaek/league-of-legends": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "osmi/mental-health-in-tech-survey": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "crawford/80-cereals": {
+            "tasks": 6,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "residentmario/us-veteran-suicides": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "wduckett/moneyball-mlb-stats-19622012": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rtatman/5day-data-challenge-signup-survey-responses": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_994a94fa4fedf2b0f99b": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_7ff4db0726c38143d2ef": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a84427901c903dc0f5ab": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_34260de278e39a82c7d4": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_033516a2d7c3ddd763c8": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_51ad9386c54b6a123371": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "cluster_857ead3c1fbb400efbc9": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c0f0b6a17212fcf3a84c": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_183155d86fb060ded1cc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_d204472f64d71029696a": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_e86a5c051fbd7969f747": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_676e751e1e2a056fda16": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_5f395cc26d7561b7b5a2": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_82bf0e6b53b38f3e83fe": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_81c015ca2b59222f0cbe": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_f333b13e88e0cefe7c0b": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_fc719d6b766a98608b0c": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_cbe13273dcc2f07670d1": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_6165b83e0686dab5152a": {
+            "tasks": 3,
+            "successes": 1,
+            "success_rate": 0.3333333333333333
+          },
+          "cluster_5a336d06bef9adcf0c07": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_afa695e19f336f0a2f60": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "cluster_67f52a1809168182a3be": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c9e7d5f1c0a4f8402f94": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1b2148c393ae0e457322": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8856dd22028874a66ba1": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_2984080c38ab28e71d00": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_77bf50719ad324a1a6ef": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f073d68705b8759ef7e9": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac512ee400c02763db92": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "cluster_8fd3119724ae5bfc928c": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_bda9315aa2a1129758fe": {
+            "tasks": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          },
+          "cluster_53b9bf25b6967d78c6ec": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9546827c9e51536cf058": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_096b09eb21f2f9a23a73": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_085dd75b9176933ef1f8": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_831abe2dba23dff41f64": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c319529b932d0845a284": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_41edfd4ddf0d334a28a2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_e7f3845320ade19f98db": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_0cbddb6ba935f79efe7a": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1cbac27a33a8a4348730": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_901bd306030f44defef4": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8e38476e61b9e2dd4a58": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_70a8ccbc8c2db99bec4a": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_340cedf26024426ee9b8": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_5ded53c3a15647600923": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_729121da0107ecd1b2fc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ec07d5d3680fe334f4f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_7861c1c5503e79b78f00": {
+            "tasks": 8,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_3429ac61a340084da5dc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9078f38ea8680ba35ade": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9f754875bc49c565c74c": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 85,
+            "total": 1183131,
+            "mean": 13919.188235294117
+          },
+          "generated_tokens": {
+            "n": 85,
+            "total": 42081,
+            "mean": 495.0705882352941
+          },
+          "observation_tokens": {
+            "n": 85,
+            "total": 125066,
+            "mean": 1471.3647058823528
+          },
+          "total_tokens": {
+            "n": 85,
+            "total": 1225212,
+            "mean": 14414.258823529412
+          },
+          "episode_seconds": {
+            "n": 85,
+            "total": 1387.2141711749136,
+            "mean": 16.320166719704865
+          },
+          "generation_seconds": {
+            "n": 85,
+            "total": 1205.0495096445084,
+            "mean": 14.177053054641275
+          },
+          "tool_seconds": {
+            "n": 85,
+            "total": 13.934150993824005,
+            "mean": 0.16393118816263536
+          },
+          "cpu_seconds": {
+            "n": 85,
+            "total": 95.78558600000004,
+            "mean": 1.1268892470588234
+          },
+          "startup_seconds": {
+            "n": 85,
+            "total": 127.8941376209259,
+            "mean": 1.5046369131873636
+          },
+          "wall_seconds": {
+            "n": 85,
+            "total": 1456.2776503413916,
+            "mean": 17.13267823931049
+          }
+        }
+      },
+      "A2": {
+        "assigned": 85,
+        "valid": {
+          "tasks": 81,
+          "successes": 31,
+          "success_rate": 0.38271604938271603
+        },
+        "common": {
+          "tasks": 80,
+          "successes": 31,
+          "success_rate": 0.3875
+        },
+        "success_bounds_all": [
+          0.36470588235294116,
+          0.4117647058823529
+        ],
+        "environment_failures": 4,
+        "environment_failure_ids": [
+          "0000_537_537525_qa_4",
+          "0000_651_651325_qa_3",
+          "0001_481_1481274_qa_3",
+          "0001_893_1893978_qa_5"
+        ],
+        "timeouts": 0,
+        "invalid_outputs": 42,
+        "stop_reasons": {
+          "submit_answer": 39,
+          "turn_limit": 36,
+          "env_failure": 4,
+          "token_limit": 6
+        },
+        "grade_methods": {
+          "exact": 27,
+          "invalid": 42,
+          "miss": 8,
+          "environment_failure": 4,
+          "numeric": 4
+        },
+        "behavior": {
+          "tool_calls": 593,
+          "mean_tool_calls": 7.320987654320987,
+          "invalid_tool_calls": 36,
+          "python_calls": 518,
+          "mean_python_calls": 6.395061728395062,
+          "python_errors": 60,
+          "python_error_rate": 0.11583011583011583,
+          "submitted": 39,
+          "submit_rate": 0.48148148148148145,
+          "answered": 39,
+          "answer_rate": 0.48148148148148145,
+          "turn_limit_rate": 0.4444444444444444,
+          "token_limit_rate": 0.07407407407407407,
+          "mean_generated_tokens": 710.4197530864197,
+          "mean_total_tokens": 13040.432098765432
+        },
+        "recovery": {
+          "eligible": 19,
+          "corrected": 14,
+          "recovered": 5,
+          "rate": 0.2631578947368421,
+          "eligible_ids": [
+            "0000_458_458419_qa_1",
+            "0000_458_458419_qa_3",
+            "0000_541_541073_qa_1",
+            "0000_682_682562_qa_1",
+            "0000_682_682562_qa_2",
+            "0000_731_731312_qa_3",
+            "0000_838_838183_qa_2",
+            "0000_847_847719_qa_3",
+            "0001_004_1004716_qa_5",
+            "0001_069_1069844_qa_2",
+            "0001_181_1181828_qa_3",
+            "0001_238_1238983_qa_2",
+            "0001_264_1264151_qa_2",
+            "0001_347_1347384_qa_1",
+            "0001_364_1364973_qa_2",
+            "0001_439_1439907_qa_3",
+            "0001_892_1892658_qa_3",
+            "0001_895_1895893_qa_2",
+            "0001_918_1918012_qa_1"
+          ],
+          "corrected_ids": [
+            "0000_458_458419_qa_1",
+            "0000_458_458419_qa_3",
+            "0000_541_541073_qa_1",
+            "0000_682_682562_qa_1",
+            "0000_682_682562_qa_2",
+            "0000_731_731312_qa_3",
+            "0000_838_838183_qa_2",
+            "0000_847_847719_qa_3",
+            "0001_069_1069844_qa_2",
+            "0001_181_1181828_qa_3",
+            "0001_238_1238983_qa_2",
+            "0001_264_1264151_qa_2",
+            "0001_347_1347384_qa_1",
+            "0001_918_1918012_qa_1"
+          ],
+          "recovered_ids": [
+            "0000_541_541073_qa_1",
+            "0000_682_682562_qa_1",
+            "0000_731_731312_qa_3",
+            "0000_838_838183_qa_2",
+            "0001_264_1264151_qa_2"
+          ],
+          "errors_by_source": {
+            "uciml/el-nino-dataset": 2,
+            "blackecho/italy-earthquakes": 1,
+            "the-guardian/the-counted": 2,
+            "notgibs/500-greatest-albums-of-all-time-rolling-stone": 1,
+            "uciml/sms-spam-collection-dataset": 1,
+            "uciml/glass": 3,
+            "bazuka/census2001": 1,
+            "anjalichappidi/tobacco-consumption": 1,
+            "jmataya/missingmigrants": 1,
+            "umichigan/world-religions": 1,
+            "mylesoneill/game-of-thrones": 1,
+            "karthickveerakumar/boston-housing": 1,
+            "crawford/80-cereals": 2,
+            "wduckett/moneyball-mlb-stats-19622012": 1
+          }
+        },
+        "valid_by_source": {
+          "freecodecamp/2016-new-coder-survey-": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "crowdflower/twitter-airline-sentiment": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "berkeleyearth/climate-change-earth-surface-temperature-data": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sfu-summit/starcraft-ii-replay-analysis": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "uciml/el-nino-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "gregorut/videogamesales": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "fivethirtyeight/police-officer-deaths-in-the-us": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "uciml/adult-census-income": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "blackecho/italy-earthquakes": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "fbi-us/california-crime": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "nsrose7224/crowdedness-at-the-campus-gym": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "aljarah/xapi-edu-data": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "washingtonpost/police-shootings": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "yasiradnan/crime-classifcication": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "rio2016/olympic-games": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "zed9941/top-500-indian-cities": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "uciml/zoo-animal-classification": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "rush4ratio/video-game-sales-with-ratings": {
+            "tasks": 3,
+            "successes": 1,
+            "success_rate": 0.3333333333333333
+          },
+          "the-guardian/the-counted": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cms/hospital-general-information": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "bazuka/census2001": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "notgibs/500-greatest-albums-of-all-time-rolling-stone": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "electoralcommission/brexit-results": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cbp/illegal-immigrants": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "usgs/earthquake-database": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "usdpic/execution-database": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sammy123/lower-back-pain-symptoms-dataset": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "sovannt/world-bank-youth-unemployment": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "uciml/sms-spam-collection-dataset": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "uciml/glass": {
+            "tasks": 5,
+            "successes": 2,
+            "success_rate": 0.4
+          },
+          "benhamner/clinton-trump-tweets": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "seanlahman/the-history-of-baseball": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "usdot/pipeline-accidents": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "primaryobjects/voicegender": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "ankit2106/uttar-pradesh-assembly-elections-2017": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "edx/course-study": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "anjalichappidi/tobacco-consumption": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "jmataya/missingmigrants": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "unsdsn/world-happiness": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "breana/bird-strikes": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "manasgarg/ipl": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "umichigan/world-religions": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mylesoneill/game-of-thrones": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "mcdonalds/nutrition-facts": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "karthickveerakumar/boston-housing": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "datasnaek/league-of-legends": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "osmi/mental-health-in-tech-survey": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "crawford/80-cereals": {
+            "tasks": 5,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "residentmario/us-veteran-suicides": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "wduckett/moneyball-mlb-stats-19622012": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "rtatman/5day-data-challenge-signup-survey-responses": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "valid_by_cluster": {
+          "cluster_994a94fa4fedf2b0f99b": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_7ff4db0726c38143d2ef": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_a84427901c903dc0f5ab": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_34260de278e39a82c7d4": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_033516a2d7c3ddd763c8": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_51ad9386c54b6a123371": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "cluster_857ead3c1fbb400efbc9": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c0f0b6a17212fcf3a84c": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_d204472f64d71029696a": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_e86a5c051fbd7969f747": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_676e751e1e2a056fda16": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_5f395cc26d7561b7b5a2": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_82bf0e6b53b38f3e83fe": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_81c015ca2b59222f0cbe": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_f333b13e88e0cefe7c0b": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_fc719d6b766a98608b0c": {
+            "tasks": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          },
+          "cluster_cbe13273dcc2f07670d1": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_6165b83e0686dab5152a": {
+            "tasks": 3,
+            "successes": 1,
+            "success_rate": 0.3333333333333333
+          },
+          "cluster_5a336d06bef9adcf0c07": {
+            "tasks": 2,
+            "successes": 1,
+            "success_rate": 0.5
+          },
+          "cluster_afa695e19f336f0a2f60": {
+            "tasks": 3,
+            "successes": 3,
+            "success_rate": 1.0
+          },
+          "cluster_67f52a1809168182a3be": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c9e7d5f1c0a4f8402f94": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1b2148c393ae0e457322": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8856dd22028874a66ba1": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_2984080c38ab28e71d00": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_77bf50719ad324a1a6ef": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_f073d68705b8759ef7e9": {
+            "tasks": 2,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ac512ee400c02763db92": {
+            "tasks": 3,
+            "successes": 2,
+            "success_rate": 0.6666666666666666
+          },
+          "cluster_8fd3119724ae5bfc928c": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_bda9315aa2a1129758fe": {
+            "tasks": 5,
+            "successes": 2,
+            "success_rate": 0.4
+          },
+          "cluster_53b9bf25b6967d78c6ec": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9546827c9e51536cf058": {
+            "tasks": 3,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_096b09eb21f2f9a23a73": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_085dd75b9176933ef1f8": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_831abe2dba23dff41f64": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_c319529b932d0845a284": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_41edfd4ddf0d334a28a2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_e7f3845320ade19f98db": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_0cbddb6ba935f79efe7a": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_1cbac27a33a8a4348730": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_901bd306030f44defef4": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_8e38476e61b9e2dd4a58": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_70a8ccbc8c2db99bec4a": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_340cedf26024426ee9b8": {
+            "tasks": 1,
+            "successes": 1,
+            "success_rate": 1.0
+          },
+          "cluster_5ded53c3a15647600923": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_729121da0107ecd1b2fc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_ec07d5d3680fe334f4f2": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_7861c1c5503e79b78f00": {
+            "tasks": 7,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_3429ac61a340084da5dc": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9078f38ea8680ba35ade": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          },
+          "cluster_9f754875bc49c565c74c": {
+            "tasks": 1,
+            "successes": 0,
+            "success_rate": 0.0
+          }
+        },
+        "cost": {
+          "input_tokens": {
+            "n": 85,
+            "total": 1010870,
+            "mean": 11892.588235294117
+          },
+          "generated_tokens": {
+            "n": 85,
+            "total": 58243,
+            "mean": 685.2117647058824
+          },
+          "observation_tokens": {
+            "n": 85,
+            "total": 97101,
+            "mean": 1142.3647058823528
+          },
+          "total_tokens": {
+            "n": 85,
+            "total": 1069113,
+            "mean": 12577.8
+          },
+          "episode_seconds": {
+            "n": 85,
+            "total": 1922.9985276088119,
+            "mean": 22.623512089515433
+          },
+          "generation_seconds": {
+            "n": 85,
+            "total": 1728.5419347584248,
+            "mean": 20.335787467746172
+          },
+          "tool_seconds": {
+            "n": 85,
+            "total": 9.916683237999678,
+            "mean": 0.11666686162352562
+          },
+          "cpu_seconds": {
+            "n": 85,
+            "total": 95.63626899999997,
+            "mean": 1.1251325764705882
+          },
+          "startup_seconds": {
+            "n": 85,
+            "total": 140.05546704307199,
+            "mean": 1.6477113769773175
+          },
+          "wall_seconds": {
+            "n": 85,
+            "total": 2010.579791173339,
+            "mean": 23.65387989615693
+          }
+        }
+      }
+    },
+    "paired": {
+      "B0": {
+        "counts": {
+          "both_fail": 47,
+          "improved": 12,
+          "regressed": 2,
+          "both_success": 19,
+          "unpaired": 5
+        },
+        "tasks": 80,
+        "clusters": 51,
+        "delta": 0.125,
+        "cluster_ci95": [
+          0.0375,
+          0.225827956989247
+        ],
+        "source_macro_delta": 0.14102564102564102,
+        "by_source": {
+          "freecodecamp/2016-new-coder-survey-": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crowdflower/twitter-airline-sentiment": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "berkeleyearth/climate-change-earth-surface-temperature-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "sfu-summit/starcraft-ii-replay-analysis": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/el-nino-dataset": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "gregorut/videogamesales": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "fivethirtyeight/police-officer-deaths-in-the-us": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/adult-census-income": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "blackecho/italy-earthquakes": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "fbi-us/california-crime": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "nsrose7224/crowdedness-at-the-campus-gym": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "aljarah/xapi-edu-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "washingtonpost/police-shootings": {
+            "tasks": 2,
+            "delta": 1
+          },
+          "yasiradnan/crime-classifcication": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "rio2016/olympic-games": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "zed9941/top-500-indian-cities": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "uciml/zoo-animal-classification": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "rush4ratio/video-game-sales-with-ratings": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "the-guardian/the-counted": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cms/hospital-general-information": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "bazuka/census2001": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "notgibs/500-greatest-albums-of-all-time-rolling-stone": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "electoralcommission/brexit-results": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cbp/illegal-immigrants": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "usgs/earthquake-database": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "usdpic/execution-database": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "sammy123/lower-back-pain-symptoms-dataset": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "sovannt/world-bank-youth-unemployment": {
+            "tasks": 3,
+            "delta": -0.3333333333333333
+          },
+          "uciml/sms-spam-collection-dataset": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/glass": {
+            "tasks": 5,
+            "delta": 0
+          },
+          "benhamner/clinton-trump-tweets": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "seanlahman/the-history-of-baseball": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "usdot/pipeline-accidents": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "primaryobjects/voicegender": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "ankit2106/uttar-pradesh-assembly-elections-2017": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "edx/course-study": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "anjalichappidi/tobacco-consumption": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "jmataya/missingmigrants": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "unsdsn/world-happiness": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "breana/bird-strikes": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "manasgarg/ipl": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "umichigan/world-religions": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mylesoneill/game-of-thrones": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mcdonalds/nutrition-facts": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "karthickveerakumar/boston-housing": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "datasnaek/league-of-legends": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "osmi/mental-health-in-tech-survey": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crawford/80-cereals": {
+            "tasks": 5,
+            "delta": 0
+          },
+          "residentmario/us-veteran-suicides": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "wduckett/moneyball-mlb-stats-19622012": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rtatman/5day-data-challenge-signup-survey-responses": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": {
+            "tasks": 2,
+            "delta": 0
+          }
+        },
+        "by_cluster": {
+          "cluster_994a94fa4fedf2b0f99b": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_7ff4db0726c38143d2ef": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a84427901c903dc0f5ab": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_34260de278e39a82c7d4": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_033516a2d7c3ddd763c8": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_51ad9386c54b6a123371": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "cluster_857ead3c1fbb400efbc9": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_c0f0b6a17212fcf3a84c": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_d204472f64d71029696a": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_e86a5c051fbd7969f747": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_676e751e1e2a056fda16": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_5f395cc26d7561b7b5a2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_82bf0e6b53b38f3e83fe": {
+            "tasks": 2,
+            "delta": 1
+          },
+          "cluster_81c015ca2b59222f0cbe": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_f333b13e88e0cefe7c0b": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "cluster_fc719d6b766a98608b0c": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_cbe13273dcc2f07670d1": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_6165b83e0686dab5152a": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_5a336d06bef9adcf0c07": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_afa695e19f336f0a2f60": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "cluster_67f52a1809168182a3be": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_c9e7d5f1c0a4f8402f94": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1b2148c393ae0e457322": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_8856dd22028874a66ba1": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_2984080c38ab28e71d00": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_77bf50719ad324a1a6ef": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_f073d68705b8759ef7e9": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_ac512ee400c02763db92": {
+            "tasks": 3,
+            "delta": -0.3333333333333333
+          },
+          "cluster_8fd3119724ae5bfc928c": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_bda9315aa2a1129758fe": {
+            "tasks": 5,
+            "delta": 0
+          },
+          "cluster_53b9bf25b6967d78c6ec": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9546827c9e51536cf058": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "cluster_096b09eb21f2f9a23a73": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_085dd75b9176933ef1f8": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_831abe2dba23dff41f64": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_c319529b932d0845a284": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_41edfd4ddf0d334a28a2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_e7f3845320ade19f98db": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_0cbddb6ba935f79efe7a": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1cbac27a33a8a4348730": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_901bd306030f44defef4": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_8e38476e61b9e2dd4a58": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_70a8ccbc8c2db99bec4a": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_340cedf26024426ee9b8": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_5ded53c3a15647600923": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_729121da0107ecd1b2fc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ec07d5d3680fe334f4f2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_7861c1c5503e79b78f00": {
+            "tasks": 7,
+            "delta": 0
+          },
+          "cluster_3429ac61a340084da5dc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9078f38ea8680ba35ade": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9f754875bc49c565c74c": {
+            "tasks": 1,
+            "delta": 0
+          }
+        }
+      },
+      "B1": {
+        "counts": {
+          "both_fail": 41,
+          "improved": 8,
+          "regressed": 8,
+          "both_success": 23,
+          "unpaired": 5
+        },
+        "tasks": 80,
+        "clusters": 51,
+        "delta": 0.0,
+        "cluster_ci95": [
+          -0.10129099539700805,
+          0.10526315789473684
+        ],
+        "source_macro_delta": 0.017948717948717947,
+        "by_source": {
+          "freecodecamp/2016-new-coder-survey-": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crowdflower/twitter-airline-sentiment": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "berkeleyearth/climate-change-earth-surface-temperature-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "sfu-summit/starcraft-ii-replay-analysis": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/el-nino-dataset": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "gregorut/videogamesales": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "fivethirtyeight/police-officer-deaths-in-the-us": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/adult-census-income": {
+            "tasks": 2,
+            "delta": -0.5
+          },
+          "blackecho/italy-earthquakes": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "fbi-us/california-crime": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "nsrose7224/crowdedness-at-the-campus-gym": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "aljarah/xapi-edu-data": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "washingtonpost/police-shootings": {
+            "tasks": 2,
+            "delta": 1
+          },
+          "yasiradnan/crime-classifcication": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "rio2016/olympic-games": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zed9941/top-500-indian-cities": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "uciml/zoo-animal-classification": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rush4ratio/video-game-sales-with-ratings": {
+            "tasks": 2,
+            "delta": -0.5
+          },
+          "the-guardian/the-counted": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cms/hospital-general-information": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "bazuka/census2001": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "notgibs/500-greatest-albums-of-all-time-rolling-stone": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "electoralcommission/brexit-results": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cbp/illegal-immigrants": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "usgs/earthquake-database": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "usdpic/execution-database": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "sammy123/lower-back-pain-symptoms-dataset": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "sovannt/world-bank-youth-unemployment": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "uciml/sms-spam-collection-dataset": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/glass": {
+            "tasks": 5,
+            "delta": -0.4
+          },
+          "benhamner/clinton-trump-tweets": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "seanlahman/the-history-of-baseball": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "usdot/pipeline-accidents": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "primaryobjects/voicegender": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "ankit2106/uttar-pradesh-assembly-elections-2017": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "edx/course-study": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "anjalichappidi/tobacco-consumption": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "jmataya/missingmigrants": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "unsdsn/world-happiness": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "breana/bird-strikes": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "manasgarg/ipl": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "umichigan/world-religions": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mylesoneill/game-of-thrones": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mcdonalds/nutrition-facts": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "karthickveerakumar/boston-housing": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "datasnaek/league-of-legends": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "osmi/mental-health-in-tech-survey": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crawford/80-cereals": {
+            "tasks": 5,
+            "delta": 0
+          },
+          "residentmario/us-veteran-suicides": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "wduckett/moneyball-mlb-stats-19622012": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "rtatman/5day-data-challenge-signup-survey-responses": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": {
+            "tasks": 2,
+            "delta": 0
+          }
+        },
+        "by_cluster": {
+          "cluster_994a94fa4fedf2b0f99b": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_7ff4db0726c38143d2ef": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "cluster_a84427901c903dc0f5ab": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_34260de278e39a82c7d4": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_033516a2d7c3ddd763c8": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_51ad9386c54b6a123371": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "cluster_857ead3c1fbb400efbc9": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_c0f0b6a17212fcf3a84c": {
+            "tasks": 2,
+            "delta": -0.5
+          },
+          "cluster_d204472f64d71029696a": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_e86a5c051fbd7969f747": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_676e751e1e2a056fda16": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_5f395cc26d7561b7b5a2": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_82bf0e6b53b38f3e83fe": {
+            "tasks": 2,
+            "delta": 1
+          },
+          "cluster_81c015ca2b59222f0cbe": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_f333b13e88e0cefe7c0b": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_fc719d6b766a98608b0c": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_cbe13273dcc2f07670d1": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6165b83e0686dab5152a": {
+            "tasks": 2,
+            "delta": -0.5
+          },
+          "cluster_5a336d06bef9adcf0c07": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_afa695e19f336f0a2f60": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "cluster_67f52a1809168182a3be": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_c9e7d5f1c0a4f8402f94": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1b2148c393ae0e457322": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_8856dd22028874a66ba1": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_2984080c38ab28e71d00": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_77bf50719ad324a1a6ef": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_f073d68705b8759ef7e9": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_ac512ee400c02763db92": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "cluster_8fd3119724ae5bfc928c": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_bda9315aa2a1129758fe": {
+            "tasks": 5,
+            "delta": -0.4
+          },
+          "cluster_53b9bf25b6967d78c6ec": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9546827c9e51536cf058": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "cluster_096b09eb21f2f9a23a73": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_085dd75b9176933ef1f8": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_831abe2dba23dff41f64": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_c319529b932d0845a284": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_41edfd4ddf0d334a28a2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_e7f3845320ade19f98db": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_0cbddb6ba935f79efe7a": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_1cbac27a33a8a4348730": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "cluster_901bd306030f44defef4": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_8e38476e61b9e2dd4a58": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_70a8ccbc8c2db99bec4a": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_340cedf26024426ee9b8": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_5ded53c3a15647600923": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_729121da0107ecd1b2fc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ec07d5d3680fe334f4f2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_7861c1c5503e79b78f00": {
+            "tasks": 7,
+            "delta": 0
+          },
+          "cluster_3429ac61a340084da5dc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9078f38ea8680ba35ade": {
+            "tasks": 1,
+            "delta": -1
+          },
+          "cluster_9f754875bc49c565c74c": {
+            "tasks": 1,
+            "delta": 0
+          }
+        }
+      },
+      "A1": {
+        "counts": {
+          "both_fail": 46,
+          "improved": 9,
+          "regressed": 3,
+          "both_success": 22,
+          "unpaired": 5
+        },
+        "tasks": 80,
+        "clusters": 51,
+        "delta": 0.075,
+        "cluster_ci95": [
+          0.011494252873563218,
+          0.1511715997181112
+        ],
+        "source_macro_delta": 0.09871794871794871,
+        "by_source": {
+          "freecodecamp/2016-new-coder-survey-": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crowdflower/twitter-airline-sentiment": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "berkeleyearth/climate-change-earth-surface-temperature-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "sfu-summit/starcraft-ii-replay-analysis": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "uciml/el-nino-dataset": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "gregorut/videogamesales": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "fivethirtyeight/police-officer-deaths-in-the-us": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "uciml/adult-census-income": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "blackecho/italy-earthquakes": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "fbi-us/california-crime": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "nsrose7224/crowdedness-at-the-campus-gym": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "aljarah/xapi-edu-data": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "washingtonpost/police-shootings": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "yasiradnan/crime-classifcication": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "rio2016/olympic-games": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "zed9941/top-500-indian-cities": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "uciml/zoo-animal-classification": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rush4ratio/video-game-sales-with-ratings": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "the-guardian/the-counted": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cms/hospital-general-information": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "bazuka/census2001": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "notgibs/500-greatest-albums-of-all-time-rolling-stone": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "electoralcommission/brexit-results": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cbp/illegal-immigrants": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "usgs/earthquake-database": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "usdpic/execution-database": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "sammy123/lower-back-pain-symptoms-dataset": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "sovannt/world-bank-youth-unemployment": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "uciml/sms-spam-collection-dataset": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "uciml/glass": {
+            "tasks": 5,
+            "delta": -0.2
+          },
+          "benhamner/clinton-trump-tweets": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "seanlahman/the-history-of-baseball": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "usdot/pipeline-accidents": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "primaryobjects/voicegender": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "ankit2106/uttar-pradesh-assembly-elections-2017": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "edx/course-study": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "anjalichappidi/tobacco-consumption": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "jmataya/missingmigrants": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "unsdsn/world-happiness": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "breana/bird-strikes": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "manasgarg/ipl": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "umichigan/world-religions": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mylesoneill/game-of-thrones": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "mcdonalds/nutrition-facts": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "karthickveerakumar/boston-housing": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "datasnaek/league-of-legends": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "osmi/mental-health-in-tech-survey": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "crawford/80-cereals": {
+            "tasks": 5,
+            "delta": 0
+          },
+          "residentmario/us-veteran-suicides": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "wduckett/moneyball-mlb-stats-19622012": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "rtatman/5day-data-challenge-signup-survey-responses": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "masoodhussain/80-cereals-nutrition-data-on-80-cereal-products": {
+            "tasks": 2,
+            "delta": 0
+          }
+        },
+        "by_cluster": {
+          "cluster_994a94fa4fedf2b0f99b": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_7ff4db0726c38143d2ef": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_a84427901c903dc0f5ab": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_34260de278e39a82c7d4": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_033516a2d7c3ddd763c8": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_51ad9386c54b6a123371": {
+            "tasks": 3,
+            "delta": 0.3333333333333333
+          },
+          "cluster_857ead3c1fbb400efbc9": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_c0f0b6a17212fcf3a84c": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_d204472f64d71029696a": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_e86a5c051fbd7969f747": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_676e751e1e2a056fda16": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_5f395cc26d7561b7b5a2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_82bf0e6b53b38f3e83fe": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_81c015ca2b59222f0cbe": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_f333b13e88e0cefe7c0b": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_fc719d6b766a98608b0c": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_cbe13273dcc2f07670d1": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_6165b83e0686dab5152a": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_5a336d06bef9adcf0c07": {
+            "tasks": 2,
+            "delta": 0.5
+          },
+          "cluster_afa695e19f336f0a2f60": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "cluster_67f52a1809168182a3be": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_c9e7d5f1c0a4f8402f94": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1b2148c393ae0e457322": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_8856dd22028874a66ba1": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_2984080c38ab28e71d00": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_77bf50719ad324a1a6ef": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_f073d68705b8759ef7e9": {
+            "tasks": 2,
+            "delta": 0
+          },
+          "cluster_ac512ee400c02763db92": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "cluster_8fd3119724ae5bfc928c": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_bda9315aa2a1129758fe": {
+            "tasks": 5,
+            "delta": -0.2
+          },
+          "cluster_53b9bf25b6967d78c6ec": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9546827c9e51536cf058": {
+            "tasks": 3,
+            "delta": 0
+          },
+          "cluster_096b09eb21f2f9a23a73": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_085dd75b9176933ef1f8": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_831abe2dba23dff41f64": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_c319529b932d0845a284": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_41edfd4ddf0d334a28a2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_e7f3845320ade19f98db": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_0cbddb6ba935f79efe7a": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_1cbac27a33a8a4348730": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_901bd306030f44defef4": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_8e38476e61b9e2dd4a58": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_70a8ccbc8c2db99bec4a": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_340cedf26024426ee9b8": {
+            "tasks": 1,
+            "delta": 1
+          },
+          "cluster_5ded53c3a15647600923": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_729121da0107ecd1b2fc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_ec07d5d3680fe334f4f2": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_7861c1c5503e79b78f00": {
+            "tasks": 7,
+            "delta": 0
+          },
+          "cluster_3429ac61a340084da5dc": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9078f38ea8680ba35ade": {
+            "tasks": 1,
+            "delta": 0
+          },
+          "cluster_9f754875bc49c565c74c": {
+            "tasks": 1,
+            "delta": 0
+          }
+        }
+      }
+    }
+  }
+}

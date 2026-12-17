@@ -1,0 +1,18 @@
+{
+  "data_files_01.zip": {
+    "bytes": 44311183,
+    "sha256": "96c85f5ee220dd44803f2a815e59710a1e114b63ccf3ec6e7484370a4652e0b0"
+  },
+  "data_files_02.zip": {
+    "bytes": 41513530,
+    "sha256": "8dd69efa72978adcb62c0ff680dd99452ac66f1b5bab8f466c948d31bb2fffe8"
+  },
+  "data_files_03.zip": {
+    "bytes": 43312066,
+    "sha256": "cbd7887ada522447600284cf7e1411aecd7051e7eae0ee90c59c7ce9f6bce9f3"
+  },
+  "data_files_04.zip": {
+    "bytes": 7252465,
+    "sha256": "ec98fb65b83ad64117a0455a6ea52cc7238057e890a53a53b9af8bbdf04d6369"
+  }
+}

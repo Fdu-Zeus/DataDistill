@@ -1,0 +1,9 @@
+test_clean (__main__.TestFormal.test_clean) ... ok
+test_invalid_checkpoint_plan (__main__.TestFormal.test_invalid_checkpoint_plan) ... ok
+test_invalid_completed_group (__main__.TestFormal.test_invalid_completed_group) ... ok
+test_rewind_pending_and_resume_evaluation (__main__.TestFormal.test_rewind_pending_and_resume_evaluation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.350s
+
+OK

@@ -1,0 +1,504 @@
+{
+  "hard_wall_hours": 48,
+  "warning_hours": 40,
+  "hard_gpu_hours": 384,
+  "windows": [
+    {
+      "stage": "P0",
+      "start": 1797348664.0,
+      "start_utc": "2026-12-15T15:31:04+00:00",
+      "end": 1797350550.4878747,
+      "end_utc": "2026-12-15T16:02:30.487875+00:00"
+    },
+    {
+      "start": 1797351641.0,
+      "start_utc": "2026-12-15T16:20:41+00:00",
+      "stage": "P1",
+      "end": 1797351904.4483633,
+      "end_utc": "2026-12-15T16:25:04.448363+00:00"
+    },
+    {
+      "stage": "P2",
+      "start": 1797351904.4483633,
+      "start_utc": "2026-12-15T16:25:04.448363+00:00",
+      "end": 1797351945.4920664,
+      "end_utc": "2026-12-15T16:25:45.492066+00:00"
+    },
+    {
+      "stage": "P2",
+      "start": 1797352438.6876643,
+      "start_utc": "2026-12-15T16:33:58.687664+00:00",
+      "end": 1797352558.0664341,
+      "end_utc": "2026-12-15T16:35:58.066434+00:00"
+    },
+    {
+      "stage": "P2",
+      "start": 1797352672.1616037,
+      "start_utc": "2026-12-15T16:37:52.161604+00:00",
+      "end": 1797352891.6541162,
+      "end_utc": "2026-12-15T16:41:31.654116+00:00"
+    },
+    {
+      "stage": "P2",
+      "start": 1797352929.5773869,
+      "start_utc": "2026-12-15T16:42:09.577387+00:00",
+      "end": 1797353266.7365048,
+      "end_utc": "2026-12-15T16:47:46.736505+00:00"
+    },
+    {
+      "stage": "P2",
+      "start": 1797353353.356799,
+      "start_utc": "2026-12-15T16:49:13.356799+00:00",
+      "end": 1797354310.0548425,
+      "end_utc": "2026-12-15T17:05:10.054842+00:00"
+    },
+    {
+      "stage": "P2",
+      "start": 1797354312.5428941,
+      "start_utc": "2026-12-15T17:05:12.542894+00:00",
+      "end": 1797356047.2499208,
+      "end_utc": "2026-12-15T17:34:07.249921+00:00"
+    },
+    {
+      "stage": "P3",
+      "start": 1797356122.9090226,
+      "start_utc": "2026-12-15T17:35:22.909023+00:00",
+      "end": 1797386403.8820245,
+      "end_utc": "2026-12-16T02:00:03.882025+00:00"
+    }
+  ],
+  "jobs": [
+    {
+      "stage": "P0",
+      "probe": "nccl",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797349187.0337064,
+      "start_utc": "2026-12-15T15:39:47.033706+00:00",
+      "command": [
+        "/opt/conda/bin/python",
+        "-m",
+        "torch.distributed.run",
+        "--standalone",
+        "--nproc-per-node=8",
+        "scripts/nccl_probe.py"
+      ],
+      "limit_seconds": 150,
+      "end": 1797349332.029996,
+      "end_utc": "2026-12-15T15:42:12.029996+00:00",
+      "exit_code": 1,
+      "seconds": 144.99628949165344
+    },
+    {
+      "stage": "P0",
+      "probe": "nccl",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797349383.067872,
+      "start_utc": "2026-12-15T15:43:03.067872+00:00",
+      "command": [
+        "/opt/conda/bin/python",
+        "-m",
+        "torch.distributed.run",
+        "--master-addr=127.0.0.1",
+        "--master-port=50441",
+        "--nproc-per-node=8",
+        "scripts/nccl_probe.py"
+      ],
+      "limit_seconds": 330,
+      "end": 1797349585.048473,
+      "end_utc": "2026-12-15T15:46:25.048473+00:00",
+      "exit_code": 0,
+      "seconds": 201.98060083389282
+    },
+    {
+      "stage": "P0",
+      "probe": "together",
+      "devices": [
+        0,
+        1,
+        2
+      ],
+      "start": 1797349681.5505574,
+      "start_utc": "2026-12-15T15:48:01.550557+00:00",
+      "command": [
+        ".probe/bin/python",
+        "scripts/model_probe.py",
+        "both"
+      ],
+      "limit_seconds": 300,
+      "end": 1797349732.2871451,
+      "end_utc": "2026-12-15T15:48:52.287145+00:00",
+      "exit_code": 1,
+      "seconds": 50.73658776283264
+    },
+    {
+      "stage": "P0",
+      "probe": "together",
+      "devices": [
+        0,
+        1,
+        2
+      ],
+      "start": 1797350108.5226932,
+      "start_utc": "2026-12-15T15:55:08.522693+00:00",
+      "command": [
+        ".runtime/bin/python",
+        "scripts/model_probe.py",
+        "both"
+      ],
+      "limit_seconds": 300,
+      "end": 1797350340.0919309,
+      "end_utc": "2026-12-15T15:59:00.091931+00:00",
+      "exit_code": 0,
+      "seconds": 231.5692377090454
+    },
+    {
+      "stage": "P0",
+      "probe": "nccl",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797350371.6382911,
+      "start_utc": "2026-12-15T15:59:31.638291+00:00",
+      "command": [
+        ".runtime/bin/python",
+        "-m",
+        "torch.distributed.run",
+        "--master-addr=127.0.0.1",
+        "--master-port=36059",
+        "--nproc-per-node=8",
+        "scripts/nccl_probe.py"
+      ],
+      "limit_seconds": 330,
+      "end": 1797350550.4296498,
+      "end_utc": "2026-12-15T16:02:30.429650+00:00",
+      "exit_code": 0,
+      "seconds": 178.79135870933533
+    },
+    {
+      "stage": "P2",
+      "probe": "p2lite",
+      "devices": [
+        0
+      ],
+      "start": 1797351904.4483633,
+      "start_utc": "2026-12-15T16:25:04.448363+00:00",
+      "tag": "p2lite_1797351904",
+      "log": "runs/p2/p2lite_1797351904.log",
+      "command": [
+        ".runtime/bin/python",
+        "-u",
+        "scripts/kernels_check.py"
+      ],
+      "hard_stop_utc": "2026-12-15T16:38:04.448363+00:00",
+      "planned_device_upper_bound": true,
+      "pid": 1478050,
+      "end": 1797351945.4920664,
+      "end_utc": "2026-12-15T16:25:45.492066+00:00",
+      "seconds": 41.04370307922363,
+      "exit_code": 0
+    },
+    {
+      "stage": "P2",
+      "probe": "p2",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797352438.6876643,
+      "start_utc": "2026-12-15T16:33:58.687664+00:00",
+      "tag": "p2_1797352438",
+      "log": "runs/p2/p2_1797352438.log",
+      "command": [
+        ".runtime/bin/python",
+        "-u",
+        "scripts/smoke.py"
+      ],
+      "hard_stop_utc": "2026-12-15T17:08:58.687664+00:00",
+      "planned_device_upper_bound": true,
+      "pid": 1483429,
+      "progress": {
+        "stage": "episode",
+        "run": "p2_1797352438",
+        "at": 1797352545.992785,
+        "who": "student",
+        "id": "0001_170_1170198_qa_3"
+      },
+      "end": 1797352558.0664341,
+      "end_utc": "2026-12-15T16:35:58.066434+00:00",
+      "seconds": 119.37876987457275,
+      "exit_code": 1
+    },
+    {
+      "stage": "P2",
+      "probe": "p2",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797352672.1616037,
+      "start_utc": "2026-12-15T16:37:52.161604+00:00",
+      "tag": "p2_1797352672",
+      "log": "runs/p2/p2_1797352672.log",
+      "command": [
+        ".runtime/bin/python",
+        "-u",
+        "scripts/smoke.py"
+      ],
+      "hard_stop_utc": "2026-12-15T17:12:52.161604+00:00",
+      "planned_device_upper_bound": true,
+      "pid": 1485373,
+      "progress": {
+        "stage": "A2_backward",
+        "run": "p2_1797352672",
+        "at": 1797352860.9720192
+      },
+      "end": 1797352891.6541162,
+      "end_utc": "2026-12-15T16:41:31.654116+00:00",
+      "seconds": 219.49251246452332,
+      "exit_code": 1
+    },
+    {
+      "stage": "P2",
+      "probe": "p2",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797352929.5773869,
+      "start_utc": "2026-12-15T16:42:09.577387+00:00",
+      "tag": "p2_1797352929",
+      "log": "runs/p2/p2_1797352929.log",
+      "command": [
+        ".runtime/bin/python",
+        "-u",
+        "scripts/smoke.py"
+      ],
+      "hard_stop_utc": "2026-12-15T17:17:09.577387+00:00",
+      "planned_device_upper_bound": true,
+      "pid": 1487295,
+      "progress": {
+        "stage": "checkpoint_reload",
+        "run": "p2_1797352929",
+        "at": 1797353218.8998861
+      },
+      "end": 1797353266.7365048,
+      "end_utc": "2026-12-15T16:47:46.736505+00:00",
+      "seconds": 337.159117937088,
+      "exit_code": 1
+    },
+    {
+      "stage": "P2",
+      "probe": "p2",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797353353.356799,
+      "start_utc": "2026-12-15T16:49:13.356799+00:00",
+      "tag": "p2_1797353353",
+      "log": "runs/p2/p2_1797353353.log",
+      "command": [
+        ".runtime/bin/python",
+        "-u",
+        "scripts/smoke.py"
+      ],
+      "hard_stop_utc": "2026-12-15T17:24:13.356799+00:00",
+      "planned_device_upper_bound": true,
+      "pid": 1491243,
+      "progress": {
+        "stage": "complete",
+        "run": "p2_1797353353",
+        "at": 1797354297.9741356,
+        "seconds": 944.3570501804352
+      },
+      "end": 1797354310.0548425,
+      "end_utc": "2026-12-15T17:05:10.054842+00:00",
+      "seconds": 956.6980435848236,
+      "exit_code": 0
+    },
+    {
+      "stage": "P2",
+      "probe": "p2len",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797354312.5428941,
+      "start_utc": "2026-12-15T17:05:12.542894+00:00",
+      "tag": "p2len_1797354312",
+      "log": "runs/p2/p2len_1797354312.log",
+      "command": [
+        ".runtime/bin/python",
+        "-u",
+        "scripts/length_probe.py"
+      ],
+      "hard_stop_utc": "2026-12-15T17:50:12.542894+00:00",
+      "planned_device_upper_bound": true,
+      "pid": 1504028,
+      "progress": {
+        "run": "p2len_1797354312",
+        "stage": "length_pass",
+        "at": 1797356047.1979518
+      },
+      "end": 1797356047.2499208,
+      "end_utc": "2026-12-15T17:34:07.249921+00:00",
+      "seconds": 1734.707026720047,
+      "exit_code": 0
+    },
+    {
+      "stage": "P3",
+      "probe": "p3",
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "start": 1797356122.9090226,
+      "start_utc": "2026-12-15T17:35:22.909023+00:00",
+      "tag": "p3_1797356122",
+      "log": "runs/p3/p3_1797356122.log",
+      "command": [
+        ".runtime/bin/python",
+        "-u",
+        "scripts/formal.py"
+      ],
+      "hard_stop_utc": "2026-12-17T15:28:04+00:00",
+      "planned_device_upper_bound": true,
+      "device_work_window_s_sampled": [
+        20612.36,
+        9015.09,
+        9015.09,
+        2078.97,
+        2078.97,
+        2078.97,
+        2078.97,
+        2078.97
+      ],
+      "device_work_gpu_h_sampled": 13.621490831904941,
+      "work_sampling": "15s sampling of device participation by operation, includes wait/CPU. Not hardware utilization. Use allocated hours for budget.",
+      "pid": 1527811,
+      "progress": {
+        "run": "p3_1797356122",
+        "original_run": "p3_1797356122",
+        "group": "P4",
+        "phase": "complete",
+        "at": 1797386393.9790356,
+        "remaining_estimate_s": 0,
+        "root": "/opt/dataagent-opd/runs/p3/p3_1797356122",
+        "devices": [],
+        "predicted_overrun": false
+      },
+      "end": 1797386403.8820245,
+      "end_utc": "2026-12-16T02:00:03.882025+00:00",
+      "seconds": 30280.97300195694,
+      "exit_code": 0
+    }
+  ],
+  "forecast_hours": 0.0,
+  "stages": {
+    "P0": "audited_with_open_risks",
+    "P1": "frozen",
+    "P2": "completed",
+    "P3": "completed",
+    "P4": "reports_generated"
+  },
+  "api_usd": 0,
+  "paid_api_enabled": false,
+  "formal_enabled": false,
+  "accounting": "Hard stop counts all time since first SSH, including pauses. Job hours upper-bound requested devices including launch and idle.",
+  "updated_utc": "2026-12-16T02:00:03.882069+00:00",
+  "used_wall_seconds": 35839.38841366768,
+  "remaining_seconds": 135060.11793136597,
+  "reserved_gpu_hours_upper_bound": 83.86640459696451,
+  "job_gpu_hours_upper_bound": 76.18927082002163,
+  "alert_40h": false,
+  "stage_wall_seconds": {
+    "P0": 1886.4878747463226,
+    "P1": 263.4483633041382,
+    "P2": 3408.4791736602783,
+    "P3": 30280.97300195694
+  },
+  "audit_summary": {
+    "source_commit": "3e1ef82de96635924d1582b2d998d2d68222075f",
+    "initial_models_download_seconds": 178.861,
+    "initial_verified_wheel_fetch_seconds": 500.885,
+    "cpu_fixture_child_seconds": 0.56,
+    "cpu_fixture_elapsed_seconds": 0.572,
+    "optimizer_steps": 0,
+    "test_trajectories": 0,
+    "paid_calls": 0,
+    "physical_utilization_attribution": "unavailable on shared devices",
+    "observed_active_device_counts_for_successful_jobs": [
+      8,
+      3,
+      8
+    ],
+    "forecast_status": "pending P2 end-to-end throughput"
+  },
+  "user_authorized_stages": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "hard_deadline_utc": "2026-12-17T15:31:04+00:00"
+}

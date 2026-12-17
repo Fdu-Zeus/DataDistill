@@ -1,0 +1,95 @@
+{
+  "sha": "ebb06bebbe03350a292385cf42ef4f5d47f5e074",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504
+    },
+    {
+      "rfilename": "CHANGELOG.md",
+      "blobId": "12c091e435d1a9abb85d27cbae38b0b9e8e23ba8",
+      "size": 1615
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "b5ee29342cedea4f6e51d84a62d06f250b51fe22",
+      "size": 10929
+    },
+    {
+      "rfilename": "banner.png",
+      "blobId": "b065e7c3ec9ef2ce4606a35c6b3755d354b8937c",
+      "size": 1991711,
+      "lfs": {
+        "sha256": "b5a8a6613c85b436d5624937cbbd61d6cf827df7cb0db04905cc1d9c7c5d8081",
+        "size": 1991711,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "curves.gif",
+      "blobId": "21acae0f46c937448e63fb882555237e6cff69c8",
+      "size": 1298930,
+      "lfs": {
+        "sha256": "3799d594e49430ff81db92959b1e3942285d916c6bf2835843bd022696ea0b6e",
+        "size": 1298930,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "data/eval-00000-of-00001.parquet",
+      "blobId": "c345f2a0bab61f825bef5ffdf5084a82819f03e4",
+      "size": 48505,
+      "lfs": {
+        "sha256": "f9815a53b091e45da86cb8291b861a5cc5404240c5a62e24967eb6a19244164a",
+        "size": 48505,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "data/eval_verified-00000-of-00001.parquet",
+      "blobId": "8c6f843345f9788fbee53cd7ffe6cca8ff774269",
+      "size": 27893,
+      "lfs": {
+        "sha256": "ebd27176d487a9683db1ab38df8cfa79ae259d54b3f6faaccdccbb6b1cf866c1",
+        "size": 27893,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "data/test-00000-of-00001.parquet",
+      "blobId": "3f84fbcd285527b2f56bdcdc71b3184948039e98",
+      "size": 74328,
+      "lfs": {
+        "sha256": "d77b62e7dbd359f6df0a282b68055665dd6e72e7b46b337db75d854215208ca5",
+        "size": 74328,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "data/test_verified-00000-of-00001.parquet",
+      "blobId": "91ebd0c00a72d5ebe94150ce458e70ca8348cc12",
+      "size": 34116,
+      "lfs": {
+        "sha256": "731e922ee29437c9cfa9cded2cbe8883c21413053b367eea880aadb2127a4574",
+        "size": 34116,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "data/train-00000-of-00001.parquet",
+      "blobId": "21ea25cd645000c0128997fa00aeaa1b6c1800c7",
+      "size": 1007902,
+      "lfs": {
+        "sha256": "5bf2a28fa95e856b7e3f852bf2e5175ea04bb2cde821cfe4efc75fa747aefdb0",
+        "size": 1007902,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "grader.py",
+      "blobId": "3befa9762b926171364dc7e4e3534da4303d8379",
+      "size": 5855
+    }
+  ]
+}

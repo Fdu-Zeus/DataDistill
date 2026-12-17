@@ -1,0 +1,7 @@
+{"at": 1797492041.720147, "duration": 301.79856157302856, "script": "postcheck.py", "sha256": "3653af1b4a59194809ab3ecd0d4f9a5c5de2d493bf02a6506f7a19cc8a50aa41", "args": ["originals"], "code": 0}
+{"at": 1797492133.1322348, "duration": 91.03762292861938, "script": "trainaudit.py", "sha256": "eef5beb34b37d897f7cc6b3ec7fbe4ba5be642271d523bbea05ae073ce80bfcd", "args": [], "code": 0}
+{"at": 1797499083.8124182, "duration": 153.18313217163086, "script": "postcheck.py", "sha256": "3653af1b4a59194809ab3ecd0d4f9a5c5de2d493bf02a6506f7a19cc8a50aa41", "args": ["B1"], "code": 0}
+{"at": 1797503190.6999485, "duration": 115.81152534484863, "script": "postcheck.py", "sha256": "3653af1b4a59194809ab3ecd0d4f9a5c5de2d493bf02a6506f7a19cc8a50aa41", "args": ["A1"], "code": 0}
+{"at": 1797506388.8705392, "duration": 119.6815414428711, "script": "postcheck.py", "sha256": "3653af1b4a59194809ab3ecd0d4f9a5c5de2d493bf02a6506f7a19cc8a50aa41", "args": ["A2"], "code": 0}
+{"at": 1797510884.1458127, "duration": 1.1654443740844727, "script": "r2analysis.py", "sha256": "4e7d3c1d0aed028f014f7aaaef1ab60f3e1c0086c9ce7f94b8a6b12a6613efaa", "args": [], "code": 0}
+{"at": 1797510889.5642862, "duration": 0.16425776481628418, "script": "finalreport.py", "sha256": "fbcb1cc7c250e1dd35cd893ec39a54aba52f832f39de5e89b2369d141e29ba3a", "args": [], "code": 0}

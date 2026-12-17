@@ -1,0 +1,79 @@
+{
+ "group": "T0",
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "supplement": "d8921c48723364cf7234e681ee5ef46f9cff47005d33bcc59720607f00bf0c4e",
+ "test": 85,
+ "dev": 38,
+ "weight_hash": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+ "input_sha256": {
+  "T0_test.jsonl": "463df754521c8025905e7d038d59b23c222f1566e5aaca8c9dc9d54e8c03cba2",
+  "T0_dev.jsonl": "193958e3c025991e9493fe7a19449d155bb65dc2dc4d3a1d55e52ba6b0712e93"
+ },
+ "start": 1797491731.5140047,
+ "end": 1797500151.481367,
+ "test_wall_s": 4874.598643541336,
+ "test_mean_episode_s": 111.36655229939258,
+ "test_effective_parallelism": 1.9419356623320525,
+ "checks": [
+  {
+   "before": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+   "after": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+   "peak_mib": {
+    "1": 9636.6,
+    "2": 9599.22
+   },
+   "at": 1797500147.1767342,
+   "start": 1797491815.7964144,
+   "supplement": "d8921c48723364cf7234e681ee5ef46f9cff47005d33bcc59720607f00bf0c4e"
+  },
+  {
+   "before": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+   "after": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+   "peak_mib": {
+    "6": 9618.67,
+    "7": 9581.93
+   },
+   "at": 1797499797.1024196,
+   "start": 1797491781.0208435,
+   "supplement": "d8921c48723364cf7234e681ee5ef46f9cff47005d33bcc59720607f00bf0c4e"
+  }
+ ],
+ "probes": {
+  "active": [
+   1,
+   6
+  ],
+  "replicas": [
+   {
+    "before": 1797491891.7106202,
+    "after": 1797491972.7174687,
+    "ref": "76d60320d17b40c5589ae03248cc93e15f365bd8ea597b5441d9c5184a23a437",
+    "observed": "76d60320d17b40c5589ae03248cc93e15f365bd8ea597b5441d9c5184a23a437",
+    "match": true,
+    "seconds": 81.00747561454773,
+    "generated": 275,
+    "python_calls": 2,
+    "python_errors": 0,
+    "grade": "exact",
+    "env_failure": false
+   },
+   {
+    "before": 1797491892.884942,
+    "after": 1797491948.297579,
+    "ref": "83b5a8e6bb6b723a4921aa3731da40ea8dafb56aceded920b2229373de75d350",
+    "observed": "83b5a8e6bb6b723a4921aa3731da40ea8dafb56aceded920b2229373de75d350",
+    "match": true,
+    "seconds": 55.41334581375122,
+    "generated": 203,
+    "python_calls": 2,
+    "python_errors": 0,
+    "grade": "numeric",
+    "env_failure": false
+   }
+  ],
+  "speed": 1.1267571446366378,
+  "seconds": 81.00684857368469,
+  "serial_s": 91.27504539489746,
+  "at": 1797491973.5643518
+ }
+}

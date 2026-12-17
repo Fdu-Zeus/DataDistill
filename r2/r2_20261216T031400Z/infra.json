@@ -1,0 +1,1011 @@
+{
+  "input_hashes": {
+    "B0_test.jsonl": "e1d995f0a2e2577e9cdd39e49811cbc39e210a15b35221a4be06562f901ca060",
+    "B1_test.jsonl": "26eede40940e4e20607ef5995efa3857a1b41e06c273ea4ac5eb475fdf947076",
+    "A1_test.jsonl": "02ddd0e6aa6188229f7a26b4b3b21a8e66ad8454d1efc463da145e75ec84e56e",
+    "A2_test.jsonl": "e484e9163ec14c4034f315f9d6232fe3b164a124374de479f68e1db00c2d631e",
+    "B0_dev.jsonl": "72cb134c0c48ad9e56027756ca6d0068e1c4cd6b7332a584dc6c4b170e187679",
+    "B1_dev.jsonl": "ccf877c2213e7ed427aaa55a06ea2cd84ad9df2f847cc3503e8dd60bc0e01d4b",
+    "A1_dev.jsonl": "b4fe249a4dad0bbeed139918fe14b3dd1bbe449bba5f7ffdc5d0dad4e9d81cab",
+    "A2_dev.jsonl": "b20a6f25cbfff7f15681e5e2115dd2d6adcf75d8f460eaea9f5937cb0a876064",
+    "B1_demos.jsonl": "7afa42280272817d5190cd347d596743fa222c58f14278bddb0245155f84d6fd",
+    "A1_rollouts.jsonl": "bd9eee8e626e0ee0c35ea31cd50a8c2dcebf013fe3f554f01d615292ad204372",
+    "A2_rollouts.jsonl": "2862c3517eeee0f2067aa0b7f5f9c0f7a4f7bb5d6206054911129dec5a4c43dc"
+  },
+  "groups": {
+    "test": {
+      "B0": {
+        "n": 85,
+        "valid": 83,
+        "turn_limit": 12,
+        "token_limit": 35,
+        "python_errors_valid": 163,
+        "errors": {
+          "RuntimeError": 2
+        }
+      },
+      "B1": {
+        "n": 85,
+        "valid": 81,
+        "turn_limit": 16,
+        "token_limit": 21,
+        "python_errors_valid": 61,
+        "errors": {
+          "RuntimeError": 3,
+          "TimeoutError": 1
+        }
+      },
+      "A1": {
+        "n": 85,
+        "valid": 83,
+        "turn_limit": 42,
+        "token_limit": 12,
+        "python_errors_valid": 85,
+        "errors": {
+          "RuntimeError": 2
+        }
+      },
+      "A2": {
+        "n": 85,
+        "valid": 81,
+        "turn_limit": 36,
+        "token_limit": 6,
+        "python_errors_valid": 60,
+        "errors": {
+          "RuntimeError": 4
+        }
+      }
+    },
+    "dev": {
+      "B0": {
+        "n": 38,
+        "valid": 37,
+        "turn_limit": 6,
+        "token_limit": 18,
+        "python_errors_valid": 78,
+        "errors": {
+          "RuntimeError": 1
+        }
+      },
+      "B1": {
+        "n": 38,
+        "valid": 36,
+        "turn_limit": 13,
+        "token_limit": 7,
+        "python_errors_valid": 43,
+        "errors": {
+          "RuntimeError": 2
+        }
+      },
+      "A1": {
+        "n": 38,
+        "valid": 38,
+        "turn_limit": 20,
+        "token_limit": 6,
+        "python_errors_valid": 43,
+        "errors": {}
+      },
+      "A2": {
+        "n": 38,
+        "valid": 37,
+        "turn_limit": 19,
+        "token_limit": 4,
+        "python_errors_valid": 33,
+        "errors": {
+          "RuntimeError": 1
+        }
+      }
+    },
+    "train": {
+      "B1": {
+        "n": 64,
+        "valid": 57,
+        "turn_limit": 1,
+        "token_limit": 6,
+        "python_errors_valid": 20,
+        "errors": {
+          "RuntimeError": 7
+        }
+      },
+      "A1": {
+        "n": 64,
+        "valid": 61,
+        "turn_limit": 26,
+        "token_limit": 5,
+        "python_errors_valid": 135,
+        "errors": {
+          "RuntimeError": 3
+        }
+      },
+      "A2": {
+        "n": 64,
+        "valid": 60,
+        "turn_limit": 24,
+        "token_limit": 9,
+        "python_errors_valid": 98,
+        "errors": {
+          "RuntimeError": 4
+        }
+      }
+    }
+  },
+  "failures": {
+    "test": {
+      "0000_651_651325_qa_3": {
+        "B0": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.8856675811111927,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 1.392841,
+          "startup_seconds": 0.46815549209713936,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.3338231109082699,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 2.819748,
+          "startup_seconds": 2.456500332802534,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.0886162705719471,
+          "api_markers": [
+            "corr",
+            "print",
+            "read_csv"
+          ],
+          "cpu_seconds": 0.416543,
+          "startup_seconds": 5.479809354990721,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.08004030585289001,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.49965499999999996,
+          "startup_seconds": 0.37861745059490204,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0001_481_1481274_qa_3": {
+        "B0": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.19891835004091263,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.793812,
+          "startup_seconds": 0.5867693834006786,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.019619863480329514,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.306434,
+          "startup_seconds": 0.2796902097761631,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 4,
+          "turns": 4,
+          "cell_seconds": 0.24288498237729073,
+          "api_markers": [
+            "corr",
+            "print",
+            "read_csv"
+          ],
+          "cpu_seconds": 2.7265509999999997,
+          "startup_seconds": 2.5213246680796146,
+          "attempted": 4,
+          "returned_rc0": 1,
+          "returned_rc1": 2
+        },
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.8621216118335724,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 2.711685,
+          "startup_seconds": 2.552829507738352,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0000_537_537525_qa_4": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.14877500385046005,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.45257099999999995,
+          "startup_seconds": 0.2800283469259739,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 3,
+          "turns": 3,
+          "cell_seconds": 0.14758377894759178,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.669408,
+          "startup_seconds": 0.4929078035056591,
+          "attempted": 3,
+          "returned_rc0": 2,
+          "returned_rc1": 0
+        }
+      },
+      "0000_731_731973_qa_4": {
+        "B1": {
+          "error": "TimeoutError",
+          "timeout": true,
+          "stage": "cell_no_result",
+          "evidence": "wall_limit_consistent",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 30.036699656397104,
+          "api_markers": [
+            "print"
+          ],
+          "cpu_seconds": 30.46696,
+          "startup_seconds": 0.49386973679065704,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0001_893_1893978_qa_5": {
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 5,
+          "turns": 5,
+          "cell_seconds": 0.008463740348815918,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.300883,
+          "startup_seconds": 0.2814748026430607,
+          "attempted": 5,
+          "returned_rc0": 4,
+          "returned_rc1": 0
+        }
+      }
+    },
+    "dev": {
+      "0011_000_11000770_qa_5": {
+        "B0": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.14383837208151817,
+          "api_markers": [
+            "astype",
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 2.586159,
+          "startup_seconds": 2.4394756704568863,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.4820043481886387,
+          "api_markers": [
+            "corr",
+            "print",
+            "value_counts"
+          ],
+          "cpu_seconds": 0.9253389999999999,
+          "startup_seconds": 0.4363546706736088,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.9082971885800362,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 1.1974529999999999,
+          "startup_seconds": 0.27947674319148064,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0011_081_11081921_qa_1": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 9,
+          "turns": 9,
+          "cell_seconds": 0.053209200501441956,
+          "api_markers": [
+            "mean",
+            "print",
+            "sum"
+          ],
+          "cpu_seconds": 1.3653719999999998,
+          "startup_seconds": 1.2950326167047024,
+          "attempted": 9,
+          "returned_rc0": 4,
+          "returned_rc1": 4
+        }
+      }
+    },
+    "train": {
+      "0027_089_27089896_qa_3": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 4,
+          "turns": 4,
+          "cell_seconds": 0.26207006722688675,
+          "api_markers": [
+            "print",
+            "read_csv"
+          ],
+          "cpu_seconds": 0.639707,
+          "startup_seconds": 0.366991076618433,
+          "attempted": 4,
+          "returned_rc0": 1,
+          "returned_rc1": 2
+        }
+      },
+      "0110_432_110432344_qa_4": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 5,
+          "turns": 5,
+          "cell_seconds": 1.0310136638581753,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 1.462251,
+          "startup_seconds": 0.4005213715136051,
+          "attempted": 5,
+          "returned_rc0": 4,
+          "returned_rc1": 0
+        }
+      },
+      "0071_997_71997138_qa_5": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 3,
+          "turns": 3,
+          "cell_seconds": 0.5857691168785095,
+          "api_markers": [
+            "print",
+            "read_csv"
+          ],
+          "cpu_seconds": 1.020873,
+          "startup_seconds": 0.42897728458046913,
+          "attempted": 3,
+          "returned_rc0": 1,
+          "returned_rc1": 1
+        }
+      },
+      "0017_740_17740333_qa_1": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 5.9226548708975315,
+          "api_markers": [
+            "corr",
+            "print",
+            "read_csv"
+          ],
+          "cpu_seconds": 0.47399899999999995,
+          "startup_seconds": 0.42497632279992104,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.8706097342073917,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 3.441608,
+          "startup_seconds": 3.8844434693455696,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.13810497522354126,
+          "api_markers": [
+            "corr",
+            "describe",
+            "print",
+            "read_csv",
+            "sum"
+          ],
+          "cpu_seconds": 2.8087329999999997,
+          "startup_seconds": 2.6602344140410423,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0035_835_35835284_qa_3": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 3,
+          "turns": 3,
+          "cell_seconds": 0.04968257620930672,
+          "api_markers": [
+            "corr",
+            "mean",
+            "print",
+            "read_csv"
+          ],
+          "cpu_seconds": 0.72248,
+          "startup_seconds": 0.6321486197412014,
+          "attempted": 3,
+          "returned_rc0": 1,
+          "returned_rc1": 1
+        },
+        "A1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 4,
+          "turns": 4,
+          "cell_seconds": 0.04380078613758087,
+          "api_markers": [
+            "astype",
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.828228,
+          "startup_seconds": 0.7432665824890137,
+          "attempted": 4,
+          "returned_rc0": 2,
+          "returned_rc1": 1
+        },
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.13836531341075897,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.9063359999999999,
+          "startup_seconds": 0.707516074180603,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0020_815_20815404_qa_2": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.4883354976773262,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 0.908533,
+          "startup_seconds": 0.4089268408715725,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        },
+        "A1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 3,
+          "turns": 3,
+          "cell_seconds": 0.5897263363003731,
+          "api_markers": [
+            "corr",
+            "print",
+            "read_csv",
+            "sum"
+          ],
+          "cpu_seconds": 1.026128,
+          "startup_seconds": 0.42195452004671097,
+          "attempted": 3,
+          "returned_rc0": 2,
+          "returned_rc1": 0
+        },
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.04855651408433914,
+          "api_markers": [
+            "corr",
+            "print",
+            "read_csv"
+          ],
+          "cpu_seconds": 0.49996399999999996,
+          "startup_seconds": 0.44110216572880745,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0128_372_128372155_qa_4": {
+        "B1": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 2,
+          "turns": 2,
+          "cell_seconds": 0.20594040304422379,
+          "api_markers": [
+            "print",
+            "sort_values"
+          ],
+          "cpu_seconds": 0.682821,
+          "startup_seconds": 0.4680165462195873,
+          "attempted": 2,
+          "returned_rc0": 1,
+          "returned_rc1": 0
+        }
+      },
+      "0001_633_1633600_qa_1": {
+        "A2": {
+          "error": "RuntimeError",
+          "timeout": false,
+          "stage": "cell_no_result",
+          "evidence": "no_rc_worker_or_protocol",
+          "turn": 7,
+          "turns": 7,
+          "cell_seconds": 0.20144843310117722,
+          "api_markers": [
+            "corr",
+            "print"
+          ],
+          "cpu_seconds": 1.9394069999999999,
+          "startup_seconds": 1.7042247578501701,
+          "attempted": 7,
+          "returned_rc0": 3,
+          "returned_rc1": 3
+        }
+      }
+    }
+  },
+  "parent": "p3_1797356122",
+  "plan_sha256": "ec61cc3b6e9a2251b6e4e65e023a72aef267b3a78f554798b705c7b8c36010ef",
+  "scripts_and_manifests": {
+    "scripts/safeenv.py": "fc53184387ebb56ff872ee2d88096566ce188805fe77479d5f2a3f5c903f33f2",
+    "scripts/sandbox_tests.py": "c7e00dc4e462c65d8e3ba2343fec232672366fe368d03472331d99cc813c9f91",
+    "scripts/grade_one.py": "7bb87fb3e3d6c5ee14d2ca5938de0692ae7c5954917afcabccd4587d899cff5b",
+    "scripts/formal.py": "6b2e4ac309beafcb10c08b5231f0e61bc7681ff63661b9d295b6fb374e435040",
+    "scripts/corpus.py": "58622ab52f495dd5bc84b5a9bb03eea7b4b7dbc3dc8c34b608f7adc638def4de",
+    "scripts/episodes.py": "1a73b9e575e2701c12ae73e31934b73a45dc3fe232ce29c47a123679841f5c45",
+    "scripts/metrics.py": "a531401cca9bac08dd71873d26ae1fb38a7475ff38820fda119f6ac76b186d91",
+    "manifests/data_manifest.json": "3af8169eead2f71a1eb9292534d92cf796b4cbb53b1ad8e53bbcdb5a2d60a660",
+    "manifests/grader.txt": "4b00bba4b10b233303a128d4d875d14915b734723e5d40f59dc7fb0f0e71a5aa",
+    "manifests/runtime.txt": "7971e87198929b14ac31d017c50e96714e27fea50f6c0d2bebe96419b132e3ca",
+    "manifests/dev_ids.json": "1b0ad8620b38437a887a25c53bfeaa4a9c617a7e98ddd0987b2e2ee81ce0643d",
+    "manifests/test_ids.json": "f63171efa9706452b9b3ead41ff3e422c78b67db9ed5e7dafb019aea392b8e90",
+    "upstream/envs/data_analysis_env/server/session.py": "92aff63be93be46e3b4b7f8b5bc6f0affc8c196be9cf07d3201469825fe415ad",
+    "upstream/envs/data_analysis_env/server/grader.py": "7b243bd731d18b4740ad1377ca59b6278dd2edae828208d3476f4594464a581e",
+    "upstream/envs/data_analysis_env/server/sandbox.py": "f9b02a09ae027e1bcf8e9a0aaa0616dfbea1ae551d3539fadb35be72a314e56c",
+    "upstream/envs/data_analysis_env/server/tasks.py": "4d9f3b3abf5522ec701736d70b59380186bfc0603b3ffafbb83ddc1c91668161",
+    "upstream/envs/data_analysis_env/answers.py": "ca5b84eaba31f75371c1f63bed3ca103a3337fc6c46c452e7764bb12e2998a74"
+  },
+  "audit_sha256": "5f6707fa4ad484c5d46affdb3378929e1a3bc01319772b211cd9c78573b8c193",
+  "time_utc": "2026-12-16T03:23:02Z",
+  "r2_sandbox_sha256": "04c032446f9f1e3eeccf6ef8c7f0c11e84297e40b3c62f46ece4e2ce6f3a7ad8",
+  "r1_synthetic": {
+    "np_corrcoef": {
+      "ok": false,
+      "error": "RuntimeError",
+      "reason": "sandbox exited before returning a response",
+      "exit_status": -11
+    },
+    "series_corr": {
+      "ok": false,
+      "error": "RuntimeError",
+      "reason": "sandbox exited before returning a response",
+      "exit_status": -11
+    },
+    "frame_corr": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "frame": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "crosstab": {
+      "ok": false,
+      "rc": 1,
+      "error": "Traceback (your code only, most recent call last):\n  line 3: assert pd.crosstab(df.k,df.a).shape==(2,4)\nModuleNotFoundError: No module named 'pandas.core.reshape.reshape'"
+    },
+    "numeric": {
+      "ok": false,
+      "error": "RuntimeError",
+      "reason": "sandbox exited before returning a response",
+      "exit_status": -11
+    },
+    "format": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    }
+  },
+  "isolation": {
+    "cleanup": true,
+    "concurrent_workers": 2,
+    "cpu_seconds": 1.255245,
+    "crash": true,
+    "file_guards": true,
+    "io_cap": 2000,
+    "limits_checked": true,
+    "max_process_rss_kib": 135176,
+    "numpy": "1.26.4",
+    "ok": true,
+    "pandas": "3.0.5",
+    "persistent_recovery": true,
+    "platform": "x86_64",
+    "reset": true,
+    "sessions": 4,
+    "socket_fork_exec_ipc_writes_denied": true,
+    "startup_seconds": [
+      1.0849,
+      0.466,
+      0.3361,
+      0.74
+    ],
+    "synthetic_only": true,
+    "timeout": true,
+    "uid_separation": true,
+    "wall_seconds": 2.9197773188352585
+  },
+  "grader": [
+    "numeric",
+    "miss"
+  ],
+  "files": {
+    "0000_537_537525_qa_4": {
+      "split": "test",
+      "hashes": [
+        "0721295a69449bbd8f5afc986fb5a4ea186a53c9089e81d5837d3eb91af788ac",
+        "93afd76579d0d6fee2524f552d352fd58154af4157dee829bf8d75f86193c05e"
+      ],
+      "bytes": 3076541,
+      "host_ok": true,
+      "in_jail": true,
+      "cpu_seconds": 0.308795,
+      "maxrss_kib": 134920
+    },
+    "0000_651_651325_qa_3": {
+      "split": "test",
+      "hashes": [
+        "4ad802a9e51792e7a96b84da4501e5f64c97484d937ede9441d2e1145c1d7b03"
+      ],
+      "bytes": 1618040,
+      "host_ok": true,
+      "in_jail": true,
+      "cpu_seconds": 0.305523,
+      "maxrss_kib": 134836
+    },
+    "0000_731_731973_qa_4": {
+      "split": "test",
+      "hashes": [
+        "4ad802a9e51792e7a96b84da4501e5f64c97484d937ede9441d2e1145c1d7b03"
+      ],
+      "bytes": 1618040,
+      "host_ok": true,
+      "in_jail": true,
+      "cpu_seconds": 0.322499,
+      "maxrss_kib": 134804
+    },
+    "0001_481_1481274_qa_3": {
+      "split": "test",
+      "hashes": [
+        "d79be64d11b4e36159242055e028e29ee6b4c3da6838e62d7a925bdde26eab5d"
+      ],
+      "bytes": 16557,
+      "host_ok": true,
+      "in_jail": true,
+      "cpu_seconds": 0.31003,
+      "maxrss_kib": 134992
+    },
+    "0001_893_1893978_qa_5": {
+      "split": "test",
+      "hashes": [
+        "d01ef75feff5ac2d6534500809f5fd569c09123f2d8d93df8018e8472c505884"
+      ],
+      "bytes": 5063,
+      "host_ok": true,
+      "in_jail": true,
+      "cpu_seconds": 0.307948,
+      "maxrss_kib": 134768
+    },
+    "0011_000_11000770_qa_5": {
+      "split": "dev",
+      "hashes": [
+        "d6a0d9bd24806944818795f22500c46cb6424cbff517aacda36595d3ed9b2daa"
+      ],
+      "bytes": 100951,
+      "host_ok": true,
+      "in_jail": true,
+      "cpu_seconds": 0.312576,
+      "maxrss_kib": 134860
+    },
+    "0011_081_11081921_qa_1": {
+      "split": "dev",
+      "hashes": [
+        "09a282cf12c7ab4ffb517b496b0dd1a8bac6e95977178cc7832c32044c32c3f6"
+      ],
+      "bytes": 18131,
+      "host_ok": true,
+      "in_jail": true,
+      "cpu_seconds": 0.31804299999999996,
+      "maxrss_kib": 135012
+    },
+    "0001_633_1633600_qa_1": {
+      "split": "train",
+      "hashes": [
+        "3356dceb6a382120c1b5c3c73e849b3ee8aaea19febf740736eb029053755e0f"
+      ],
+      "bytes": 1043072,
+      "host_ok": true,
+      "in_jail": null
+    },
+    "0017_740_17740333_qa_1": {
+      "split": "train",
+      "hashes": [
+        "2510e274a90547f34c7b0db5a4ab70282c2710eb54252f14921bf980b81a928c"
+      ],
+      "bytes": 566778,
+      "host_ok": true,
+      "in_jail": null
+    },
+    "0020_815_20815404_qa_2": {
+      "split": "train",
+      "hashes": [
+        "a14e0e8e781e4ff47e3b8d5338f36b223b33f18c6668deb2e7af126382559bb1"
+      ],
+      "bytes": 78070,
+      "host_ok": true,
+      "in_jail": null
+    },
+    "0027_089_27089896_qa_3": {
+      "split": "train",
+      "hashes": [
+        "e82882cdc7e74d4f5ac685f2bffbdb34a0e2fc07c0d5b3a576e0bc9a04af60dd"
+      ],
+      "bytes": 726209,
+      "host_ok": true,
+      "in_jail": null
+    },
+    "0035_835_35835284_qa_3": {
+      "split": "train",
+      "hashes": [
+        "d6033248e8292e2feae20ebb7b26232542886998097161bbcc5fbb103c9a32ef"
+      ],
+      "bytes": 2960323,
+      "host_ok": true,
+      "in_jail": null
+    },
+    "0071_997_71997138_qa_5": {
+      "split": "train",
+      "hashes": [
+        "69104adc017e75d7019f61fe66ca2eb4ab014ee6f2a9b39b452943f209352010"
+      ],
+      "bytes": 5166,
+      "host_ok": true,
+      "in_jail": null
+    },
+    "0110_432_110432344_qa_4": {
+      "split": "train",
+      "hashes": [
+        "30f36d10ba9a56d0a610a29b6bba2eeb819d93457d33128ab3d950f1fd3764f6"
+      ],
+      "bytes": 627195,
+      "host_ok": true,
+      "in_jail": null
+    },
+    "0128_372_128372155_qa_4": {
+      "split": "train",
+      "hashes": [
+        "6aa2be8bc7076d19d388039f11ecdbfdca1a8715ac31344b2a6e012c3ec40f1e"
+      ],
+      "bytes": 5205,
+      "host_ok": true,
+      "in_jail": null
+    }
+  },
+  "synthetic": {
+    "np_corrcoef": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "series_corr": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "frame_corr": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "frame": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "crosstab": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "numeric": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    },
+    "format": {
+      "ok": true,
+      "rc": 0,
+      "error": ""
+    }
+  },
+  "elapsed_s": 52.04606677219272,
+  "ok": true
+}

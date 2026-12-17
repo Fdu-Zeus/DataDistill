@@ -1,0 +1,42 @@
+[
+  {
+    "dtype": "torch.float32",
+    "group": "A1",
+    "loss_error": 3.8743019104003906e-07,
+    "gradient_relative_errors": [
+      5.684922825821559e-07,
+      8.049611324167927e-07
+    ],
+    "n": 2
+  },
+  {
+    "dtype": "torch.float32",
+    "group": "A2",
+    "loss_error": 5.960464477539062e-07,
+    "gradient_relative_errors": [
+      1.1958247796428623e-06,
+      1.113737766900158e-06
+    ],
+    "n": 4
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "group": "A1",
+    "loss_error": 2.980232238769531e-07,
+    "gradient_relative_errors": [
+      0.0016350725200027227,
+      0.002334031742066145
+    ],
+    "n": 2
+  },
+  {
+    "dtype": "torch.bfloat16",
+    "group": "A2",
+    "loss_error": 1.7881393432617188e-07,
+    "gradient_relative_errors": [
+      0.0015132311964407563,
+      0.0023095845244824886
+    ],
+    "n": 4
+  }
+]

@@ -1,0 +1,12 @@
+{
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "run": "r2_20261216T031400Z",
+ "sha256": "9d4cda1a329917fcd5063a8e3a178283dba8dbea7009d841004d84677fbd67a7",
+ "python": "3.11.9 (main, Apr 19 2024, 16:48:06) [GCC 11.2.0]",
+ "python_executable": "/opt/dataagent-opd/.runtime/bin/python",
+ "native": false,
+ "binding": "libc.memfd_create(name,MFD_CLOEXEC)",
+ "scope": "R2 process-local checkpoint buffer, only training and eval workers. No changes to weights, loss, seeds, data or sandbox.",
+ "test": "CPU torch save/stream/sha256/reopen/mmap/load/tensor equality",
+ "test_sha": "ea9f0b687a80cd3f4423fd8f71a419bec25e03847c8b4c42c1780e387d1f7c56"
+}

@@ -1,0 +1,92 @@
+{
+ "group": "T0",
+ "run": "r2_20261216T031400Z",
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "supplement": "d8921c48723364cf7234e681ee5ef46f9cff47005d33bcc59720607f00bf0c4e",
+ "pid": 3286730,
+ "watch_start": 1797491161.2836297,
+ "deadline": 1797516840,
+ "deadline_beijing": "2026-12-17T22:14:00+08:00",
+ "cutoff": 1797515940,
+ "cutoff_beijing": "2026-12-17T21:59:00+08:00",
+ "warning": 1797492664.0,
+ "delivery_reserve_s": 900,
+ "resource_extension_s": 0,
+ "api_usd": 0,
+ "start": 1797491731.4666533,
+ "end": 1797500164.3941715,
+ "child_pid": 3295109,
+ "device_seconds": [
+  0.0,
+  8415.66213274002,
+  8415.66213274002,
+  0.0,
+  0.0,
+  0.0,
+  8061.584874153137,
+  8061.584874153137
+ ],
+ "work_gpu_h": 9.154026114940644,
+ "seconds": 8432.927518129349,
+ "progress": {
+  "at": 1797500153.6373446,
+  "group": "T0",
+  "phase": "done",
+  "devices": [],
+  "test": 85,
+  "dev": 38
+ },
+ "alerts": [
+  "cumulative_40h"
+ ],
+ "release_samples": [
+  {
+   "at": 1797491724.1211863,
+   "used_mib": {
+    "1": 0,
+    "2": 0,
+    "6": 0,
+    "7": 0
+   },
+   "released": true
+  },
+  {
+   "at": 1797491731.4574883,
+   "used_mib": {
+    "1": 0,
+    "2": 0,
+    "6": 0,
+    "7": 0
+   },
+   "released": true
+  }
+ ],
+ "at": 1797500164.3963263,
+ "status": "completed",
+ "reason": "done",
+ "utc": "2026-12-17T09:36:04+00:00",
+ "beijing": "2026-12-17T17:36:04+08:00",
+ "remaining_s": 16675.603673696518,
+ "teacher_remaining_s": 15775.603673696518,
+ "cumulative_wall_s": 151500.39632630348,
+ "r2_wall_s": 109324.39632630348,
+ "alert_40h": true,
+ "disk_free_gib": 16581.82,
+ "student_lock": {
+  "n": 720,
+  "sha256": "ec827e11a4f0a6afca7bec28051cdec6e82a635fca85169a17a11f9385d86f4d",
+  "phase": "start_eval",
+  "at": 1797491730.1249626
+ },
+ "retired_at": {
+  "1": 1797500147.1767342,
+  "2": 1797500147.1767342,
+  "6": 1797499797.1024196,
+  "7": 1797499797.1024196
+ },
+ "inactive_s": 5.699694156646729e-07,
+ "child_returncode": 0,
+ "done_sha256": "901b85c8015ec8656717a088dd5b6a100e370a376563b09bbe2de14eb8f7c036",
+ "test": 85,
+ "dev": 38
+}

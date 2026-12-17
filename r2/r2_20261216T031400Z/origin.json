@@ -1,0 +1,16 @@
+{
+  "run": "r2_20261216T031400Z",
+  "start": 1797390840,
+  "start_utc": "2026-12-16T03:14:00+00:00",
+  "start_beijing": "2026-12-16T11:14:00+08:00",
+  "r1_start": 1797348664.0,
+  "warning": 1797492664.0,
+  "original_deadline": 1797521464.0,
+  "deadline": 1797516840,
+  "deadline_utc": "2026-12-17T14:14:00+00:00",
+  "deadline_beijing": "2026-12-17T22:14:00+08:00",
+  "max_hours": 35,
+  "api_usd": 0,
+  "resource_end": null,
+  "created": 1797391003.387084
+}

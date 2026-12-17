@@ -1,0 +1,45 @@
+{
+  "sha": "a9fa95ab5dff4f4522081f7eb003109e56b7a36d",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+      "size": 2504
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "a9cbded787590ac085e370966e853c06f2845d9f",
+      "size": 4337
+    },
+    {
+      "rfilename": "banner.png",
+      "blobId": "b065e7c3ec9ef2ce4606a35c6b3755d354b8937c",
+      "size": 1991711,
+      "lfs": {
+        "sha256": "b5a8a6613c85b436d5624937cbbd61d6cf827df7cb0db04905cc1d9c7c5d8081",
+        "size": 1991711,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "curves.gif",
+      "blobId": "21acae0f46c937448e63fb882555237e6cff69c8",
+      "size": 1298930,
+      "lfs": {
+        "sha256": "3799d594e49430ff81db92959b1e3942285d916c6bf2835843bd022696ea0b6e",
+        "size": 1298930,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "data/train-00000-of-00001.parquet",
+      "blobId": "48cb900a22289c835513b7d49441b71e5139b522",
+      "size": 28918861,
+      "lfs": {
+        "sha256": "73a8d0587c73d1b712b514add40c647ee792f89d7eb5540252c66336533aa907",
+        "size": 28918861,
+        "pointerSize": 133
+      }
+    }
+  ]
+}

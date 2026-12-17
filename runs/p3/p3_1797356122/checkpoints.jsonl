@@ -1,0 +1,14 @@
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/B1/state.pt", "bytes": 22582339614, "seconds": 62.40087582543492, "step": 1, "group": "B1", "run": "p3_1797356122", "cursor": 4}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/B1/state.pt", "bytes": 22582339614, "seconds": 71.7370062880218, "step": 8, "group": "B1", "run": "p3_1797356122", "cursor": 24}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/B1/state.pt", "bytes": 22582339614, "seconds": 95.1827908679843, "step": 16, "group": "B1", "run": "p3_1797356122", "cursor": 50}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/B1/state.pt", "bytes": 22582339614, "seconds": 123.11250541359186, "step": 20, "group": "B1", "run": "p3_1797356122", "cursor": 64}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A1/state.pt", "bytes": 22582339614, "seconds": 70.97973490133882, "step": 1, "group": "A1", "run": "p3_1797356122", "cursor": 2}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A1/state.pt", "bytes": 22582339614, "seconds": 72.78697721660137, "step": 8, "group": "A1", "run": "p3_1797356122", "cursor": 16}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A1/state.pt", "bytes": 22582339614, "seconds": 82.31024930253625, "step": 16, "group": "A1", "run": "p3_1797356122", "cursor": 32}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A1/state.pt", "bytes": 22582339614, "seconds": 75.63853305205703, "step": 24, "group": "A1", "run": "p3_1797356122", "cursor": 50}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A1/state.pt", "bytes": 22582339614, "seconds": 79.40883723273873, "step": 31, "group": "A1", "run": "p3_1797356122", "cursor": 64}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A2/state.pt", "bytes": 22582339614, "seconds": 102.8208840675652, "step": 1, "group": "A2", "run": "p3_1797356122", "cursor": 2}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A2/state.pt", "bytes": 22582339614, "seconds": 87.57925056293607, "step": 8, "group": "A2", "run": "p3_1797356122", "cursor": 16}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A2/state.pt", "bytes": 22582339614, "seconds": 55.90779072418809, "step": 16, "group": "A2", "run": "p3_1797356122", "cursor": 32}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A2/state.pt", "bytes": 22582339614, "seconds": 100.6422269679606, "step": 24, "group": "A2", "run": "p3_1797356122", "cursor": 50}
+{"path": "/opt/dataagent-opd/checkpoints/formal_p3_1797356122/A2/state.pt", "bytes": 22582339614, "seconds": 101.76530086621642, "step": 30, "group": "A2", "run": "p3_1797356122", "cursor": 64}

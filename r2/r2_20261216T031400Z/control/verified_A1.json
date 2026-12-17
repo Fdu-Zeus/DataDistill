@@ -1,0 +1,66 @@
+{
+ "group": "A1",
+ "at": 1797503186.9572845,
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "checkpoint": {
+  "group": "A1",
+  "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+  "step": 359,
+  "cursor": 720,
+  "consumed": 715,
+  "pending": [],
+  "slot": 0,
+  "path": "/opt/dataagent-opd/r2/r2_20261216T031400Z/checkpoints/A1/0/state.pt",
+  "parent": false,
+  "sha256": "dbd53b8bc701b2a87eb6ea14cf1f5c58708048d25122d740932fedba62d07380",
+  "bytes": 22582327070,
+  "seconds": 60.02858257293701,
+  "at": 1797490647.8984416,
+  "phase": "boundary"
+ },
+ "export": {
+  "path": "/opt/dataagent-opd/r2/r2_20261216T031400Z/exports/A1",
+  "bf16": "17e3778ebc2be240be356c8e0e2e1d536fccec7ba86c0b50b264d07e9334a0a8",
+  "tensors": 320,
+  "files": {
+   "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+   "config.json": "f0f6cd5893bbe1e70adcd433cd5ca33f3a50871cfa60e2ba5bc8a45be2bf8a4f",
+   "generation_config.json": "0b725bef7b591339bc06389199c47d8e91bd7cef83c47bca3b747aefd3be489e",
+   "model.safetensors": "1b5fddca20250adfd8558ce24cb6f91ccbdfb9d53fc102fbcba9ade27663ec18",
+   "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+   "tokenizer_config.json": "bee8eba30f0eb4af73c0fe2cd06d0f89b657d7819941c438157ec42f7c80ea87"
+  }
+ },
+ "bf16": "17e3778ebc2be240be356c8e0e2e1d536fccec7ba86c0b50b264d07e9334a0a8",
+ "master": "550b18a468352b3d1e6a926c9adfe9ee8cae2567b745e164b8aab234249a1544",
+ "moments": "d2e47febe9fc6f83e384f719ae9dd84be9b369d9e07e456c7feb8dc4b6af80f9",
+ "parameters": 1881825088,
+ "tensors": 320,
+ "storage_bytes": {
+  "cuda:3": 6102712324,
+  "cuda:4": 4043477084,
+  "cuda:5": 4119990264,
+  "cuda:6": 4145450816,
+  "cuda:7": 4170271848,
+  "cpu": 5184
+ },
+ "all_finite": true,
+ "adam_steps": 359,
+ "scheduler": {
+  "base_lrs": [
+   2e-06
+  ],
+  "last_epoch": 359,
+  "_step_count": 360,
+  "_is_initial": false,
+  "_get_lr_called_within_step": false,
+  "_last_lr": [
+   2e-06
+  ],
+  "lr_lambdas": [
+   null
+  ]
+ },
+ "previous": "ef030d7912848d45c685f347cede08faefd1ded64963cee5b033813a0ded2c0b",
+ "bf16_matches_every_export_tensor": true
+}

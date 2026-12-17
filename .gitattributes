@@ -1,0 +1,10 @@
+# Preserve archived hashes across operating systems.
+* -text
+*.py diff=python
+*.md diff=markdown
+*.svg linguist-generated=true
+*.jsonl linguist-generated=true
+*.csv linguist-generated=true
+upstream/** linguist-vendored=true
+**/train/*/steps/** linguist-generated=true
+provenance/** linguist-generated=true

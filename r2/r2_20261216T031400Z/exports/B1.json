@@ -1,0 +1,13 @@
+{
+ "path": "/opt/dataagent-opd/r2/r2_20261216T031400Z/exports/B1",
+ "bf16": "c89e7940395df041ed3530a7f7fb887c6ab7a4edb0a0940699e08e6d8042b150",
+ "tensors": 320,
+ "files": {
+  "chat_template.jinja": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+  "config.json": "f0f6cd5893bbe1e70adcd433cd5ca33f3a50871cfa60e2ba5bc8a45be2bf8a4f",
+  "generation_config.json": "0b725bef7b591339bc06389199c47d8e91bd7cef83c47bca3b747aefd3be489e",
+  "model.safetensors": "2dfa13703fe1591ab03e100585c58203c3cfa9f8d4233acf742ec0d825eda2c9",
+  "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+  "tokenizer_config.json": "bee8eba30f0eb4af73c0fe2cd06d0f89b657d7819941c438157ec42f7c80ea87"
+ }
+}

@@ -1,0 +1,1 @@
+{"uid": 61373, "isolated_root": true, "socket_denied": true, "reset": true, "cells": [["(420, 12)", "", 0], ["", "KeyError: '__no_such_field__'", 1], ["420", "", 0]], "pandas": "3.0.5", "elapsed_s": 0.5716564059257507, "child_cpu_s": 0.56, "private_tmp_cleaned": true, "synthetic_check": "exact", "scope": "fixed code only, official PythonSession, not a launchable model server"}

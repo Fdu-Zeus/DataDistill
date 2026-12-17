@@ -1,0 +1,388 @@
+{
+  "dataset": "FineEnvs/SmolDataEnvs",
+  "inputs": {
+    "eval_verified-00000-of-00001.parquet": {
+      "bytes": 27893,
+      "manifest_verified": true,
+      "sha256": "ebd27176d487a9683db1ab38df8cfa79ae259d54b3f6faaccdccbb6b1cf866c1"
+    },
+    "test_verified-00000-of-00001.parquet": {
+      "bytes": 34116,
+      "manifest_verified": true,
+      "sha256": "731e922ee29437c9cfa9cded2cbe8883c21413053b367eea880aadb2127a4574"
+    },
+    "train-00000-of-00001.parquet": {
+      "bytes": 1007902,
+      "manifest_verified": true,
+      "sha256": "5bf2a28fa95e856b7e3f852bf2e5175ea04bb2cde821cfe4efc75fa747aefdb0"
+    }
+  },
+  "methods": {
+    "file_path": "exact (hf_bucket, bucket_prefix stripped of outer slashes, file)",
+    "limitations": "P0 only. No raw file hash, size or executability check. No split is frozen.",
+    "order_of_exclusions": [
+      "source",
+      "task_id",
+      "source_row_id",
+      "file_path",
+      "question_hash"
+    ],
+    "question_hash": "SHA-256 of UTF-8 after NFKC, casefold, whitespace collapse and trim",
+    "source": "kaggle_dataset with NFKC, casefold, whitespace collapse and trim"
+  },
+  "overlap": {
+    "eval_verified_vs_test_verified": {
+      "file_path": {
+        "left_rows": 22,
+        "right_rows": 29,
+        "shared_values": 13
+      },
+      "question_hash": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      },
+      "source": {
+        "left_rows": 23,
+        "right_rows": 29,
+        "shared_values": 13
+      },
+      "source_row_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      },
+      "task_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      }
+    },
+    "train_vs_both_verified": {
+      "file_path": {
+        "left_rows": 1628,
+        "right_rows": 104,
+        "shared_values": 68
+      },
+      "question_hash": {
+        "left_rows": 3,
+        "right_rows": 3,
+        "shared_values": 3
+      },
+      "source": {
+        "left_rows": 1637,
+        "right_rows": 104,
+        "shared_values": 53
+      },
+      "source_row_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      },
+      "task_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      }
+    },
+    "train_vs_eval_verified": {
+      "file_path": {
+        "left_rows": 1122,
+        "right_rows": 50,
+        "shared_values": 43
+      },
+      "question_hash": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      },
+      "source": {
+        "left_rows": 1122,
+        "right_rows": 50,
+        "shared_values": 32
+      },
+      "source_row_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      },
+      "task_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      }
+    },
+    "train_vs_test_verified": {
+      "file_path": {
+        "left_rows": 748,
+        "right_rows": 54,
+        "shared_values": 36
+      },
+      "question_hash": {
+        "left_rows": 3,
+        "right_rows": 3,
+        "shared_values": 3
+      },
+      "source": {
+        "left_rows": 761,
+        "right_rows": 54,
+        "shared_values": 32
+      },
+      "source_row_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      },
+      "task_id": {
+        "left_rows": 0,
+        "right_rows": 0,
+        "shared_values": 0
+      }
+    }
+  },
+  "revision": "ebb06bebbe03350a292385cf42ef4f5d47f5e074",
+  "runtime": {
+    "pyarrow": "25.0.1",
+    "python": "3.11.9",
+    "unicode": "14.0.0"
+  },
+  "screening_counts_only": {
+    "eval_verified_excluding_test_verified": {
+      "after_metadata_and_extension_checks": {
+        "difficulty": {
+          "easy": 4,
+          "hard": 14,
+          "medium": 20
+        },
+        "distinct": {
+          "file_path": 36,
+          "question_hash": 38,
+          "source": 27,
+          "source_row_id": 38,
+          "task_id": 38
+        },
+        "empty_file_list_rows": 0,
+        "repeated_values": {
+          "file_path": 6,
+          "question_hash": 0,
+          "source": 6,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows": 38,
+        "rows_in_repeated_values": {
+          "file_path": 17,
+          "question_hash": 0,
+          "source": 17,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows_with_only_csv_tsv_json_nonempty": 38
+      },
+      "after_metadata_checks": {
+        "difficulty": {
+          "easy": 4,
+          "hard": 14,
+          "medium": 20
+        },
+        "distinct": {
+          "file_path": 36,
+          "question_hash": 38,
+          "source": 27,
+          "source_row_id": 38,
+          "task_id": 38
+        },
+        "empty_file_list_rows": 0,
+        "repeated_values": {
+          "file_path": 6,
+          "question_hash": 0,
+          "source": 6,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows": 38,
+        "rows_in_repeated_values": {
+          "file_path": 17,
+          "question_hash": 0,
+          "source": 17,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows_with_only_csv_tsv_json_nonempty": 38
+      },
+      "incremental_exclusions": {
+        "file_path": 0,
+        "question_hash": 0,
+        "source": 23,
+        "source_row_id": 0,
+        "task_id": 0
+      }
+    },
+    "train_excluding_both_verified": {
+      "after_metadata_and_extension_checks": {
+        "difficulty": {
+          "easy": 897,
+          "hard": 460,
+          "medium": 1891
+        },
+        "distinct": {
+          "file_path": 679,
+          "question_hash": 3212,
+          "source": 391,
+          "source_row_id": 3248,
+          "task_id": 3248
+        },
+        "empty_file_list_rows": 0,
+        "repeated_values": {
+          "file_path": 396,
+          "question_hash": 31,
+          "source": 266,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows": 3248,
+        "rows_in_repeated_values": {
+          "file_path": 3119,
+          "question_hash": 67,
+          "source": 3123,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows_with_only_csv_tsv_json_nonempty": 3248
+      },
+      "after_metadata_checks": {
+        "difficulty": {
+          "easy": 918,
+          "hard": 479,
+          "medium": 1965
+        },
+        "distinct": {
+          "file_path": 763,
+          "question_hash": 3325,
+          "source": 418,
+          "source_row_id": 3362,
+          "task_id": 3362
+        },
+        "empty_file_list_rows": 0,
+        "repeated_values": {
+          "file_path": 429,
+          "question_hash": 32,
+          "source": 281,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows": 3362,
+        "rows_in_repeated_values": {
+          "file_path": 3222,
+          "question_hash": 69,
+          "source": 3225,
+          "source_row_id": 0,
+          "task_id": 0
+        },
+        "rows_with_only_csv_tsv_json_nonempty": 3248
+      },
+      "incremental_exclusions": {
+        "file_path": 0,
+        "question_hash": 1,
+        "source": 1637,
+        "source_row_id": 0,
+        "task_id": 0
+      }
+    }
+  },
+  "splits": {
+    "eval_verified": {
+      "difficulty": {
+        "easy": 9,
+        "hard": 17,
+        "medium": 35
+      },
+      "distinct": {
+        "file_path": 55,
+        "question_hash": 61,
+        "source": 40,
+        "source_row_id": 61,
+        "task_id": 61
+      },
+      "empty_file_list_rows": 0,
+      "repeated_values": {
+        "file_path": 11,
+        "question_hash": 0,
+        "source": 12,
+        "source_row_id": 0,
+        "task_id": 0
+      },
+      "rows": 61,
+      "rows_in_repeated_values": {
+        "file_path": 31,
+        "question_hash": 0,
+        "source": 33,
+        "source_row_id": 0,
+        "task_id": 0
+      },
+      "rows_with_only_csv_tsv_json_nonempty": 61
+    },
+    "test_verified": {
+      "difficulty": {
+        "easy": 16,
+        "hard": 18,
+        "medium": 51
+      },
+      "distinct": {
+        "file_path": 71,
+        "question_hash": 85,
+        "source": 53,
+        "source_row_id": 85,
+        "task_id": 85
+      },
+      "empty_file_list_rows": 0,
+      "repeated_values": {
+        "file_path": 21,
+        "question_hash": 0,
+        "source": 19,
+        "source_row_id": 0,
+        "task_id": 0
+      },
+      "rows": 85,
+      "rows_in_repeated_values": {
+        "file_path": 51,
+        "question_hash": 0,
+        "source": 51,
+        "source_row_id": 0,
+        "task_id": 0
+      },
+      "rows_with_only_csv_tsv_json_nonempty": 85
+    },
+    "train": {
+      "difficulty": {
+        "easy": 1433,
+        "hard": 722,
+        "medium": 2845
+      },
+      "distinct": {
+        "file_path": 841,
+        "question_hash": 4915,
+        "source": 471,
+        "source_row_id": 5000,
+        "task_id": 5000
+      },
+      "empty_file_list_rows": 0,
+      "repeated_values": {
+        "file_path": 491,
+        "question_hash": 69,
+        "source": 322,
+        "source_row_id": 0,
+        "task_id": 0
+      },
+      "rows": 5000,
+      "rows_in_repeated_values": {
+        "file_path": 4848,
+        "question_hash": 154,
+        "source": 4851,
+        "source_row_id": 0,
+        "task_id": 0
+      },
+      "rows_with_only_csv_tsv_json_nonempty": 4885
+    }
+  }
+}

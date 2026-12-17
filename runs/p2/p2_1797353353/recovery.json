@@ -1,0 +1,12 @@
+{
+  "path": "/opt/dataagent-opd/checkpoints/smoke_p2_1797353353/state.pt",
+  "bytes": 22582325726,
+  "seconds": 46.934165485203266,
+  "step": 1,
+  "restore_validate_s": 181.7214536704123,
+  "rng_match": true,
+  "moments_match": true,
+  "actor_match": true,
+  "master_match": true,
+  "fresh_process": true
+}

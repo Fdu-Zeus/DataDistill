@@ -1,0 +1,5160 @@
+{
+  "CooperUnion__anime-recommendations-database/anime.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 12295,
+    "separator": ","
+  },
+  "CooperUnion__cardataset/data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11915,
+    "separator": ","
+  },
+  "PromptCloudHQ__imdb-data/IMDB-Movie-Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": ","
+  },
+  "PromptCloudHQ__imdb-horror-movie-dataset/IMDB Horror movies.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3329,
+    "separator": ","
+  },
+  "PromptCloudHQ__restaurants-on-yellowpagescom/yellowpages_com-restaurant_sample (1).csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 6001,
+    "separator": ","
+  },
+  "aariyan101__usa-housingcsv/USA_Housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5001,
+    "separator": ","
+  },
+  "abbasit__titanic/titanic_train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "abcsds__pokemon/Pokemon.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 801,
+    "separator": ","
+  },
+  "abcsds__pokemongo/pokemonGO.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 152,
+    "separator": ","
+  },
+  "abhivj__titanic/data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "addynaik__ct-accidental-drug-related-deaths-2012june-2017/Accidental_Drug_Related_Deaths__2012-June_2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 32,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3584,
+    "separator": ","
+  },
+  "adhok93__presidentialaddress/inaug_speeches.csv": {
+    "codec": "cp1252",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 59,
+    "separator": ","
+  },
+  "ahmaurya__iclr2017reviews/iclr2017_papers.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 491,
+    "separator": ","
+  },
+  "akhilanto008__cancer-data-2017/cancer2017.csv": {
+    "codec": "cp1252",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 52,
+    "separator": ","
+  },
+  "aljarah__xAPI-Edu-Data/xAPI-Edu-Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 481,
+    "separator": ","
+  },
+  "alopez247__pokemon/pokemon_alopez247.csv": {
+    "codec": "utf-8-sig",
+    "fields": 23,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 722,
+    "separator": ","
+  },
+  "altavish__boston-housing-dataset/HousingData.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 507,
+    "separator": ","
+  },
+  "analystanand__employee-attrition/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 25492,
+    "separator": ","
+  },
+  "ananthreddy__housing/Housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 547,
+    "separator": ","
+  },
+  "andonians__random-linear-regression/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 301,
+    "separator": ","
+  },
+  "andonians__random-linear-regression/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 700,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "andreazzini__international-airline-passengers/international-airline-passengers.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 145,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "andyxie__chipotle/chipotle.tsv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4623,
+    "separator": "\t"
+  },
+  "anjalichappidi__tobacco-consumption/tobacco.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 877,
+    "separator": ","
+  },
+  "ankiijindae__imdb-movie-data/movie_IMDB.csv": {
+    "codec": "utf-8-sig",
+    "fields": 28,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5044,
+    "separator": ","
+  },
+  "ankit2106__uttar-pradesh-assembly-elections-2017/up_res.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5257,
+    "separator": ","
+  },
+  "annetxu__health-insurance-cost-prediction/insurance.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1339,
+    "separator": ","
+  },
+  "anshg98__walmart-sales/Test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5682,
+    "separator": ","
+  },
+  "anshg98__walmart-sales/Train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8524,
+    "separator": ","
+  },
+  "antfarol__car-sale-advertisements/car_ad.csv": {
+    "codec": "cp1252",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 9577,
+    "separator": ","
+  },
+  "anuvrat29__california-housing-value/housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 20641,
+    "separator": ","
+  },
+  "apollo2506__flowers-recognition-dataset/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 431,
+    "separator": ","
+  },
+  "apollo2506__flowers-recognition-dataset/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3025,
+    "separator": ","
+  },
+  "arjunbhasin2013__ccdata/CC GENERAL.csv": {
+    "codec": "utf-8-sig",
+    "fields": 18,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8951,
+    "separator": ","
+  },
+  "arvindbhatt__hrcsv/HR_comma_sep.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 15000,
+    "separator": ","
+  },
+  "ashukr__weatherdata/daily_weather.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1096,
+    "separator": ","
+  },
+  "athontz__urban-dictionary-terms/urban_dictionary.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4273,
+    "separator": ","
+  },
+  "azeembootwala__titanic/test_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 101,
+    "separator": ","
+  },
+  "azeembootwala__titanic/train_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 793,
+    "separator": ","
+  },
+  "bazuka__census2001/all.csv": {
+    "codec": "utf-8-sig",
+    "fields": 82,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 591,
+    "separator": ","
+  },
+  "becksddf__churn-in-telecoms-dataset/bigml_59c28831336c6604c800002a.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3334,
+    "separator": ","
+  },
+  "benhamner__clinton-trump-tweets/tweets.csv": {
+    "codec": "utf-8-sig",
+    "fields": 28,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 6445,
+    "separator": ","
+  },
+  "berkeleyearth__climate-change-earth-surface-temperature-data/GlobalTemperatures.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3193,
+    "separator": ","
+  },
+  "bharathnr__restaurant-and-consumer-data/chefmozcuisine.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 917,
+    "separator": ","
+  },
+  "bharathnr__restaurant-and-consumer-data/geoplaces2.csv": {
+    "codec": "cp1252",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 131,
+    "separator": ","
+  },
+  "bharathnr__restaurant-and-consumer-data/rating_final.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1162,
+    "separator": ","
+  },
+  "blackecho__italy-earthquakes/italy_earthquakes_from_2016-08-24_to_2016-11-30.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8087,
+    "separator": ","
+  },
+  "blastchar__telco-customer-churn/WA_Fn-UseC_-Telco-Customer-Churn.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 7044,
+    "separator": ","
+  },
+  "bonastreyair__predicting-blood-analysis/blood-test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 201,
+    "separator": ","
+  },
+  "bonastreyair__predicting-blood-analysis/blood-train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 577,
+    "separator": ","
+  },
+  "borapajo__food-choices/food_coded.csv": {
+    "codec": "utf-8-sig",
+    "fields": 61,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 126,
+    "separator": ","
+  },
+  "breana__bird-strikes/Bird Strikes Test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 23,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 65611,
+    "separator": ","
+  },
+  "brijbhushannanda1979__bigmart-sales-data/Test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5682,
+    "separator": ","
+  },
+  "brijbhushannanda1979__bigmart-sales-data/Train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8524,
+    "separator": ","
+  },
+  "brycecf__give-me-some-credit-dataset/sampleEntry.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 101504,
+    "separator": ","
+  },
+  "brynja__wineuci/Wine.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 178,
+    "separator": ","
+  },
+  "camnugent__california-housing-prices/housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 20641,
+    "separator": ","
+  },
+  "camnugent__predict-nhl-player-salaries/train.csv": {
+    "codec": "cp1252",
+    "fields": 154,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 613,
+    "separator": ","
+  },
+  "canggih__voted-kaggle-dataset/voted-kaggle-dataset.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2151,
+    "separator": ","
+  },
+  "carolzhangdc__imdb-5000-movie-dataset/movie_metadata.csv": {
+    "codec": "utf-8-sig",
+    "fields": 28,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5044,
+    "separator": ","
+  },
+  "cbp__illegal-immigrants/arrests.csv": {
+    "codec": "utf-8-sig",
+    "fields": 37,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 26,
+    "separator": ","
+  },
+  "chasewillden__netflix-shows/Netflix Shows.csv": {
+    "codec": "cp1252",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": ","
+  },
+  "chuckyin__iris-datasets/Iris.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 151,
+    "separator": ","
+  },
+  "citrahsagala__airquality/AirQualityUCI.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 9358,
+    "separator": ","
+  },
+  "cjdaffern__gymnastic-champs-mens-all-round/World_Champs_Men's_All-Around.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": false,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 145,
+    "separator": ","
+  },
+  "cms__hospital-general-information/HospInfo.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4813,
+    "separator": ","
+  },
+  "crawford__1000-cameras-dataset/camera_dataset.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1039,
+    "separator": ","
+  },
+  "crawford__80-cereals/cereal.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 78,
+    "separator": ","
+  },
+  "crawford__gene-expression/actual.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 73,
+    "separator": ","
+  },
+  "crawford__gene-expression/data_set_ALL_AML_independent.csv": {
+    "codec": "utf-8-sig",
+    "fields": 70,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 7130,
+    "separator": ","
+  },
+  "crawford__gene-expression/data_set_ALL_AML_train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 78,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 7130,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2007.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 372,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2008.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 412,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2009.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 389,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2010.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 412,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2011.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 526,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2012.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 555,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2013.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 577,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2014.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 573,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2015.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 575,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2016.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 556,
+    "separator": ","
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 617,
+    "separator": ","
+  },
+  "creepyghost__uci-ionosphere/ionosphere_data_kaggle.csv": {
+    "codec": "utf-8-sig",
+    "fields": 35,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 352,
+    "separator": ","
+  },
+  "crowdflower__twitter-airline-sentiment/Tweets.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 14641,
+    "separator": ","
+  },
+  "daiearth22__uniqlo-fastretailing-stock-price-prediction/Uniqlo(FastRetailing) 2012-2016 Training - stocks2012-2016.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1227,
+    "separator": ","
+  },
+  "danerbland__electionfinance/CandidateSummaryAction1.csv": {
+    "codec": "utf-8-sig",
+    "fields": 51,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1815,
+    "separator": ","
+  },
+  "danghle__melbourne-housing-snapshot/melb_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 18397,
+    "separator": ","
+  },
+  "danielgrijalvas__movies/movies.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 7669,
+    "separator": ","
+  },
+  "danofer__air-marshal-misconduct/FederalAirMarshalMisconduct.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5214,
+    "separator": ","
+  },
+  "danofer__india-census/india-districts-census-2011.csv": {
+    "codec": "utf-8-sig",
+    "fields": 118,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 641,
+    "separator": ","
+  },
+  "dansbecker__aer-credit-card-data/AER_credit_card_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1320,
+    "separator": ","
+  },
+  "datasnaek__league-of-legends/champion_info_2.json": {
+    "container": "dict",
+    "count": 3,
+    "filename_ok": true,
+    "format": "json",
+    "ok": true
+  },
+  "datasnaek__league-of-legends/games.csv": {
+    "codec": "utf-8-sig",
+    "fields": 61,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51491,
+    "separator": ","
+  },
+  "datasnaek__league-of-legends/summoner_spell_info.json": {
+    "container": "dict",
+    "count": 3,
+    "filename_ok": true,
+    "format": "json",
+    "ok": true
+  },
+  "devashish0507__big-mart-sales-prediction/Submission.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5682,
+    "separator": ","
+  },
+  "devashish0507__big-mart-sales-prediction/Test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5682,
+    "separator": ","
+  },
+  "devashish0507__big-mart-sales-prediction/Train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8524,
+    "separator": ","
+  },
+  "dgawlik__nyse/fundamentals.csv": {
+    "codec": "utf-8-sig",
+    "fields": 79,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1782,
+    "separator": ","
+  },
+  "displaynamenow__column-2c-wekacsv/column_2C_weka.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 311,
+    "separator": ","
+  },
+  "djhavera__beijing-pm25-data-data-set/PRSA_data_2010.1.1-2014.12.31.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 43825,
+    "separator": ","
+  },
+  "dmi3kno__newcarsalesnorway/norway_new_car_sales_by_month.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 122,
+    "separator": ","
+  },
+  "dorbicycle__world-foodfeed-production/FAO.csv": {
+    "codec": "cp1252",
+    "fields": 63,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 21478,
+    "separator": ","
+  },
+  "dragavan__testrag/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "dragonheir__basket-optimisation/Market_Basket_Optimisation.csv": {
+    "codec": "utf-8-sig",
+    "fields": 20,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 7500,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "dragonheir__logistic-regression/Social_Network_Ads.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 401,
+    "separator": ","
+  },
+  "drgilermo__nba-players-stats/Players.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3923,
+    "separator": ","
+  },
+  "dronio__SolarEnergy/SolarPrediction.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 32687,
+    "separator": ","
+  },
+  "edopic__overwatch/Overwatch_edopic.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 59,
+    "separator": ","
+  },
+  "edx__course-study/appendix.csv": {
+    "codec": "utf-8-sig",
+    "fields": 23,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 291,
+    "separator": ","
+  },
+  "electoralcommission__brexit-results/referendum.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 383,
+    "separator": ","
+  },
+  "elikplim__car-evaluation-data-set/car_evaluation.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1728,
+    "separator": ","
+  },
+  "elikplim__concrete-compressive-strength-data-set/concrete_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1031,
+    "separator": ","
+  },
+  "elikplim__ecoli-data-set/ecoli.csv": {
+    "codec": "utf-8-sig",
+    "fields": 1,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 335,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "elikplim__eergy-efficiency-dataset/ENB2012_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 769,
+    "separator": ","
+  },
+  "elikplim__forest-fires-data-set/forestfires.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 518,
+    "separator": ","
+  },
+  "emmazeinab__machine-learning-on-titanic-data-set/gender_submission.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "emmazeinab__machine-learning-on-titanic-data-set/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "emmazeinab__machine-learning-on-titanic-data-set/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "erikhambardzumyan__pubs/armenian_pubs.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 176,
+    "separator": ","
+  },
+  "fbi-us__california-crime/ca_law_enforcement_by_campus.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 270,
+    "separator": ",",
+    "skipped_preamble": 6
+  },
+  "fbi-us__california-crime/ca_law_enforcement_by_city.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 334,
+    "separator": ","
+  },
+  "fbi-us__california-crime/ca_offenses_by_campus.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 55,
+    "separator": ","
+  },
+  "fbi-us__california-crime/ca_offenses_by_city.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 461,
+    "separator": ","
+  },
+  "federalreserve__interest-rates/index.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 905,
+    "separator": ","
+  },
+  "filippoo__deep-learning-az-ann/Churn_Modelling.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 10001,
+    "separator": ","
+  },
+  "fivethirtyeight__cuss-words-and-deaths-in-quentin-tarantino-films/tarantino.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1895,
+    "separator": ","
+  },
+  "fivethirtyeight__police-officer-deaths-in-the-us/clean_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 22801,
+    "separator": ","
+  },
+  "fivethirtyeight__the-ultimate-halloween-candy-power-ranking/candy-data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 86,
+    "separator": ","
+  },
+  "floser__hitters/Hitters.csv": {
+    "codec": "utf-8-sig",
+    "fields": 20,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 323,
+    "separator": ","
+  },
+  "flyingwombat__us-news-and-world-reports-college-data/College.csv": {
+    "codec": "utf-8-sig",
+    "fields": 19,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 778,
+    "separator": ","
+  },
+  "footprintnetwork__ecological-footprint/countries.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 189,
+    "separator": ","
+  },
+  "freecodecamp__2016-new-coder-survey-/2016-FCC-New-Coders-Survey-Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 113,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 15621,
+    "separator": ","
+  },
+  "gagandeep16__car-sales/Car_sales.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 158,
+    "separator": ","
+  },
+  "gagazet__path-of-exile-league-statistic/poe_stats.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 59777,
+    "separator": ","
+  },
+  "geomack__spotifyclassification/data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2018,
+    "separator": ","
+  },
+  "gilsousa__habermans-survival-data-set/haberman.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 306,
+    "separator": ","
+  },
+  "giripujar__hr-analytics/HR_comma_sep.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 15000,
+    "separator": ","
+  },
+  "gopalchettri__usa-housing/USA_Housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5001,
+    "separator": ","
+  },
+  "govlab__open-data-500-companies/us_companies.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 530,
+    "separator": ","
+  },
+  "gpandi007__usa-housing-dataset/housing_test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 80,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1460,
+    "separator": ","
+  },
+  "gpandi007__usa-housing-dataset/housing_train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 81,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1461,
+    "separator": ","
+  },
+  "gregorut__videogamesales/vgsales.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 16599,
+    "separator": ","
+  },
+  "groundhogclub__groundhog-day/archive.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 133,
+    "separator": ","
+  },
+  "grubenm__austin-weather/austin_weather.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1320,
+    "separator": ","
+  },
+  "gummulasrikanth__hr-employee-retention/HR_comma_sep.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 15000,
+    "separator": ","
+  },
+  "gunhee__koreahousedata/Daegu_Real_Estate_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 30,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5892,
+    "separator": ","
+  },
+  "gunjanpathak__melb-data/melb_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 18397,
+    "separator": ","
+  },
+  "gunner38__horseracing/tips.csv": {
+    "codec": "cp1252",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 38249,
+    "separator": ","
+  },
+  "guywhowantstolearnml__parkinsonsxyz/parkinsons2.csv": {
+    "codec": "utf-8-sig",
+    "fields": 23,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 196,
+    "separator": ","
+  },
+  "harlfoxem__housesalesprediction/kc_house_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 21614,
+    "separator": ","
+  },
+  "harsha547__indian-premier-league-csv-dataset/Match.csv": {
+    "codec": "utf-8-sig",
+    "fields": 19,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 578,
+    "separator": ","
+  },
+  "harsha547__indian-premier-league-csv-dataset/Player.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 524,
+    "separator": ","
+  },
+  "harsha547__indian-premier-league-csv-dataset/Player_Match.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 12695,
+    "separator": ","
+  },
+  "harsha547__indian-premier-league-csv-dataset/Season.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 10,
+    "separator": ","
+  },
+  "harsha547__indian-premier-league-csv-dataset/Team.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 14,
+    "separator": ","
+  },
+  "harunshimanto__titanic-solution-a-beginners-guide/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "hb20007__gender-classification/Transformed Data Set - Sheet1.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 67,
+    "separator": ","
+  },
+  "heptapod__titanic/train_and_test2.csv": {
+    "codec": "utf-8-sig",
+    "fields": 28,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1310,
+    "separator": ","
+  },
+  "hesh97__titanicdataset-traincsv/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "hj5992__restaurantreviews/Restaurant_Reviews.tsv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": "\t"
+  },
+  "holzner__tf-speechrec-deepspeech-train/deepspeech-labels.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 64728,
+    "separator": ","
+  },
+  "hugodarwood__celebrity-deaths/celebrity_deaths_4.csv": {
+    "codec": "latin1",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 21459,
+    "separator": ","
+  },
+  "hussienelsawy__titanic-training-data/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "iabhishekofficial__mobile-price-classification/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": ","
+  },
+  "iabhishekofficial__mobile-price-classification/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2001,
+    "separator": ","
+  },
+  "iliassekkaf__computerparts/All_GPUs.csv": {
+    "codec": "utf-8-sig",
+    "fields": 34,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3407,
+    "separator": ","
+  },
+  "imrandude__studentdropindia2016/studentDropIndia_20161215.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 19101,
+    "separator": ","
+  },
+  "iramaniparth__a102-big-mart/Test_u94Q5KV.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5682,
+    "separator": ","
+  },
+  "iramaniparth__a102-big-mart/Train_UWu5bXk.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8524,
+    "separator": ","
+  },
+  "isaacblinder__titanic-data/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "ishaanv__ISLR-Auto/Advertising.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 201,
+    "separator": ","
+  },
+  "ishaanv__ISLR-Auto/Credit.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 401,
+    "separator": ","
+  },
+  "ishnoor__poetry-analysis-with-machine-learning/all.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 574,
+    "separator": ","
+  },
+  "janiobachmann__bank-marketing-dataset/bank.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11163,
+    "separator": ","
+  },
+  "janiobachmann__math-students/student-mat.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 396,
+    "separator": ","
+  },
+  "jatindersehdev__poetry-analysis-data/all.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 574,
+    "separator": ","
+  },
+  "jboysen__mri-and-alzheimers/oasis_cross-sectional.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 437,
+    "separator": ","
+  },
+  "jboysen__mri-and-alzheimers/oasis_longitudinal.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 374,
+    "separator": ","
+  },
+  "jerrinv__nfl-offense-cleaned-2017to2007/nfl_offense_cleaned.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1082,
+    "separator": ","
+  },
+  "jiangzuo__hr-comma-sep/HR_comma_sep.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 15000,
+    "separator": ","
+  },
+  "jinxbe__wnba-player-stats-2017/WNBA Stats.csv": {
+    "codec": "utf-8-sig",
+    "fields": 32,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 144,
+    "separator": ","
+  },
+  "jiuzhang__ninechapter-breastcancer/breastCancer.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 569,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "jiuzhang__titanic-subset/titanic.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 1313,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "jmataya__missingmigrants/MissingMigrantsProject.csv": {
+    "codec": "cp1252",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2421,
+    "separator": ","
+  },
+  "joaoevangelista__wta-matches-and-rankings/players.csv": {
+    "codec": "latin1",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 20663,
+    "separator": ","
+  },
+  "jolhe006__twitsdsplatzi/Pokemon.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 801,
+    "separator": ","
+  },
+  "jonavery__incomes-by-career-and-gender/inc_occ_gender.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 559,
+    "separator": ","
+  },
+  "kabure__german-credit-data-with-risk/german_credit_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": ","
+  },
+  "kagglecitizen__demo-dress-classifier/spoolOut.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 476,
+    "separator": ","
+  },
+  "kamrankausar__iris-data/Iris.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 151,
+    "separator": ","
+  },
+  "karrrimba__movie-metadatacsv/movie_metadata.csv": {
+    "codec": "utf-8-sig",
+    "fields": 28,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5044,
+    "separator": ","
+  },
+  "karthickveerakumar__boston-housing/boston.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 507,
+    "separator": ","
+  },
+  "karthickveerakumar__salary-data-simple-linear-regression/Salary_Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "karthickveerakumar__startup-logistic-regression/50_Startups.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "kedokedokedo__vgsales/vgsales.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 16325,
+    "separator": ","
+  },
+  "kendallgillies__nflstatistics/Basic_Stats.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 17173,
+    "separator": ","
+  },
+  "kendallgillies__video-game-sales-and-ratings/Video_Game_Sales_as_of_Jan_2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 17417,
+    "separator": ","
+  },
+  "kingburrito666__basic-computer-data-set/Computers.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 6260,
+    "separator": ","
+  },
+  "kingburrito666__cannabis-strains/cannabis.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2352,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2007.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29862,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2008.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 36357,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2009.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31246,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2010.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 28670,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2011.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29375,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2012.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29279,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2013.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 27312,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2014.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 28547,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2015.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29180,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2016.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 27019,
+    "separator": ","
+  },
+  "kingburrito666__largest-dog-breed-data-set/2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 21728,
+    "separator": ","
+  },
+  "kittisaks__testtitanic/titanic_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "kkanda__communities and crime unnormalized data set/cities.json": {
+    "container": "list",
+    "count": 242,
+    "filename_ok": true,
+    "format": "json",
+    "ok": true
+  },
+  "kkanda__communities and crime unnormalized data set/crimedata.csv": {
+    "codec": "cp1252",
+    "fields": 147,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2216,
+    "separator": ","
+  },
+  "kondla__carinsurance/carInsurance_test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 19,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": ","
+  },
+  "kondla__carinsurance/carInsurance_train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 19,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4001,
+    "separator": ","
+  },
+  "kumarajarshi__life-expectancy-who/Life Expectancy Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2939,
+    "separator": ","
+  },
+  "kumargh__pimaindiansdiabetescsv/pima-indians-diabetes.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 768,
+    "separator": ","
+  },
+  "kwullum__fatal-police-shootings-in-the-us/MedianHouseholdIncome2015.csv": {
+    "codec": "cp1252",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29323,
+    "separator": ","
+  },
+  "kwullum__fatal-police-shootings-in-the-us/PercentOver25CompletedHighSchool.csv": {
+    "codec": "cp1252",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29330,
+    "separator": ","
+  },
+  "kwullum__fatal-police-shootings-in-the-us/PercentagePeopleBelowPovertyLevel.csv": {
+    "codec": "cp1252",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29330,
+    "separator": ","
+  },
+  "kwullum__fatal-police-shootings-in-the-us/PoliceKillingsUS.csv": {
+    "codec": "cp1252",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2536,
+    "separator": ","
+  },
+  "kwullum__fatal-police-shootings-in-the-us/ShareRaceByCity.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 29269,
+    "separator": ","
+  },
+  "kyanyoga__sample-sales-data/sales_data_sample.csv": {
+    "codec": "cp1252",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2824,
+    "separator": ","
+  },
+  "lespin__house-prices-dataset/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 80,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1460,
+    "separator": ","
+  },
+  "lespin__house-prices-dataset/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 81,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1461,
+    "separator": ","
+  },
+  "limkongkong__airpassengers/AirPassengers.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 145,
+    "separator": ","
+  },
+  "loveall__cervical-cancer-risk-classification/kag_risk_factors_cervical_cancer.csv": {
+    "codec": "utf-8-sig",
+    "fields": 36,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 859,
+    "separator": ","
+  },
+  "loveall__clicks-conversion-tracking/KAG_conversion_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1144,
+    "separator": ","
+  },
+  "lyuyanhan__spookyauthordata/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8393,
+    "separator": ","
+  },
+  "lyuyanhan__spookyauthordata/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 19580,
+    "separator": ","
+  },
+  "m3financial__atp-tennis-data-from-201201-to-201707/ATP Dataset_2012-01 to 2017-07_Int_V4.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 14736,
+    "separator": ","
+  },
+  "maitree__wine-quality-selection/winequality-red.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1600,
+    "separator": ","
+  },
+  "manasgarg__ipl/matches.csv": {
+    "codec": "utf-8-sig",
+    "fields": 18,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 637,
+    "separator": ","
+  },
+  "mansoordaku__ckdisease/kidney_disease.csv": {
+    "codec": "utf-8-sig",
+    "fields": 26,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 401,
+    "separator": ","
+  },
+  "masoodhussain__80-cereals-nutrition-data-on-80-cereal-products/cereal.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 78,
+    "separator": ","
+  },
+  "mattcarter865__mines-vs-rocks/sonar.all-data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 61,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 208,
+    "separator": ","
+  },
+  "mcdonalds__nutrition-facts/menu.csv": {
+    "codec": "utf-8-sig",
+    "fields": 24,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 261,
+    "separator": ","
+  },
+  "mirichoi0218__insurance/insurance.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1339,
+    "separator": ","
+  },
+  "miroslavsabo__young-people-survey/columns.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 151,
+    "separator": ","
+  },
+  "miroslavsabo__young-people-survey/responses.csv": {
+    "codec": "utf-8-sig",
+    "fields": 150,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1011,
+    "separator": ","
+  },
+  "mit__pantheon-project/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11342,
+    "separator": ","
+  },
+  "mlshff__red-wine-quality-wihout-first-line/winequality-red.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1599,
+    "separator": ","
+  },
+  "mokosan__lord-of-the-rings-character-data/WordsByCharacter.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 732,
+    "separator": ","
+  },
+  "mrisdal__open-exoplanet-catalogue/oec.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3585,
+    "separator": ","
+  },
+  "mrpantherson__board-game-data/bgg_db_2017_04.csv": {
+    "codec": "cp1252",
+    "fields": 20,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5000,
+    "separator": ","
+  },
+  "muonneutrino__us-census-demographic-data/acs2015_county_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 37,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3221,
+    "separator": ","
+  },
+  "mylesoneill__game-of-thrones/battles.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 39,
+    "separator": ","
+  },
+  "mylesoneill__world-university-rankings/cwurData.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 2200,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "nasa__kepler-exoplanet-search-results/cumulative.csv": {
+    "codec": "utf-8-sig",
+    "fields": 50,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 9565,
+    "separator": ","
+  },
+  "nasa__landslide-events/catalog.csv": {
+    "codec": "utf-8-sig",
+    "fields": 23,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1694,
+    "separator": ","
+  },
+  "navneethc__chipotle/chipotle.tsv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4623,
+    "separator": "\t"
+  },
+  "new-york-city__nyc-east-river-bicycle-crossings/nyc-east-river-bicycle-counts.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 211,
+    "separator": ","
+  },
+  "nguyen17__uci-wholesale-customers-data/Wholesale customers data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 441,
+    "separator": ","
+  },
+  "nickhould__craft-cans/beers.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2411,
+    "separator": ","
+  },
+  "nickhould__craft-cans/breweries.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 559,
+    "separator": ","
+  },
+  "nickptaylor__iowa-house-prices/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 80,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1460,
+    "separator": ","
+  },
+  "nickptaylor__iowa-house-prices/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 81,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1461,
+    "separator": ","
+  },
+  "ninzaami__loan-predication/train_u6lujuX_CVtuZ9i (1).csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 615,
+    "separator": ","
+  },
+  "nishant4k__chennai-house-pricing-/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2926,
+    "separator": ","
+  },
+  "nishant4k__chennai-house-pricing-/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 7110,
+    "separator": ","
+  },
+  "nishanta__big-mart-sales/Test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5682,
+    "separator": ","
+  },
+  "nishanta__big-mart-sales/Train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8524,
+    "separator": ","
+  },
+  "noaa__hurricane-database/pacific.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 26138,
+    "separator": ","
+  },
+  "noaa__seismic-waves/sources.csv": {
+    "codec": "utf-8-sig",
+    "fields": 45,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2583,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2016_2017_100.csv": {
+    "codec": "utf-8-sig",
+    "fields": 63,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 101,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_att_val.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_att_val_elo.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_att_val_elo_with_cluster.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_attendance.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_br.csv": {
+    "codec": "utf-8-sig",
+    "fields": 30,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 487,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_elo.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_endorsements.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_nba_players_with_salary.csv": {
+    "codec": "utf-8-sig",
+    "fields": 39,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 343,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_pie.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 487,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_players_stats_combined.csv": {
+    "codec": "utf-8-sig",
+    "fields": 38,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 447,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_players_with_salary_wiki_twitter.csv": {
+    "codec": "utf-8-sig",
+    "fields": 42,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 240,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_real_plus_minus.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 469,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_salary.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 450,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_team_valuations.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "noahgift__social-power-nba/nba_2017_twitter_players.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 330,
+    "separator": ","
+  },
+  "nobelfoundation__nobel-laureates/archive.csv": {
+    "codec": "utf-8-sig",
+    "fields": 18,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 970,
+    "separator": ","
+  },
+  "notgibs__500-greatest-albums-of-all-time-rolling-stone/albumlist.csv": {
+    "codec": "cp1252",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 501,
+    "separator": ","
+  },
+  "nsaikn__titanic/gender_submission.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "nsaikn__titanic/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "nsaikn__titanic/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "nsrose7224__crowdedness-at-the-campus-gym/data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 62185,
+    "separator": ","
+  },
+  "nycopendata__high-schools/scores.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 436,
+    "separator": ","
+  },
+  "okfn__world-cities/world-cities.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 23019,
+    "separator": ","
+  },
+  "osmi__mental-health-in-tech-survey/survey.csv": {
+    "codec": "utf-8-sig",
+    "fields": 27,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1260,
+    "separator": ","
+  },
+  "oswinrh__bible/bible_version_key.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8,
+    "separator": ","
+  },
+  "oswinrh__bible/t_asv.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31104,
+    "separator": ","
+  },
+  "oswinrh__bible/t_dby.csv": {
+    "codec": "cp1252",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31100,
+    "separator": ","
+  },
+  "oswinrh__bible/t_kjv.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31104,
+    "separator": ","
+  },
+  "oswinrh__bible/t_wbt.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31107,
+    "separator": ","
+  },
+  "oswinrh__bible/t_web.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31103,
+    "separator": ","
+  },
+  "oswinrh__bible/t_ylt.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31104,
+    "separator": ","
+  },
+  "overload10__adult-census-dataset/adult.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 32562,
+    "separator": ","
+  },
+  "overratedgman__mammographic-mass-data-set/Cleaned_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 831,
+    "separator": ","
+  },
+  "patelprashant__employee-attrition/WA_Fn-UseC_-HR-Employee-Attrition.csv": {
+    "codec": "utf-8-sig",
+    "fields": 35,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1471,
+    "separator": ","
+  },
+  "patrickmurphy__nfl-arrests/ArrestIncidents.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 851,
+    "separator": ","
+  },
+  "pavansubhasht__ibm-hr-analytics-attrition-dataset/WA_Fn-UseC_-HR-Employee-Attrition.csv": {
+    "codec": "utf-8-sig",
+    "fields": 35,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1471,
+    "separator": ","
+  },
+  "piyushgoyal443__red-wine-dataset/wineQualityReds.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1600,
+    "separator": ","
+  },
+  "pkabir__imdb-movie-ratings/imdb_1000.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 980,
+    "separator": ","
+  },
+  "primaryobjects__voicegender/voice.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3169,
+    "separator": ","
+  },
+  "priya2908__chopsticks-1992/chopstick-effectiveness.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 187,
+    "separator": ","
+  },
+  "prkukunoor__TitanicDataset/titanic_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "purbar__advertising-data/Advertising.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 201,
+    "separator": ","
+  },
+  "rajanand__crime-in-india/20_Victims_of_rape.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1051,
+    "separator": ","
+  },
+  "rajanand__education-in-india/2015_16_Statewise_Elementary.csv": {
+    "codec": "utf-8-sig",
+    "fields": 816,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 37,
+    "separator": ","
+  },
+  "rajanand__education-in-india/2015_16_Statewise_Elementary_Metadata.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 817,
+    "separator": ","
+  },
+  "rajanand__fdi-in-india/FDI_in_India.csv": {
+    "codec": "utf-8-sig",
+    "fields": 18,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 64,
+    "separator": ","
+  },
+  "rajanand__international-air-traffic-from-and-to-india/Airlinewise Monthly International Air Traffic To And From The Indian Territory.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2335,
+    "separator": ","
+  },
+  "rajanand__rainfall-in-india/rainfall in india 1901-2015.csv": {
+    "codec": "utf-8-sig",
+    "fields": 19,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4117,
+    "separator": ","
+  },
+  "rakannimer__air-passengers/AirPassengers.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 145,
+    "separator": ","
+  },
+  "rakeshrau__social-network-ads/Social_Network_Ads.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 401,
+    "separator": ","
+  },
+  "rashigoel__titanic-machine-learning-from-disaster/gender_submission.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "rashigoel__titanic-machine-learning-from-disaster/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "rashigoel__titanic-machine-learning-from-disaster/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "regivm__retailtransactiondata/Retail_Data_Response.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 6885,
+    "separator": ","
+  },
+  "regivm__retailtransactiondata/Retail_Data_Transactions.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 125001,
+    "separator": ","
+  },
+  "residentmario__ramen-ratings/ramen-ratings.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2581,
+    "separator": ","
+  },
+  "residentmario__us-veteran-suicides/2005.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "residentmario__us-veteran-suicides/2006.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "residentmario__us-veteran-suicides/2007.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "residentmario__us-veteran-suicides/2008.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "residentmario__us-veteran-suicides/2009.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "residentmario__us-veteran-suicides/2010.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "residentmario__us-veteran-suicides/2011.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "ricardomoya__football-matches-of-spanish-league/FMEL_Dataset.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 37148,
+    "separator": ","
+  },
+  "rio2016__olympic-games/athletes.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11539,
+    "separator": ","
+  },
+  "rio2016__olympic-games/countries.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 202,
+    "separator": ","
+  },
+  "rio2016__olympic-games/events.csv": {
+    "codec": "cp1252",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 307,
+    "separator": ","
+  },
+  "rleplae__derivatives-trading/pred2016l.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 12744,
+    "separator": ","
+  },
+  "rleplae__derivatives-trading/pred2017l.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2850,
+    "separator": ","
+  },
+  "robinreni__titanic-dataset/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "robinreni__titanic-dataset/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "rohankayan__years-of-experience-and-salary-dataset/Salary_Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "rojour__boston-results/marathon_results_2016.csv": {
+    "codec": "utf-8-sig",
+    "fields": 24,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 26631,
+    "separator": ","
+  },
+  "rounakbanik__pokemon/pokemon.csv": {
+    "codec": "utf-8-sig",
+    "fields": 41,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 802,
+    "separator": ","
+  },
+  "rounakbanik__the-movies-dataset/ratings_small.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 100005,
+    "separator": ","
+  },
+  "rouseguy__bankbalanced/bank.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11163,
+    "separator": ","
+  },
+  "roustekbio__breast-cancer-csv/breastCancer.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 700,
+    "separator": ","
+  },
+  "rpaguirre__tesla-stock-price/Tesla.csv - Tesla.csv.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1693,
+    "separator": ","
+  },
+  "rtatman__5day-data-challenge-signup-survey-responses/anonymous-survey-responses.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1250,
+    "separator": ","
+  },
+  "rtatman__animal-bites/Health_AnimalBites.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 9004,
+    "separator": ","
+  },
+  "rtatman__chocolate-bar-ratings/flavors_of_cacao.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1796,
+    "separator": ","
+  },
+  "rtatman__did-it-rain-in-seattle-19482017/seattleWeather_1948-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 25552,
+    "separator": ","
+  },
+  "rtatman__digidb/DigiDB_digimonlist.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 250,
+    "separator": ","
+  },
+  "rtatman__digidb/DigiDB_movelist.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 388,
+    "separator": ","
+  },
+  "rtatman__digidb/DigiDB_supportlist.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 87,
+    "separator": ","
+  },
+  "rtatman__ironic-corpus/irony-labeled.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1950,
+    "separator": ","
+  },
+  "rtatman__lego-database/colors.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 136,
+    "separator": ","
+  },
+  "rtatman__lego-database/sets.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11674,
+    "separator": ","
+  },
+  "rtatman__lego-database/themes.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 615,
+    "separator": ","
+  },
+  "rtatman__the-umass-global-english-on-twitter-dataset/all_annotated.tsv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 10503,
+    "separator": "\t"
+  },
+  "ruiromanini__mtcars/mtcars.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 33,
+    "separator": ","
+  },
+  "rush4ratio__video-game-sales-with-ratings/Video_Games_Sales_as_at_22_Dec_2016.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 16720,
+    "separator": ","
+  },
+  "sachinkalsi__haberman/haberman.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 307,
+    "separator": ","
+  },
+  "sammy123__lower-back-pain-symptoms-dataset/Dataset_spine.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 311,
+    "separator": ","
+  },
+  "sarahvch__breast-cancer-wisconsin-prognostic-data-set/data 2.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 569,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "sarahvch__predicting-who-pays-back-loans/loan_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 9579,
+    "separator": ","
+  },
+  "saurabh00007__diabetescsv/diabetes.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 769,
+    "separator": ","
+  },
+  "saurabh00007__iriscsv/Iris.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 151,
+    "separator": ","
+  },
+  "saurograndi__airplane-crashes-since-1908/Airplane_Crashes_and_Fatalities_Since_1908.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5269,
+    "separator": ","
+  },
+  "schirmerchad__bostonhoustingmlnd/housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 490,
+    "separator": ","
+  },
+  "seanlahman__the-history-of-baseball/batting.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 101333,
+    "separator": ","
+  },
+  "seanlahman__the-history-of-baseball/hall_of_fame.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4121,
+    "separator": ","
+  },
+  "seanlahman__the-history-of-baseball/player.csv": {
+    "codec": "utf-8-sig",
+    "fields": 24,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 18847,
+    "separator": ","
+  },
+  "seanlahman__the-history-of-baseball/player_award.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 6079,
+    "separator": ","
+  },
+  "seanlahman__the-history-of-baseball/salary.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 25576,
+    "separator": ","
+  },
+  "seanlahman__the-history-of-baseball/team.csv": {
+    "codec": "utf-8-sig",
+    "fields": 48,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2806,
+    "separator": ","
+  },
+  "sfu-summit__starcraft-ii-replay-analysis/starcraft.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3396,
+    "separator": ","
+  },
+  "sgus1318__winedata/winequality_red.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1600,
+    "separator": ","
+  },
+  "sgus1318__winedata/winequality_white.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4899,
+    "separator": ","
+  },
+  "shazadudwadia__supermarket/GroceryStoreDataSet.csv": {
+    "codec": "utf-8-sig",
+    "fields": 1,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 19,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "shebrahimi__financial-distress/Financial Distress.csv": {
+    "codec": "utf-8-sig",
+    "fields": 86,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3673,
+    "separator": ","
+  },
+  "shivam2503__diamonds/diamonds.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 53941,
+    "separator": ","
+  },
+  "shrutimehta__nasa-asteroids-classification/nasa.csv": {
+    "codec": "utf-8-sig",
+    "fields": 40,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4688,
+    "separator": ","
+  },
+  "shuchirb__ibm-attrition-analysis/WA_Fn-UseC_-HR-Employee-Attrition.csv": {
+    "codec": "utf-8-sig",
+    "fields": 35,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1471,
+    "separator": ","
+  },
+  "shuofxz__titanic-machine-learning-from-disaster/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "shuofxz__titanic-machine-learning-from-disaster/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "shwetabh123__mall-customers/Mall_Customers.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 201,
+    "separator": ","
+  },
+  "skosterin88__test-dataset-for-titanic-competition/titanic_test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "skosterin88__test-dataset-for-titanic-competition/titanic_train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "smithsonian__volcanic-eruptions/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1509,
+    "separator": ","
+  },
+  "socathie__kickstarter-project-statistics/live.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4001,
+    "separator": ","
+  },
+  "socathie__kickstarter-project-statistics/most_backed.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4001,
+    "separator": ","
+  },
+  "sovannt__world-bank-youth-unemployment/API_ILO_country_YU.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 220,
+    "separator": ","
+  },
+  "spacex__spacex-missions/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 42,
+    "separator": ","
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile (1).csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 50,
+    "separator": ","
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile (2).csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 56,
+    "separator": ","
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile (3).csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 79,
+    "separator": ","
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 14,
+    "separator": ","
+  },
+  "srinivas1__agricuture-crops-production-in-india/produce.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 430,
+    "separator": ","
+  },
+  "starbucks__starbucks-menu/starbucks-menu-nutrition-drinks.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 178,
+    "separator": ","
+  },
+  "starbucks__starbucks-menu/starbucks-menu-nutrition-food.csv": {
+    "codec": "utf-16",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 114,
+    "separator": ","
+  },
+  "starbucks__starbucks-menu/starbucks_drinkMenu_expanded.csv": {
+    "codec": "utf-8-sig",
+    "fields": 18,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 243,
+    "separator": ","
+  },
+  "starbucks__store-locations/directory.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 25601,
+    "separator": ","
+  },
+  "stephanerappeneau__350-000-movies-from-themoviedborg/spielberg_awards.csv": {
+    "codec": "cp1252",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 332,
+    "separator": ","
+  },
+  "sudalairajkumar__indian-startup-funding/startup_funding.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3045,
+    "separator": ","
+  },
+  "sudalairajkumar__undata-country-profiles/country_profile_variables.csv": {
+    "codec": "utf-8-sig",
+    "fields": 50,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 230,
+    "separator": ","
+  },
+  "sumendar__telangana-hospitals/Hospitals.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 32,
+    "separator": ","
+  },
+  "sureshbhusare__titanic-dataset-from-kaggle/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "sureshbhusare__titanic-dataset-from-kaggle/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "sweetyparmar1__titanic/test.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 419,
+    "separator": ","
+  },
+  "sweetyparmar1__titanic/train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "szrlee__stock-time-series-20050101-to-20171231/IBM_2006-01-01_to_2018-01-01.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 3021,
+    "separator": ","
+  },
+  "szrlee__stock-time-series-20050101-to-20171231/all_stocks_2006-01-01_to_2018-01-01.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 93613,
+    "separator": ","
+  },
+  "tamber__steam-video-games/steam-200k.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 200000,
+    "separator": ","
+  },
+  "tbyrnes__advertising/advertising.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": ","
+  },
+  "team-ai__bitcoin-price-prediction/bitcoin_price_Training - Training.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1557,
+    "separator": ","
+  },
+  "team-ai__spam-text-message-classification/SPAM text message 20170820 - Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5573,
+    "separator": ","
+  },
+  "tedllh__titanic-train/titanic_train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 892,
+    "separator": ","
+  },
+  "terminus7__pokemon-challenge/combats.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 50001,
+    "separator": ","
+  },
+  "terminus7__pokemon-challenge/pokemon.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 801,
+    "separator": ","
+  },
+  "terminus7__pokemon-challenge/tests.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 10001,
+    "separator": ","
+  },
+  "tevecsystems__retail-sales-forecasting/mock_kaggle.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 938,
+    "separator": ","
+  },
+  "the-guardian__extinct-languages/data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2723,
+    "separator": ","
+  },
+  "the-guardian__olympic-games/dictionary.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 202,
+    "separator": ","
+  },
+  "the-guardian__olympic-games/summer.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31166,
+    "separator": ","
+  },
+  "the-guardian__olympic-games/winter.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5771,
+    "separator": ","
+  },
+  "the-guardian__the-counted/2015.csv": {
+    "codec": "cp1252",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1147,
+    "separator": ","
+  },
+  "the-guardian__the-counted/2016.csv": {
+    "codec": "latin1",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1081,
+    "separator": ","
+  },
+  "thec03u5__fifa-18-demo-player-dataset/CompleteDataset.csv": {
+    "codec": "utf-8-sig",
+    "fields": 75,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 17982,
+    "separator": ","
+  },
+  "theriley106__net-neutrality-accountability/nnDataSet.json": {
+    "container": "dict",
+    "count": 535,
+    "filename_ok": true,
+    "format": "json",
+    "ok": true
+  },
+  "timemagazine__magazine-covers/archive.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 105,
+    "separator": ","
+  },
+  "timoboz__migration-nz/migration_nz.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 86527,
+    "separator": ","
+  },
+  "tmcketterick__heights-and-weights/data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 16,
+    "separator": ","
+  },
+  "toramky__automobile-dataset/Automobile_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 26,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 206,
+    "separator": ","
+  },
+  "traceyvanp__airlinefleet/Fleet Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1584,
+    "separator": ","
+  },
+  "txtrouble__carbon-emissions/MER_T12_06.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5095,
+    "separator": ","
+  },
+  "uciml__adult-census-income/adult.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 32562,
+    "separator": ","
+  },
+  "uciml__autompg-dataset/auto-mpg.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 399,
+    "separator": ","
+  },
+  "uciml__biomechanical-features-of-orthopedic-patients/column_2C_weka.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 311,
+    "separator": ","
+  },
+  "uciml__biomechanical-features-of-orthopedic-patients/column_3C_weka.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 311,
+    "separator": ","
+  },
+  "uciml__breast-cancer-wisconsin-data/data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 569,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "uciml__caravan-insurance-challenge/caravan-insurance-challenge.csv": {
+    "codec": "utf-8-sig",
+    "fields": 87,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 9823,
+    "separator": ","
+  },
+  "uciml__default-of-credit-card-clients-dataset/UCI_Credit_Card.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 30001,
+    "separator": ","
+  },
+  "uciml__el-nino-dataset/elnino.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 178081,
+    "separator": ","
+  },
+  "uciml__german-credit/german_credit_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1001,
+    "separator": ","
+  },
+  "uciml__glass/glass.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 215,
+    "separator": ","
+  },
+  "uciml__indian-liver-patient-records/indian_liver_patient.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 584,
+    "separator": ","
+  },
+  "uciml__iris/Iris.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 151,
+    "separator": ","
+  },
+  "uciml__istanbul-stock-exchange/istanbul_stock_exchange.csv": {
+    "codec": "utf-8-sig",
+    "fields": 10,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 537,
+    "separator": ","
+  },
+  "uciml__mushroom-classification/mushrooms.csv": {
+    "codec": "utf-8-sig",
+    "fields": 23,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8125,
+    "separator": ","
+  },
+  "uciml__pima-indians-diabetes-database/diabetes.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 769,
+    "separator": ","
+  },
+  "uciml__pm25-data-for-five-chinese-cities/BeijingPM20100101_20151231.csv": {
+    "codec": "utf-8-sig",
+    "fields": 18,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 52585,
+    "separator": ","
+  },
+  "uciml__pm25-data-for-five-chinese-cities/ChengduPM20100101_20151231.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 52585,
+    "separator": ","
+  },
+  "uciml__pm25-data-for-five-chinese-cities/GuangzhouPM20100101_20151231.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 52585,
+    "separator": ","
+  },
+  "uciml__pm25-data-for-five-chinese-cities/ShanghaiPM20100101_20151231.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 52585,
+    "separator": ","
+  },
+  "uciml__pm25-data-for-five-chinese-cities/ShenyangPM20100101_20151231.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 52585,
+    "separator": ","
+  },
+  "uciml__red-wine-quality-cortez-et-al-2009/winequality-red.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1600,
+    "separator": ","
+  },
+  "uciml__restaurant-data-with-consumer-ratings/chefmozcuisine.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 917,
+    "separator": ","
+  },
+  "uciml__restaurant-data-with-consumer-ratings/geoplaces2.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 131,
+    "separator": ","
+  },
+  "uciml__restaurant-data-with-consumer-ratings/rating_final.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1162,
+    "separator": ","
+  },
+  "uciml__sms-spam-collection-dataset/spam.csv": {
+    "codec": "cp1252",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5573,
+    "separator": ","
+  },
+  "uciml__student-alcohol-consumption/student-mat.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 396,
+    "separator": ","
+  },
+  "uciml__student-alcohol-consumption/student-por.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 650,
+    "separator": ","
+  },
+  "uciml__wall-following-robot/sensor_readings_24.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5456,
+    "separator": ","
+  },
+  "uciml__zoo-animal-classification/class.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 8,
+    "separator": ","
+  },
+  "uciml__zoo-animal-classification/zoo.csv": {
+    "codec": "utf-8-sig",
+    "fields": 18,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 102,
+    "separator": ","
+  },
+  "ucsusa__active-satellites/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 26,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1421,
+    "separator": ","
+  },
+  "ujjwal9__credit-card-applications/Credit_Card_Applications.csv": {
+    "codec": "utf-8-sig",
+    "fields": 16,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 691,
+    "separator": ","
+  },
+  "umichigan__world-religions/global.csv": {
+    "codec": "utf-8-sig",
+    "fields": 76,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 15,
+    "separator": ","
+  },
+  "umichigan__world-religions/regional.csv": {
+    "codec": "utf-8-sig",
+    "fields": 78,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 71,
+    "separator": ","
+  },
+  "unsdsn__world-happiness/2015.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 159,
+    "separator": ","
+  },
+  "unsdsn__world-happiness/2016.csv": {
+    "codec": "utf-8-sig",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 158,
+    "separator": ","
+  },
+  "unsdsn__world-happiness/2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 156,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/atlanta_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 58,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/baltimore_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 154,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/boston_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 353,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/chicago_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 249,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/columbia_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 264,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/dallas_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 138,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/detroit_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 45,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/los-angeles_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 63,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/miami_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 4,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/new-york_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 113,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/philadelphia_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 58,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/san-fransisco_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 25,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 167,
+    "separator": ","
+  },
+  "usda__a-year-of-pumpkin-prices/st-louis_9-24-2016_9-30-2017.csv": {
+    "codec": "utf-8-sig",
+    "fields": 29,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 104,
+    "separator": ","
+  },
+  "usdot__pipeline-accidents/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 48,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2796,
+    "separator": ","
+  },
+  "usdpic__execution-database/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1443,
+    "separator": ","
+  },
+  "usgs__earthquake-database/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 23413,
+    "separator": ","
+  },
+  "utathya__smart-city-traffic-patterns/test_BdBKkAj.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 11809,
+    "separator": ","
+  },
+  "utathya__smart-city-traffic-patterns/train_aWnotuB.csv": {
+    "codec": "utf-8-sig",
+    "fields": 4,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 48121,
+    "separator": ","
+  },
+  "varunkashyapks__house-data/kc_house_data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 21614,
+    "separator": ","
+  },
+  "vedavyasv__usa-housing/USA_Housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5001,
+    "separator": ","
+  },
+  "vihansp__salary-data/Salary_Data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 31,
+    "separator": ","
+  },
+  "vikrishnan__boston-house-prices/housing.csv": {
+    "codec": "utf-8-sig",
+    "fields": 1,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 505,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "vikrishnan__iris-dataset/iris.data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 5,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 150,
+    "separator": ","
+  },
+  "vivekchutke__spam-ham-sms-dataset/sms_spam.csv": {
+    "codec": "utf-8-sig",
+    "fields": 2,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5560,
+    "separator": ","
+  },
+  "washingtonpost__police-shootings/database.csv": {
+    "codec": "utf-8-sig",
+    "fields": 14,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2143,
+    "separator": ","
+  },
+  "wduckett__moneyball-mlb-stats-19622012/baseball.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1233,
+    "separator": ","
+  },
+  "wogus934__google-stock/Google_Stock_Price_Train.csv": {
+    "codec": "utf-8-sig",
+    "fields": 6,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1259,
+    "separator": ","
+  },
+  "wsj__college-salaries/degrees-that-pay-back.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 51,
+    "separator": ","
+  },
+  "wsj__college-salaries/salaries-by-college-type.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 270,
+    "separator": ","
+  },
+  "wsj__college-salaries/salaries-by-region.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 321,
+    "separator": ","
+  },
+  "yasiradnan__crime-classifcication/Crime1.csv": {
+    "codec": "utf-8-sig",
+    "fields": 9,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 836,
+    "separator": ","
+  },
+  "yatishbn__uci-turkiye-student-evaluation-data-set/turkiye-student-evaluation_generic.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 5821,
+    "separator": ","
+  },
+  "yuqing01__breast-cancer/breast-cancer.csv": {
+    "codec": "utf-8-sig",
+    "fields": 33,
+    "filename_ok": true,
+    "format": "pandas",
+    "ok": true,
+    "rows": 569,
+    "separator": ",",
+    "skipped_preamble": 0
+  },
+  "zed9941__top-500-indian-cities/cities_r2.csv": {
+    "codec": "utf-8-sig",
+    "fields": 22,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 494,
+    "separator": ","
+  },
+  "zhangjuefei__birds-bones-and-living-habits/bird.csv": {
+    "codec": "utf-8-sig",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 421,
+    "separator": ","
+  },
+  "zhaoyingzhu__heartcsv/Heart.csv": {
+    "codec": "utf-8-sig",
+    "fields": 15,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 304,
+    "separator": ","
+  },
+  "zhijinzhai__loandata/Loan payments data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 11,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 501,
+    "separator": ","
+  },
+  "zusmani__pakistanintellectualcapitalcs/Pakistan Intellectual Capital - Computer Science - Ver 1.csv": {
+    "codec": "cp1252",
+    "fields": 12,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1982,
+    "separator": ","
+  },
+  "zusmani__the-holy-quran/English.csv": {
+    "codec": "cp1252",
+    "fields": 17,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 6162,
+    "separator": ","
+  },
+  "zusmani__the-holy-quran/en.yusufali.csv": {
+    "codec": "utf-8-sig",
+    "fields": 3,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 6237,
+    "separator": ","
+  },
+  "zusmani__uberdrives/My Uber Drives - 2016.csv": {
+    "codec": "utf-8-sig",
+    "fields": 7,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 1157,
+    "separator": ","
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 2.csv": {
+    "codec": "cp1252",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 321,
+    "separator": ","
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 3.csv": {
+    "codec": "cp1252",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 321,
+    "separator": ","
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 4.csv": {
+    "codec": "cp1252",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 321,
+    "separator": ","
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 5.csv": {
+    "codec": "cp1252",
+    "fields": 21,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 324,
+    "separator": ","
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset.csv": {
+    "codec": "cp1252",
+    "fields": 13,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 399,
+    "separator": ","
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass shooting data.csv": {
+    "codec": "utf-8-sig",
+    "fields": 8,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 2001,
+    "separator": ","
+  },
+  "zusmani__us-mass-shootings-last-50-years/US Mass Shootings May 24 2022.csv": {
+    "codec": "utf-8-sig",
+    "fields": 24,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 129,
+    "separator": ","
+  },
+  "zygmunt__goodbooks-10k/books.csv": {
+    "codec": "utf-8-sig",
+    "fields": 23,
+    "filename_ok": true,
+    "format": "delimited",
+    "irregular": 0,
+    "ok": true,
+    "rows": 10001,
+    "separator": ","
+  }
+}

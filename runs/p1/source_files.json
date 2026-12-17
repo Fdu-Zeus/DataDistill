@@ -1,0 +1,2702 @@
+{
+  "CooperUnion__anime-recommendations-database/anime.csv": {
+    "sha256": "26c27b66120342544f19c9acb575e3dcbf37d46d1898ae57be3167eb0284a845",
+    "size": 936463,
+    "xetHash": "e3706da9528b1e173c878f5bc47752fdf0672462ee8a634a57e1e1b7dd9332f8"
+  },
+  "CooperUnion__cardataset/data.csv": {
+    "sha256": "26e39d3e902246d01a93ae390f51129a288079aefad2cb3292751a262ffd62d8",
+    "size": 1475504,
+    "xetHash": "bebd203317f3f805918685b3c9a9a7f48950b26c669f49060c953e68e089fa4d"
+  },
+  "PromptCloudHQ__imdb-data/IMDB-Movie-Data.csv": {
+    "sha256": "1f86628225db1e0b51a9aa2be10bdb98449c8f311d27b6c3c4845d723c5973b4",
+    "size": 309767,
+    "xetHash": "0751f5384d831680dab4cf44f8d8bcbe5226058d52b407f50614ba7c1edf078e"
+  },
+  "PromptCloudHQ__imdb-horror-movie-dataset/IMDB Horror movies.csv": {
+    "sha256": "200927e9913f4f91e624069fbe95b097c83d430cc235ea700f32a752b126b271",
+    "size": 1965758,
+    "xetHash": "dd39e30e1acfb33058b0f475bf1f6f7af3339a18edf9c229abde08f62053286c"
+  },
+  "PromptCloudHQ__restaurants-on-yellowpagescom/yellowpages_com-restaurant_sample (1).csv": {
+    "sha256": "eb7d12affb349fa1e66b2727bf07271e7c32aa913cb95a3ef1055f956e59fa14",
+    "size": 1620170,
+    "xetHash": "243af99a2ea1e4af87799ad9699cc9feddfd30239269d713cf831817c3df878e"
+  },
+  "aariyan101__usa-housingcsv/USA_Housing.csv": {
+    "sha256": "e82882cdc7e74d4f5ac685f2bffbdb34a0e2fc07c0d5b3a576e0bc9a04af60dd",
+    "size": 726209,
+    "xetHash": "511f7c9ab2826fec25f079e18ecbf04b62159983197e1777cf9caf1d619b3da4"
+  },
+  "abbasit__titanic/titanic_train.csv": {
+    "sha256": "4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7",
+    "size": 60302,
+    "xetHash": "87e197742766c20526eb544a9722453d970257878dbd1736ba029a2ca88d8d37"
+  },
+  "abcsds__pokemon/Pokemon.csv": {
+    "sha256": "02eabc49d3c70bc1e150891bdb9acb254910adfdfc12a6020c7b7117b2eca32f",
+    "size": 44028,
+    "xetHash": "24a6ff7737b3e077962c64ea0b6e739e5359c63dfdc6d70c52cd4fd961dd09d6"
+  },
+  "abcsds__pokemongo/pokemonGO.csv": {
+    "sha256": "dba125adcc1ef4b0a5ff72df93dd2c1d335a40809696ca38aa187d2ab6b6ab96",
+    "size": 17000,
+    "xetHash": "48ede2d32eb3897fea492a103153ef0fb8cc3ceffe9ff9dd628dcbb54a04d76f"
+  },
+  "abhivj__titanic/data.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "addynaik__ct-accidental-drug-related-deaths-2012june-2017/Accidental_Drug_Related_Deaths__2012-June_2017.csv": {
+    "sha256": "71d5c60346622d7dff2387db1d20887daaf8e46dfcdce80580cdaf7b257eacfe",
+    "size": 802658,
+    "xetHash": "a683555faa1f98a2fce35ab24b853f22d68d439ae9ffe686467c586fc1efdf96"
+  },
+  "adhok93__presidentialaddress/inaug_speeches.csv": {
+    "sha256": "d877373d0d976fc845bac11165bf49f8c0b356c2355aa1a5bd334ac4f6c4dee8",
+    "size": 806273,
+    "xetHash": "82ace22a8c377c9abd00d5aa59ed3c0e71c1a99a114539a0a5093f57529af431"
+  },
+  "ahmaurya__iclr2017reviews/iclr2017_conversations.csv": {
+    "sha256": "f687de3812907dc23e1d15a5ba239e4d94688365539ac8588386642d3e3fd4df",
+    "size": 9901291,
+    "xetHash": "6d0c530f2f510d668d2ee5c489c74455f3e0f69dca80bad3b52c8672c17c9765"
+  },
+  "ahmaurya__iclr2017reviews/iclr2017_papers.csv": {
+    "sha256": "ca36d880839ee942598de262e337674ae842f5c7ea180bda5508001d50f344d5",
+    "size": 785850,
+    "xetHash": "773c0149b0c8a6a4c25497dc34d486c5310fbb5a06845999bfb470e5f0126c04"
+  },
+  "akhilanto008__cancer-data-2017/cancer2017.csv": {
+    "sha256": "a5fee073fecfcabe1b093bd3df69b43f7289e2fb46b0a211fcc5131a50d39a4c",
+    "size": 2859,
+    "xetHash": "c358c78087ea2a691f983f367831e9c0f567f6ce9bf9d4660f1ad066dc59ab86"
+  },
+  "aljarah__xAPI-Edu-Data/xAPI-Edu-Data.csv": {
+    "sha256": "ca48b2373f389b32d57b62293f3930f82a3d93eb7f84457940df69208e2edade",
+    "size": 38026,
+    "xetHash": "17c376c7c14927ab417efb7a6a6d2f670c49d7cdbf2e455b0adf8220d2df408c"
+  },
+  "alopez247__pokemon/pokemon_alopez247.csv": {
+    "sha256": "225b8c90ac13878d1258bbd07942294a554b1492d018aec33a49099cdca067d9",
+    "size": 79392,
+    "xetHash": "697eaf301a54cfa5f94e707479edf6e63b854ef0651e00d61c84988c0e594d88"
+  },
+  "altavish__boston-housing-dataset/HousingData.csv": {
+    "sha256": "7a1eefeaed0bcc17daa972f9e2131b802d0fde5347c5f2ae80af852088dd5f43",
+    "size": 35008,
+    "xetHash": "c37ac6ddb9c68a512c06f40cb488c06f59e789192df42304f25c39112048c6d3"
+  },
+  "analystanand__employee-attrition/train.csv": {
+    "sha256": "2d9002f168c8e4f69bdf07f4ff9877d0f4d3e7af807de1ab9394e19727e39e91",
+    "size": 882746,
+    "xetHash": "c47ee6d7cf0e2f71f7b6e0ae8f3b14ca51ec9f54d751f3f174c3f5c91dcb548a"
+  },
+  "ananthreddy__housing/Housing.csv": {
+    "sha256": "cf0175a1e0d1af5f57d0c4d4e8890640d8f4465e60d4a660e06df26ba7b47fa8",
+    "size": 31209,
+    "xetHash": "f26469cde7450324974e402ad910e10dc5c133e0020e0be4f30f7e2e42db58eb"
+  },
+  "andonians__random-linear-regression/test.csv": {
+    "sha256": "994c3d9ea0334ca489d781a827ffdb8702832e4cc86a12f7b25c63ec690e828f",
+    "size": 4461,
+    "xetHash": "bca3cbfd48d242d6258342db57d3b6bb0bffcc3bf6cdb479221317398092b102"
+  },
+  "andonians__random-linear-regression/train.csv": {
+    "sha256": "b38753431ce5d1fceb2936918c1ec4b0d7f4d4d9d8a2287c5ffc899996490b59",
+    "size": 10384,
+    "xetHash": "efe84da2555ceff5c89ec8625745930bfc207a506fb885a3780711911cab86ce"
+  },
+  "andreazzini__international-airline-passengers/international-airline-passengers.csv": {
+    "sha256": "20192f6d2debb9ff8bcd7573144567f3b2d712ae73e56e31accca80ce13100bc",
+    "size": 2334,
+    "xetHash": "7df581f5792c35fab61fe3a78da9b65d5b37972d894cdbfb8100edefd9b6ce81"
+  },
+  "andyxie__chipotle/chipotle.tsv": {
+    "sha256": "75ddc959e732e2fcfab9e689cdaada32bbe64296f1857c4aa7ee5a54abb6b1d3",
+    "size": 364975,
+    "xetHash": "c50e307dc311d1cf98f5cc58450a9ba41ad0eaf4c31fec1aafb31cc0e335aa2d"
+  },
+  "anjalichappidi__tobacco-consumption/tobacco.csv": {
+    "sha256": "26a6ea7fbad3b5b4f8266a8c26f18e57264a7700e1f81d784f6ddbc486cebf53",
+    "size": 79879,
+    "xetHash": "b563a1fa54fc04d4f20ecb412b376278ab11b34df198b3d73e896514e4b5aaac"
+  },
+  "ankiijindae__imdb-movie-data/movie_IMDB.csv": {
+    "sha256": "ee65e153a601b2fe6ff4f4db87cabf715d304635bb7a662a0f7fd6db21c621bc",
+    "size": 1494688,
+    "xetHash": "f0bf487357225cf635e882d324b1273f68eba3867b3f3b1e59527d68a195a009"
+  },
+  "ankit2106__uttar-pradesh-assembly-elections-2017/up_res.csv": {
+    "sha256": "0e5f05ffe52a15b56e4af0a55e5c940b61068ed2bcbe150dceb26f3c87675956",
+    "size": 298535,
+    "xetHash": "c54ee9f10a45cf2eced5d3bc679295cb8bff29421a8f72c03f854fe46f6cdcf4"
+  },
+  "annetxu__health-insurance-cost-prediction/insurance.csv": {
+    "sha256": "388eff679557d08ac19f463d025de5e0b4adc482537c8456d19934d78621fd47",
+    "size": 55628,
+    "xetHash": "5832299647fbe86953783c37e332fa73b2e5764940a3e50b40d5f06341d62bed"
+  },
+  "anshg98__walmart-sales/Test.csv": {
+    "sha256": "e41ffab887c5e02d9c8782d3f037c4dfa13c3ec02d1aba1f544fcb8138bfb904",
+    "size": 527709,
+    "xetHash": "8c0d08c037117f116ca21c7ebf1f00df2ff29dd505266e338759b194ad43b1d1"
+  },
+  "anshg98__walmart-sales/Train.csv": {
+    "sha256": "6f1b47d794ff393663517a075c3648baf413d0f1d687878b21c806d293ec2e41",
+    "size": 869537,
+    "xetHash": "559e1c12b781d948f08a09689d9a92f3995a14c20189ddde181cc43159025e52"
+  },
+  "antfarol__car-sale-advertisements/car_ad.csv": {
+    "sha256": "8e213d737420e5f864a2b2a50705a0a405b2447e70deae18a1f8a2b4a66b0de5",
+    "size": 538237,
+    "xetHash": "f73392b029a6376ce726cce265722b4e49029cd10422d60423defb92ddc0d05b"
+  },
+  "anthonypino__melbourne-housing-market/MELBOURNE_HOUSE_PRICES_LESS.csv": {
+    "sha256": "145c1499c13e144c325898d45a3480d0a8a3282a5610563a669576b0870fd07b",
+    "size": 7296418,
+    "xetHash": "614d802bdcc65ee14a200cf6c70663bafbcca2350351bc97c226cab2aea6cfb8"
+  },
+  "anthonypino__melbourne-housing-market/Melbourne_housing_FULL.csv": {
+    "sha256": "b0431746ca49a2131ade9a9ce4a7bb2b38bd670bf11981dd62f8e19c0ed660ac",
+    "size": 5018236,
+    "xetHash": "87dce36ca15d6254dc5ce17e8cd930be01f54fa897a68ad312d001ecd633f033"
+  },
+  "anuvrat29__california-housing-value/housing.csv": {
+    "sha256": "54695f5644fa4f9cf43ce365e4fdd039f55219c207ecb4396b60d48647447dc3",
+    "size": 1195690,
+    "xetHash": "ea144814be950d4fcec16b598b5ea147d39d9c3db2b9732649d91d52c601c5f2"
+  },
+  "apollo2506__flowers-recognition-dataset/test.csv": {
+    "sha256": "35c1c517bf037cf56076cb74c4544145c2d2478893f801c02a2e521ff8fb1a74",
+    "size": 16868,
+    "xetHash": "f750f35489690eafa40dc3f3d0402c526a00f5f04b116880af9c2651742a7f6a"
+  },
+  "apollo2506__flowers-recognition-dataset/train.csv": {
+    "sha256": "bc1ad8f658d02b8e8f43eede2bf7394c39542d2f460c26d7e35376da1f89529b",
+    "size": 121136,
+    "xetHash": "e942e2cd6063241f339b2c8147e341c57a9f59e826304837efcba68b121670f0"
+  },
+  "arathee2__demonetization-in-india-twitter-data/demonetization-tweets.csv": {
+    "sha256": "3d974d78096df97e141c1d1942768d99901fbab6ca7556ebf1a51405a0d1a7e5",
+    "size": 5258200,
+    "xetHash": "acc665d8dd66b153b3c6bc65e516201cfc2647718a1c436956d1ebbd1d966676"
+  },
+  "arjunbhasin2013__ccdata/CC GENERAL.csv": {
+    "sha256": "29eea6389837c40fd760c927b5782563edeff55a37824598489716bdb3563be1",
+    "size": 902879,
+    "xetHash": "a6ac30531bbf32443d9e14b0a6e52602e9e8ee62b840937869c526d570d52c9f"
+  },
+  "arvindbhatt__hrcsv/HR_comma_sep.csv": {
+    "sha256": "2510e274a90547f34c7b0db5a4ab70282c2710eb54252f14921bf980b81a928c",
+    "size": 566778,
+    "xetHash": "c803e8503559e7dd27feb8f03763ac3eec5f643c7752fdd2bf27a382e932cddb"
+  },
+  "arwinneil__gsmarena-phone-dataset/phone_dataset .csv": {
+    "sha256": "f5d63ada0d8fdfe5e8d08a571a32d9cc6f36ee3489fcc10266c10e9aefa1d219",
+    "size": 5341857,
+    "xetHash": "5f435ebe3388ae6b206160f05ec2444ac6098e286f95ff57f089d52261efd57e"
+  },
+  "ashukr__weatherdata/daily_weather.csv": {
+    "sha256": "ea2e1df373ee253f8b09ece6a7130eeb4eeb6fc22c7ae93cdc5263ecf93722bc",
+    "size": 171621,
+    "xetHash": "c813c4a48a8b2a7e6a310d66bdb2988d733c5960076bf4dafe6522f68e2f210c"
+  },
+  "athontz__urban-dictionary-terms/urban_dictionary.csv": {
+    "sha256": "31122cb487b179c27edabe4f939505bc8d727db5e4644e6b86e0b9d5bdf73737",
+    "size": 1099750,
+    "xetHash": "214a1c32681c63eb5da73dc94e89dc7f53bc822e2a8018a761a90118842f82d5"
+  },
+  "azeembootwala__titanic/test_data.csv": {
+    "sha256": "e1c7e1de02c0033646970e277f1b445c90813007de7c219b3a1c3f1d7db4b930",
+    "size": 6373,
+    "xetHash": "13c9a4bfcc9975892d2ed6a1c8afcd7ca4ebec11922fe17e065fa6e994cf8b52"
+  },
+  "azeembootwala__titanic/train_data.csv": {
+    "sha256": "dad6a75589a68a89c020d32d1a6df4559981a782e151cace092b54b8b73d4ae5",
+    "size": 49083,
+    "xetHash": "b92f8412bb418592e402d9d60985a229cf8af7d06250fb3e61ed4bbe57fd6360"
+  },
+  "bazuka__census2001/all.csv": {
+    "sha256": "e9e1dd97602f7f97f9ca152606afc470257da03daf48ac2f28392302cd95ad68",
+    "size": 363776,
+    "xetHash": "711babd64c1b247cfc579d9968cd4ac378b6df2450ac335d337ac19bc6c4992e"
+  },
+  "becksddf__churn-in-telecoms-dataset/bigml_59c28831336c6604c800002a.csv": {
+    "sha256": "8f6f03b0f10967f6a47a469509d38afdba7370c5cf710373a017e1d413de4132",
+    "size": 310007,
+    "xetHash": "ef6d516598f81487ea2d7c52bb3743dc00d9a0b8290e9e83423bdd6e167fa04f"
+  },
+  "benhamner__clinton-trump-tweets/tweets.csv": {
+    "sha256": "dbcbd2e8fb359144641420fde17386b08ea2f5dabfa9703ef60a47baba10d9b8",
+    "size": 5160590,
+    "xetHash": "a0245b994faa75c8cd663dff57081a5f165bf5ed1759d0e4fdf842e6f882ce62"
+  },
+  "berkeleyearth__climate-change-earth-surface-temperature-data/GlobalTemperatures.csv": {
+    "sha256": "eb05b7c1d6dd0bb4c49849e08e23f9015a4f7435d53b640ca2a7817d122a97b5",
+    "size": 205875,
+    "xetHash": "db0c20eb3f3b49cf367b4c7728f858003dbbe72306af50d39fdfee321912ee13"
+  },
+  "bharathnr__restaurant-and-consumer-data/chefmozcuisine.csv": {
+    "sha256": "70fb1c59250039f00792b49d1c38e64c424935288f10564c463797dc828d533a",
+    "size": 15214,
+    "xetHash": "c9057bf68d867f82a6970ab75f762109edb795fd62643f3e312e7c9cb3227e11"
+  },
+  "bharathnr__restaurant-and-consumer-data/geoplaces2.csv": {
+    "sha256": "b92bbd60eb0660d6580e0a0c945dd5668ba8d39eef7959997e34ee0eb9912220",
+    "size": 30248,
+    "xetHash": "69b21a810496dbcd151c406efdff5c137fbddcb3c0544878b11ae14c03d335a4"
+  },
+  "bharathnr__restaurant-and-consumer-data/rating_final.csv": {
+    "sha256": "fc994ea4e872365fc63e7f0bc970b36f86edeb4e80218d6a674a3d0e51181901",
+    "size": 22108,
+    "xetHash": "4b279cb2d3e294bbcefe3ecddfee0f06a57129025edd8df0957aec461328fa9f"
+  },
+  "blackecho__italy-earthquakes/italy_earthquakes_from_2016-08-24_to_2016-11-30.csv": {
+    "sha256": "a5be90d868bb6052bf06fd869bbd66ddeb2855ee73ad146fafc1af929ce2ce94",
+    "size": 395597,
+    "xetHash": "af9702fab788af7631422e7605d31e2cf206a4df0a62834d70e1807c36625177"
+  },
+  "blastchar__telco-customer-churn/WA_Fn-UseC_-Telco-Customer-Churn.csv": {
+    "sha256": "88be4b93fbe0cc83421af1c503794c97c342eca914c1576db7c276e61d61358a",
+    "size": 977501,
+    "xetHash": "1a25154bf455d008e313452032c1d889f6b0dc1405f03677d83e85da9e221081"
+  },
+  "bonastreyair__predicting-blood-analysis/blood-test.csv": {
+    "sha256": "02e0337c5239a75bf3899a9f6a6dda7ac2b2743180053fa240354a66f1f5e313",
+    "size": 3288,
+    "xetHash": "f2a609bd12f29b2d46378141bdc5fd88a52be21cd2326028ddfb90f453a857ea"
+  },
+  "bonastreyair__predicting-blood-analysis/blood-train.csv": {
+    "sha256": "89060c8f3e7e6d5f658c419a272d9fbf8d0df4bd3f732e523feaed5a7ea29e54",
+    "size": 10420,
+    "xetHash": "8121f61cd43ec008c9f45831f0f565eea23e94273c83a00308513107b1da30b4"
+  },
+  "borapajo__food-choices/food_coded.csv": {
+    "sha256": "b2b872fe7e660b456d2c4dc30932d1b0df8f5bb0ce3b406d7e4be27988870224",
+    "size": 72585,
+    "xetHash": "72045495f39bf2ac49cd89419ee29ae08e7b8c0b1fdd388ec257a4936a03c137"
+  },
+  "breana__bird-strikes/Bird Strikes Test.csv": {
+    "sha256": "0cd00ec911ade3900be1866d9e9a5bae95280cbc4b3c4fa890d5efffd519b788",
+    "size": 9711657,
+    "xetHash": "39d78bf3dc0b00723590d8c4afae85a8b9675a54c3676793628485dcd21a645b"
+  },
+  "brijbhushannanda1979__bigmart-sales-data/Test.csv": {
+    "sha256": "e41ffab887c5e02d9c8782d3f037c4dfa13c3ec02d1aba1f544fcb8138bfb904",
+    "size": 527709,
+    "xetHash": "8c0d08c037117f116ca21c7ebf1f00df2ff29dd505266e338759b194ad43b1d1"
+  },
+  "brijbhushannanda1979__bigmart-sales-data/Train.csv": {
+    "sha256": "6f1b47d794ff393663517a075c3648baf413d0f1d687878b21c806d293ec2e41",
+    "size": 869537,
+    "xetHash": "559e1c12b781d948f08a09689d9a92f3995a14c20189ddde181cc43159025e52"
+  },
+  "brycecf__give-me-some-credit-dataset/cs-test.csv": {
+    "sha256": "bab363a2a807218d32a51f5fc9668b8be7977795065edd386abc8546abaa5b78",
+    "size": 4983329,
+    "xetHash": "ccd7774c3f36160be01134a8d87d31be5b5eaf0116b87902124f3ae422a0be99"
+  },
+  "brycecf__give-me-some-credit-dataset/cs-training.csv": {
+    "sha256": "1bd46da486a5708c58c7b01a034fae2a13b327f6f7b62ea7ba4fe3b5824b24ac",
+    "size": 7564965,
+    "xetHash": "5dacdf12c8cc4ea19867360a49dcc3cae6cbf20ffdf0b0237a2f38e5c29c3d81"
+  },
+  "brycecf__give-me-some-credit-dataset/sampleEntry.csv": {
+    "sha256": "578b4b01d0f6ed7f97f1988afff0c41194e72bf4b25707119903d4de3dc1dcea",
+    "size": 1907226,
+    "xetHash": "de69dce8de1dac9deb6d9f5548a98ae36b1b3a09bd8e0127a6725b5bb2b1f3c2"
+  },
+  "brynja__wineuci/Wine.csv": {
+    "sha256": "d2ec6411c78b0c23392cc9355f4cc852e933fafe1ffca8e9a6426e5042bec9c4",
+    "size": 10958,
+    "xetHash": "bedbd0433f06f9b5e9650f08f35faa4a3f9c6ec9654449ad30dffef41b6e98a3"
+  },
+  "camnugent__california-housing-prices/housing.csv": {
+    "sha256": "8a3727f4cf54ac1a327f69b1d5b4db54c5834ea81c6e4efc0d163300022a685e",
+    "size": 1423529,
+    "xetHash": "438e5d366658f042e520b62b9fcb4c87ebc8228af30c389dadefc34d05387edf"
+  },
+  "camnugent__predict-nhl-player-salaries/train.csv": {
+    "sha256": "38cdffea3801123383fea69c5370c7c223c8705f590c15e1033eb925a49a80d8",
+    "size": 314433,
+    "xetHash": "e3126fb7304f7a19f964351be4cf845a0c169261cf96d619d288e57713dffdc8"
+  },
+  "canggih__voted-kaggle-dataset/voted-kaggle-dataset.csv": {
+    "sha256": "8754b0cb134c5129f12f9282885b5808033807ae6f9a184e57347bb22ed50d58",
+    "size": 3881130,
+    "xetHash": "7cf3a4e06f4d7249330a674a94cc3e36b0f39b60bbe366bef53ebce3c185ef7b"
+  },
+  "carolzhangdc__imdb-5000-movie-dataset/movie_metadata.csv": {
+    "sha256": "ee65e153a601b2fe6ff4f4db87cabf715d304635bb7a662a0f7fd6db21c621bc",
+    "size": 1494688,
+    "xetHash": "f0bf487357225cf635e882d324b1273f68eba3867b3f3b1e59527d68a195a009"
+  },
+  "cbp__illegal-immigrants/arrests.csv": {
+    "sha256": "3061284942b6da6026a8a9e7f84ea26abc4cde7d693f50aace960820f5447989",
+    "size": 5907,
+    "xetHash": "c83d49b246bf2fe78e1d667950b324986df5d7ae8b5ba5cf62640a54245bb483"
+  },
+  "chasewillden__netflix-shows/Netflix Shows.csv": {
+    "sha256": "50a8e12ca8d5bccbdbc714135b149e18210f1fcd52920d1e0ce1d9cd890c8e54",
+    "size": 89054,
+    "xetHash": "b0cc820df4d60a579110c5c2d65080c90afdfbcc558b62a758f427fea1959417"
+  },
+  "chuckyin__iris-datasets/Iris.csv": {
+    "sha256": "600ac44f23c2e6e0ae37daac8ceb2baba4df963efa580eb31b3b576b28e34c55",
+    "size": 5107,
+    "xetHash": "c18b11083a90dd878bbabc1121fe54c6a6e080e42788a405a0fa7baad5b9f050"
+  },
+  "citrahsagala__airquality/AirQualityUCI.csv": {
+    "sha256": "b0aad84a1f735f2e98359a0ac6f7e6730d0d7dccd27db1fa6ae3e07388159a97",
+    "size": 751049,
+    "xetHash": "dbc857b7cf51fd3d85e12ed35d60e6a2f8c5e9996b831b9bce4aba4e0665760a"
+  },
+  "cjdaffern__gymnastic-champs-mens-all-round/World_Champs_Men's_All-Around.csv": {
+    "sha256": "26dd7125584de4a4b5d456503988b03d27934675632cb99b0d97dc03bf93695c",
+    "size": 6861,
+    "xetHash": "9e9897a7ddd178a2bb5c98f6f2d9b6cf050cb0d6d2bf785816bbbaffb7813773"
+  },
+  "cms__hospital-general-information/HospInfo.csv": {
+    "sha256": "8f4f687876d9db6b8d390d9e493c45b4b1583cc8e621bf520d91a98ef855dbf6",
+    "size": 2659693,
+    "xetHash": "20fb87f9853fef8c66eb8df0e38526975e739371c16f8778b1638ec27f272795"
+  },
+  "crawford__1000-cameras-dataset/camera_dataset.csv": {
+    "sha256": "e87209e7d42de095f9e25a7ebeb597ceab1b11e67cfe212091334ffbd919d2b4",
+    "size": 86961,
+    "xetHash": "1638cd9ece21f169b8ee5bbefa79b4d9c551b72e926d43ce46ba7464bae883d3"
+  },
+  "crawford__80-cereals/cereal.csv": {
+    "sha256": "d01ef75feff5ac2d6534500809f5fd569c09123f2d8d93df8018e8472c505884",
+    "size": 5063,
+    "xetHash": "3941e7134539815577ce9599c5e0e5c2a906fa40553f1e26d8180c044feb9724"
+  },
+  "crawford__gene-expression/actual.csv": {
+    "sha256": "af291eced4116e257af0b73043e83b55d9b42f0d815440a4c5bc72424d2f44e1",
+    "size": 511,
+    "xetHash": "78c45bd12bf329ade561e2d3971ad1075d9f5af944a3fa922bb3fd0a9175d9d3"
+  },
+  "crawford__gene-expression/data_set_ALL_AML_independent.csv": {
+    "sha256": "d89649c714ae356ff3f9ea79aef024e3932096d71b72600592c0baaef830de6c",
+    "size": 1860352,
+    "xetHash": "679225403d252cf73431f72d0c8ebac9f06535e3a823417169c62da460c8e3d2"
+  },
+  "crawford__gene-expression/data_set_ALL_AML_train.csv": {
+    "sha256": "697e46bc396878dcd735a28cf56f04dd7be82d7e35a05c96a104a314c15b6f0b",
+    "size": 2039681,
+    "xetHash": "aafca027cdc9ebab3872b86475be4105bf356c673a0037bfdea830ec410085bd"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2007.csv": {
+    "sha256": "5fe2b6a630e0588768747f5f33840379d0bfc44b8898ad9bd21a2df59e2c2863",
+    "size": 13613,
+    "xetHash": "0c007dd99d4745f69a7fd4d158593891b737fe757ecd5d7e32d075b2524ac9bd"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2008.csv": {
+    "sha256": "a622e5cb28b797c171addd7a72432afc439b0c91eb3e58a7b32d69db8449378e",
+    "size": 15020,
+    "xetHash": "6a5cbbad079cf560b97cf855dd3c9bba5c0f61fd8459e8794605d669e260deb1"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2009.csv": {
+    "sha256": "29b601dd0c78efd1d9d50bf4992a3efc67ac5ed15d727a185669d4627bfcde83",
+    "size": 14386,
+    "xetHash": "15300b8c8afab000c774e5a0fd5e70340c667382455ced0525559fdb2c895bdd"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2010.csv": {
+    "sha256": "89c1b96ab731fcfa46f8df2fa3200fb9d5fcc5c25f510b6f77fb3e55981975ff",
+    "size": 15269,
+    "xetHash": "74b2a864d34e58a9f8e5de08757f9b2bab3192fc26b82506589c29d02386003f"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2011.csv": {
+    "sha256": "e60efc65b8d2607810ad14445c031d58458c20a598395db78f22b09e7ac198fd",
+    "size": 19374,
+    "xetHash": "2f6345a51eadca83d9bd174ce67a45383a6ca7936177821dee307568c8f8b4bd"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2012.csv": {
+    "sha256": "383dd756280ca2a03db07ae823e7468e645b8e489f5999a71a8d2a4a0f7435f0",
+    "size": 20551,
+    "xetHash": "a8d92852e0e39e7dda7fade237818ce560075bbc728e9ee0a1610a48525ec25d"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2013.csv": {
+    "sha256": "12dda66b1563812afcf50123f50b59316ca453929ee47f1c4f4f9f6cd8ffc209",
+    "size": 21363,
+    "xetHash": "ec79487e828554553a68e8fe3be0bd3d485d57e3ecc5e103da6602b7b7b52b73"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2014.csv": {
+    "sha256": "c8ac9d4e92d490e52421b80dcd5b5ca15763f99a0042507485577de0475d2437",
+    "size": 21292,
+    "xetHash": "5597fb1998e2188c4d5ec7abd040f6b0d41ce9820f06d6a87acfcc5f96aec66a"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2015.csv": {
+    "sha256": "52b972851b1c7470fa06602652f5ca699fd75c363d29094fb5e9113c5cc9b1bc",
+    "size": 21557,
+    "xetHash": "a5c3393c31d25b21275a0ebd124a51005b604761f6202118360fa8ebf744a491"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2016.csv": {
+    "sha256": "bf3b1d37d20e80cb7d6870f45f1748f49ec57ed32400acefe4f94efa7dd1e449",
+    "size": 21032,
+    "xetHash": "3562809f07aa599093f520b3ee361c918d21289ba1d38694d8fd80923dbcb493"
+  },
+  "crawford__us-major-league-soccer-salaries/mls-salaries-2017.csv": {
+    "sha256": "2cf950936cc370b683a6243ca6fb23ca30d47dd889ad9be8aa19350c538c5d07",
+    "size": 23563,
+    "xetHash": "0094118dfd138eced2ed8a5e47eefbeaf52057977690ba1819c6555438e0196e"
+  },
+  "creepyghost__uci-ionosphere/ionosphere_data_kaggle.csv": {
+    "sha256": "fab0e905c59465e1fb66543ade580a9977f2b9777cd2c0dee8e8f3568ce4a834",
+    "size": 76038,
+    "xetHash": "ee8d0ffac21a47826eeb1e983a3d17d5e2aa75bbd0c856619e0d278663ecd20f"
+  },
+  "crowdflower__twitter-airline-sentiment/Tweets.csv": {
+    "sha256": "ea94b23f41892b290dec3330bb8cf9cb6b8bc669eaae5f3a84c40f7b0de8f15e",
+    "size": 3421431,
+    "xetHash": "32e842bb5b3162d228b38a887a21c97ad58d17cbabc45bad8a8418369606d9f7"
+  },
+  "crowdflower__twitter-user-gender-classification/gender-classifier-DFE-791531.csv": {
+    "sha256": "54e0e2bb9ababc898c7555bbe9a3f239a9ae80e95c6d14206b82aee6a7bccea5",
+    "size": 8176739,
+    "xetHash": "1dd664898e1b01092c76e31c255324a37bad9175dd01fce9b359b6b452819063"
+  },
+  "daiearth22__uniqlo-fastretailing-stock-price-prediction/Uniqlo(FastRetailing) 2012-2016 Training - stocks2012-2016.csv": {
+    "sha256": "472595039f89a7c1e28394d95f143cb10904d83e0adf0d04e7a31de574a34569",
+    "size": 67529,
+    "xetHash": "aa065aa379e517629e3df6f774ece386aef7ae9d43aa3e0fd345ac2643915055"
+  },
+  "danerbland__electionfinance/CandidateSummaryAction1.csv": {
+    "sha256": "4e9869bb5f505f39ac40d367d156e1030b22090d1422e69353c71d2ec8e9ab11",
+    "size": 608167,
+    "xetHash": "4fdc0b8ed1d32dda2251368aacea8a39f4d0353f8eaad60ddaaf2c5014e5964c"
+  },
+  "danghle__melbourne-housing-snapshot/melb_data.csv": {
+    "sha256": "e0af13372e5f84235e9df02b5ea9182d55aaeb8693c92df6e9c7d4eba1d0b59d",
+    "size": 2780441,
+    "xetHash": "a846857aa384f3e04d32bfbdf71470de558503990e4dcd5000ff900597003781"
+  },
+  "danielgrijalvas__movies/movies.csv": {
+    "sha256": "addcc5390a8ebca83ff24f8b8de9341ca21ed8572931fd0a055b7c212d21e142",
+    "size": 1352598,
+    "xetHash": "c5a3663250bdf530f641cdde605782d1734e16c4d9884858905b954cc7ef7358"
+  },
+  "danofer__air-marshal-misconduct/FederalAirMarshalMisconduct.csv": {
+    "sha256": "8d85186eb3d7b2d7bb99866a5510b07e4a13e396cfa6321457ad07fc1f7078bc",
+    "size": 373826,
+    "xetHash": "be02d7496ff4b26a2a630a5ca51892255c97361e0246fb120bc9ea732e961ba9"
+  },
+  "danofer__india-census/india-districts-census-2011.csv": {
+    "sha256": "88c924d78dc7d8b2b3b855262786098cf29ba9e172571fb82dd9bc68ca990318",
+    "size": 447908,
+    "xetHash": "50ba1f2d454d44d358230f15726604dfdf844824f0d21eda7f09bc56b1855a63"
+  },
+  "dansbecker__aer-credit-card-data/AER_credit_card_data.csv": {
+    "sha256": "93a46ce44e0542e5094e9675440fcc36e9a018c2ec879e868726f717ebd47c21",
+    "size": 73250,
+    "xetHash": "ce06eebc503113e449230684a45da9003d32efb523b9064b9e6eebdf7d6a30f3"
+  },
+  "datasnaek__chess/games.csv": {
+    "sha256": "e7aadff104a610afb5403caf81c1461babecb0dc87760ff5eea7dc0e7a4a8129",
+    "size": 7672655,
+    "xetHash": "d95d2333c82b6300bdad1aed8fec835a09d14783ae88ea2dc844df23757e987b"
+  },
+  "datasnaek__league-of-legends/champion_info_2.json": {
+    "sha256": "68703becfa6f1437b9c933e19c05eda785a39de47d5d4895d34ee7c31e3a5d74",
+    "size": 33012,
+    "xetHash": "2757e85d965ae31d75d4554736df99de6f33930d9e42d0f71b658d8d30169bcb"
+  },
+  "datasnaek__league-of-legends/games.csv": {
+    "sha256": "3197692032ea381c8ff3f64c8eed19706e1478450c7733de8b5738557f63d299",
+    "size": 9287739,
+    "xetHash": "e02e333e3be3534eba145c16ac44d416b2a49d12accee4b4faf13e1bddbf5c44"
+  },
+  "datasnaek__league-of-legends/summoner_spell_info.json": {
+    "sha256": "c075912634df2f4e4021360333a003f41cc4ac300f6a2e8b84edf0ee343eb758",
+    "size": 5564,
+    "xetHash": "77e35427a9ff32697fb5785e1b26497f091e9202fa756b89dbc9f8e805581386"
+  },
+  "devashish0507__big-mart-sales-prediction/Submission.csv": {
+    "sha256": "aa6e41a4e06f91faacaf83cbf9566899d3927036c2d7a09ba71fa61964a424ee",
+    "size": 206093,
+    "xetHash": "668d22c9d0fc74a8d377d0731da2ecb0cf8fe607ae2e071cca80a22f09bd880d"
+  },
+  "devashish0507__big-mart-sales-prediction/Test.csv": {
+    "sha256": "e41ffab887c5e02d9c8782d3f037c4dfa13c3ec02d1aba1f544fcb8138bfb904",
+    "size": 527709,
+    "xetHash": "8c0d08c037117f116ca21c7ebf1f00df2ff29dd505266e338759b194ad43b1d1"
+  },
+  "devashish0507__big-mart-sales-prediction/Train.csv": {
+    "sha256": "6f1b47d794ff393663517a075c3648baf413d0f1d687878b21c806d293ec2e41",
+    "size": 869537,
+    "xetHash": "559e1c12b781d948f08a09689d9a92f3995a14c20189ddde181cc43159025e52"
+  },
+  "dgawlik__nyse/fundamentals.csv": {
+    "sha256": "b6a663d34ce41fcfc4de7ccf327783ed1cd3a28d147b9677531e70e7eef0fcf2",
+    "size": 1414934,
+    "xetHash": "13ac683333992d4e94b9ce4875d8e1a79c7cf442e860008571922e6a29cf8f4a"
+  },
+  "displaynamenow__column-2c-wekacsv/column_2C_weka.csv": {
+    "sha256": "68dbc717da24e95c387cafcb634c8991d4b24ce3efef7b20b30b80a09c417fd0",
+    "size": 24961,
+    "xetHash": "cfdf471d6e85e91fdc93bb2db480780c9aea5cc7f69267bfa93fb1b6b711ccb3"
+  },
+  "djhavera__beijing-pm25-data-data-set/PRSA_data_2010.1.1-2014.12.31.csv": {
+    "sha256": "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c",
+    "size": 2010494,
+    "xetHash": "74a9f045e88615c62abf1ff731331344df12e6ba710480a93e69e7600f354e10"
+  },
+  "dmi3kno__newcarsalesnorway/norway_new_car_sales_by_month.csv": {
+    "sha256": "c5cbf040e10a8f592eecb3356c10be66b175f67dbb7cdb6c16ecfb807b867c44",
+    "size": 9189,
+    "xetHash": "9ec7c9dbe2595dae7528717b05e4949beda8001d2feb58f31b1863bc5abe873a"
+  },
+  "dorbicycle__world-foodfeed-production/FAO.csv": {
+    "sha256": "25a1f42dc2cb49a3866a92a41df9cb0388808c5e42fb37acd0731a7312bf6037",
+    "size": 4433677,
+    "xetHash": "d62580b18aeba95aed1681a0aab2f3da086c1a8373c771f3b890e4b26052cc39"
+  },
+  "dragavan__testrag/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "dragonheir__basket-optimisation/Market_Basket_Optimisation.csv": {
+    "sha256": "f1e604358349a4f76e1cd9e7d7a8b13cc6d376a6e8cf16b91a8ee862c57a0ec0",
+    "size": 302908,
+    "xetHash": "31eada9bf89d2d2327ee8872b1ddc75864fc9e353d8d89b3d7e37307403cfe33"
+  },
+  "dragonheir__logistic-regression/Social_Network_Ads.csv": {
+    "sha256": "0904954f013068b32ce10606bb26ef45da020732cdd48d0f1d61f4bcc14b3742",
+    "size": 10926,
+    "xetHash": "565e8f3ca7efd14367ab054f3e0434771612ab37f50bc1b978d57f8edd48d069"
+  },
+  "drgilermo__nba-players-stats/Players.csv": {
+    "sha256": "900e4ab0c4bc7858541cab45535e57300fc444318de42f308f9adad11cafeeb3",
+    "size": 281111,
+    "xetHash": "5e8c6216449628b3d93134d5927301990c758fd9ce77c9586c447477c7bdb71a"
+  },
+  "drgilermo__nba-players-stats/Seasons_Stats.csv": {
+    "sha256": "30b47b7733246538a3ee1cb6a81c6ffcba8bfe5ea444575f9391a062b34bee38",
+    "size": 5117407,
+    "xetHash": "232d7919df065ce9752c8663ae98da20ac5137049ede73ea29fe38851cc9f2b5"
+  },
+  "dronio__SolarEnergy/SolarPrediction.csv": {
+    "sha256": "d6033248e8292e2feae20ebb7b26232542886998097161bbcc5fbb103c9a32ef",
+    "size": 2960323,
+    "xetHash": "a48a431bc723df6ae689e562c900e9de47391618df5514deba8a4d25dc4da017"
+  },
+  "edopic__overwatch/Overwatch_edopic.csv": {
+    "sha256": "e9a794e88bea595e99fa7f1f4bb3f96a26442e09fa2a20242dde591e39252964",
+    "size": 1927,
+    "xetHash": "4ee288417ee2d30409de454d9071a3e9dc237e4b737cc3f1a4703954f730eeff"
+  },
+  "edx__course-study/appendix.csv": {
+    "sha256": "4452913f71294f13af0ba2bb9f89f48ebb69f154c05fddd4048d1d073d187ece",
+    "size": 66858,
+    "xetHash": "49834207b04955eb081593ef90cf856fd1bce21e4b16b0087167a2e13bf69abf"
+  },
+  "electoralcommission__brexit-results/referendum.csv": {
+    "sha256": "3eedc1c80e66b02445090ea75293b0bff68f0b20185a094ea1759b07f7cbf514",
+    "size": 48662,
+    "xetHash": "95eb3223685f2cfa8269ac2a56b6befeddc95a632dc556c35e46e14a528178e7"
+  },
+  "elikplim__car-evaluation-data-set/car_evaluation.csv": {
+    "sha256": "4a1bed2519a8bc590a2a691359f7631f5536521696787b4c67ae6d1da11b581d",
+    "size": 53593,
+    "xetHash": "dbe1c759dcab78f682407c50652232e2efe00e16c5756cdaa8c5418e16c7437b"
+  },
+  "elikplim__concrete-compressive-strength-data-set/concrete_data.csv": {
+    "sha256": "1903285682ab24ebc5c1d4f79f8b9a389d01c23d528d3b64b52174847315c945",
+    "size": 59010,
+    "xetHash": "a669a606e6ad00ae03811fea5f61ead07693cf9748deb9f0bba682dabf7c54cd"
+  },
+  "elikplim__ecoli-data-set/ecoli.csv": {
+    "sha256": "c7552d13e03e4f29a34ea4171b3464a368d9c6fed8961e8a270bbebaaacbdb9a",
+    "size": 19487,
+    "xetHash": "c5984a6e7fd5b48f3becd1ff39030d767b2973c59ffe9c7ce72682deaf81f1c1"
+  },
+  "elikplim__eergy-efficiency-dataset/ENB2012_data.csv": {
+    "sha256": "62a9f8f9edf37b848005eef4a82388b6a20a74707d97eb36030a616ede75d629",
+    "size": 40713,
+    "xetHash": "c0f7af346820cc666efd6a6c66e9cefb76ab8790e4b35ee3c92af6caa1e37f4e"
+  },
+  "elikplim__forest-fires-data-set/forestfires.csv": {
+    "sha256": "0d6586a1fa52f55bef48578aef14eb97273f1e9330e1a53423df497a77065253",
+    "size": 25478,
+    "xetHash": "3d18555c218b075d5977e726499bd912449b10f1a4fe3f2292566134577a42ac"
+  },
+  "emmazeinab__machine-learning-on-titanic-data-set/gender_submission.csv": {
+    "sha256": "7a262a7f4cb807f53911dccc84257ed3976b21b7b50ffc468b58446bff8bb6a4",
+    "size": 3258,
+    "xetHash": "91f6f7a8008dca8e489a1d89df52f06f20f1982695763574123b7def5b32cfa2"
+  },
+  "emmazeinab__machine-learning-on-titanic-data-set/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "emmazeinab__machine-learning-on-titanic-data-set/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "erikhambardzumyan__pubs/armenian_pubs.csv": {
+    "sha256": "d82cb0ef96063375092d3bee56c8528b98078b2ce6ce084220364e7099a7be0c",
+    "size": 33208,
+    "xetHash": "1187513863e596915104d3590576223ee0b6d7cd1a9a98db4c029ff8b92175a5"
+  },
+  "fbi-us__california-crime/ca_law_enforcement_by_campus.csv": {
+    "sha256": "6bcd617db2615f077c462841b097896983e0c9b3bd99ab3d9d2612198cc679a5",
+    "size": 4236,
+    "xetHash": "215c73ff17082b0f0f7e71d2970920171d94636b8dec5cf0eaab79766113ead0"
+  },
+  "fbi-us__california-crime/ca_law_enforcement_by_city.csv": {
+    "sha256": "fd62e1e5e7aa14013e2a07c6b46c773f3805a6407e1bc9a189f2971115cebf9b",
+    "size": 9384,
+    "xetHash": "be3e2774a4821103848a6c2c782cd7f92621a1dd5631cb433d9e8924be744d1e"
+  },
+  "fbi-us__california-crime/ca_offenses_by_campus.csv": {
+    "sha256": "6beffba89d5918b7a485ec138eccf901723185ca3080e6b766db7678e275bf41",
+    "size": 3735,
+    "xetHash": "75847ec211c7425cdd6c4b71a89f547e2df5c8964bf8ec4f766a16c2f41aa5b2"
+  },
+  "fbi-us__california-crime/ca_offenses_by_city.csv": {
+    "sha256": "dc463d2a2bc87b3069a8183e9628e5aad0ab1cafe95ed6034358b1f356b1e9a3",
+    "size": 25394,
+    "xetHash": "ca08e83c2e5a555a13c6e9fa86d4cf30a75e847fbca0d5a6c909550f5e910ead"
+  },
+  "federalreserve__interest-rates/index.csv": {
+    "sha256": "091410052c817546c1d7d944d909fd58971af1b5ce204a57f0a9372c24c3450c",
+    "size": 26464,
+    "xetHash": "aa4b40dc9f79b5b6c4b9c8e09c205f655980e6ca4a94739c9e8b3498422acc6b"
+  },
+  "filippoo__deep-learning-az-ann/Churn_Modelling.csv": {
+    "sha256": "3996cd1fa372e0db0cd9c0ebac35bbd4e8e3c65fb942bb010c826e7b1eeef0a0",
+    "size": 684858,
+    "xetHash": "60c5711d3c773961dc91a044ec21e3ffbd43fd1bf24c547b53184a2675992b0c"
+  },
+  "fivethirtyeight__cuss-words-and-deaths-in-quentin-tarantino-films/tarantino.csv": {
+    "sha256": "ba9d34b08b2bf206def06a3734087192e67990654c51c4f4b28b7f851e47f258",
+    "size": 63940,
+    "xetHash": "717647cbd1e45eb03734ef37886f61a9a2ed2f544cdb48c4b3fc9750804793f1"
+  },
+  "fivethirtyeight__police-officer-deaths-in-the-us/clean_data.csv": {
+    "sha256": "c15242202622b0d381e7d830cc7b8ac7c9351bce94962436df86dda05c22a902",
+    "size": 4597386,
+    "xetHash": "c864838f58f69cd16e91df5b73f77a5b4ad16d7e63b9983971b420e57b3fcf49"
+  },
+  "fivethirtyeight__the-ultimate-halloween-candy-power-ranking/candy-data.csv": {
+    "sha256": "6aa2be8bc7076d19d388039f11ecdbfdca1a8715ac31344b2a6e012c3ec40f1e",
+    "size": 5205,
+    "xetHash": "12ea9227bd5ee33312c788c466d2e5f131d0f3125c0922965d8691114edba82a"
+  },
+  "floser__hitters/Hitters.csv": {
+    "sha256": "de2618260a2e183955288978892324221b89f8b9feac6a01337639e274da455a",
+    "size": 20906,
+    "xetHash": "ce59c1368a70f1b00cbb31a248560b1b6fd3a72d459078d05c9ff9cb078ee1c7"
+  },
+  "flyingwombat__us-news-and-world-reports-college-data/College.csv": {
+    "sha256": "a14e0e8e781e4ff47e3b8d5338f36b223b33f18c6668deb2e7af126382559bb1",
+    "size": 78070,
+    "xetHash": "a1d64513f1319fe3adb3d05f0f585aabb72db83ff86295d2697e516efe0dcbc5"
+  },
+  "footprintnetwork__ecological-footprint/countries.csv": {
+    "sha256": "295b0ce1ed9a77902c0d0364b9736231881f64cd12b678f4edd2d02ac3332075",
+    "size": 22560,
+    "xetHash": "608281733a35e0851ed5c469c8d50ee189be5f840bc01d8be03fb3078ca8ec7a"
+  },
+  "freecodecamp__2016-new-coder-survey-/2016-FCC-New-Coders-Survey-Data.csv": {
+    "sha256": "560edfd9a5d1c041e75e983b01c93b01c6fa7d97473e2a2533883b36adb64fc0",
+    "size": 10079792,
+    "xetHash": "7fbf474dfc07a7a11defbb6041cf298ac041cdb29ef8d140ccc659a641d4d32b"
+  },
+  "gagandeep16__car-sales/Car_sales.csv": {
+    "sha256": "c3067d9c45db382fef5c7af971a0a990b2686f2c33e3fbc49532410cec03a163",
+    "size": 16018,
+    "xetHash": "86e3dbf820cdebefa269c71ecc5b3af43e244fcd45c25cffb9fb4e0a36cf4a2a"
+  },
+  "gagazet__path-of-exile-league-statistic/poe_stats.csv": {
+    "sha256": "9a67569bc7cbaec1688becf4c886446aee04e1a547af6f4bd974798d8300625d",
+    "size": 9171959,
+    "xetHash": "cb1fc323936e7cd6a63d2ecd5615ea1149251f326423dac7bdcc5c43fc0e98a1"
+  },
+  "geomack__spotifyclassification/data.csv": {
+    "sha256": "f633e4d3803aa0359c38e8475b4149cf08a577ab82e642d1545e0a0b78b2f455",
+    "size": 222579,
+    "xetHash": "5c08a78261923017df59895ca3534b48cfd7650fac5e6e0f84b70f66335a3c90"
+  },
+  "gilsousa__habermans-survival-data-set/haberman.csv": {
+    "sha256": "b4b7a32586a5668f9f4d6dc8be9d1bc8cd4822523affb1f6b5bfc350681ef3e2",
+    "size": 3103,
+    "xetHash": "051347949048d777a07a5810ad92776c5261f4b8f150ea776ce0d39d3ebc30fc"
+  },
+  "giripujar__hr-analytics/HR_comma_sep.csv": {
+    "sha256": "75c3fa1a5a31d0d13ec70365cd5e1bf2ac6e5fcb4493a7f8a59ddc91d84200e9",
+    "size": 566785,
+    "xetHash": "8a295fc774538137e86150a9b896164de5e57faad9ab2c2fa16da2743538b2d7"
+  },
+  "gopalchettri__usa-housing/USA_Housing.csv": {
+    "sha256": "e82882cdc7e74d4f5ac685f2bffbdb34a0e2fc07c0d5b3a576e0bc9a04af60dd",
+    "size": 726209,
+    "xetHash": "511f7c9ab2826fec25f079e18ecbf04b62159983197e1777cf9caf1d619b3da4"
+  },
+  "govlab__open-data-500-companies/us_companies.csv": {
+    "sha256": "a4704a9bcf9c0139eef338516a235460751bdf1f78301cc591291f1e7ee41e92",
+    "size": 489447,
+    "xetHash": "9769ec7b81620f1ea3886b9032795ec2995fdbce8bc92b70016d17f84fb26b6c"
+  },
+  "gpandi007__usa-housing-dataset/housing_test.csv": {
+    "sha256": "3559f4ee4f04729814c85f9f597331e02bdb81b7c96c1aacf8515610b69915cd",
+    "size": 452865,
+    "xetHash": "eeb9f59f79b4175d141faa926f13270331df8d38b2dfebb401eb65c8ac1924f6"
+  },
+  "gpandi007__usa-housing-dataset/housing_train.csv": {
+    "sha256": "ed142e0a97bd49fc3b46c930209c55750fc4e806f5430c7d7409cb4cf25149cb",
+    "size": 462137,
+    "xetHash": "6b2e9438daee51b66afa1ea46fa55ae9c3f1f4aec176f83b5e6173c915aebcca"
+  },
+  "gregorut__videogamesales/vgsales.csv": {
+    "sha256": "e2076095ffcae2a92dbc6de6ecbd54455ee034bb38da550b2dc385e9265d4ebe",
+    "size": 1355781,
+    "xetHash": "7c093f5c758ebf4bf5c5fb1349be8fce7ed9db0ab1510f552b06abe81ce05858"
+  },
+  "groundhogclub__groundhog-day/archive.csv": {
+    "sha256": "8f32153a3aa087e44c6b9b89073b2c289f3104f0f006d7939968f7c0e4ba6643",
+    "size": 7549,
+    "xetHash": "4781ff9e28c03ffc3f9e9b5d3aa647886a6a247113271113024b03bded3d9982"
+  },
+  "grubenm__austin-weather/austin_weather.csv": {
+    "sha256": "9ffbbaf561a15a442156a1e50e815dd98b03005b5da59863ac88a6f860838001",
+    "size": 105734,
+    "xetHash": "5c11ccf7c58d006fa7cad6f14a7172942e2c0be78fa98b6e03ec90c11811f758"
+  },
+  "gummulasrikanth__hr-employee-retention/HR_comma_sep.csv": {
+    "sha256": "2510e274a90547f34c7b0db5a4ab70282c2710eb54252f14921bf980b81a928c",
+    "size": 566778,
+    "xetHash": "c803e8503559e7dd27feb8f03763ac3eec5f643c7752fdd2bf27a382e932cddb"
+  },
+  "gunhee__koreahousedata/Daegu_Real_Estate_data.csv": {
+    "sha256": "3356dceb6a382120c1b5c3c73e849b3ee8aaea19febf740736eb029053755e0f",
+    "size": 1043072,
+    "xetHash": "e204944f4e1c4e6b3da4b2a0052af6bcba10681fb1e7d067f5f47ecb39c5457f"
+  },
+  "gunjanpathak__melb-data/melb_data.csv": {
+    "sha256": "e0af13372e5f84235e9df02b5ea9182d55aaeb8693c92df6e9c7d4eba1d0b59d",
+    "size": 2780441,
+    "xetHash": "a846857aa384f3e04d32bfbdf71470de558503990e4dcd5000ff900597003781"
+  },
+  "gunner38__horseracing/tips.csv": {
+    "sha256": "5e3fdba90d13f9efb9c4f7b06390ac663f0793a77f48231a437b1afef4ea7c08",
+    "size": 2746034,
+    "xetHash": "b6f4dc47e6e7bd7cf7e09090297bad8b254456fb5e33fba1e1e0d44877a54278"
+  },
+  "guywhowantstolearnml__parkinsonsxyz/parkinsons2.csv": {
+    "sha256": "07a2d885f0c73d91d5af4803046763a0267d8a4af610da24da0acb28e6318983",
+    "size": 35341,
+    "xetHash": "ddfd46f2c1574368e3fbe95fe6d4ef32ffca5fe35bf72fe9e006e4239082fc7f"
+  },
+  "hakabuk__gun-deaths-in-the-us/guns.csv": {
+    "sha256": "41216abeed9b256a661b6b58575780379a1b2bf16a20bd91de74ef6b9ae177f8",
+    "size": 6301312,
+    "xetHash": "30daa94c5109f3f45e19f7019fcb0db06087b6363b6eb318b04388f1d96632b9"
+  },
+  "harlfoxem__housesalesprediction/kc_house_data.csv": {
+    "sha256": "d0875baa0251b21d4bdc9d2ae940a4fe0bb6009824f23dd0e2a5b2bf04557b7e",
+    "size": 2515206,
+    "xetHash": "901248c24c9356aa1f2a30dc2e6d2df43d017381d9fc99edecb8aa8cdbc9849a"
+  },
+  "harsha547__indian-premier-league-csv-dataset/Ball_by_Ball.csv": {
+    "sha256": "cbdf527916d2ddddb06e402a92e8abb2a265906ea98e3b7cf34eaa174129abbc",
+    "size": 5968118,
+    "xetHash": "6c48a220bca231f4fff936a426f945bf9acffee91b893c760d56255f817beed0"
+  },
+  "harsha547__indian-premier-league-csv-dataset/Match.csv": {
+    "sha256": "3f7ea27643297dc8d2d2cb1229fd7903a01f60ec1cbd96ab3a16e94b5bf89f56",
+    "size": 60389,
+    "xetHash": "13b0d80ad2fd5f154ea37005661879f147f229a84cf8d0c037f15a4637e031f0"
+  },
+  "harsha547__indian-premier-league-csv-dataset/Player.csv": {
+    "sha256": "94817d348fce20b645e7d0be5cf5199e21b6d083f606728344cfee561c4aa8a3",
+    "size": 32627,
+    "xetHash": "feca1158785a852c3570f966af93d995dbdf7f72c06d19ef9ac67dc6fd4efb4b"
+  },
+  "harsha547__indian-premier-league-csv-dataset/Player_Match.csv": {
+    "sha256": "69fc7c0f4fc935cf0df1ba9483842025e9abb9e96716d2d18ac38878a86fcee3",
+    "size": 224020,
+    "xetHash": "9e75ac6e944cedf98480d146901f69dd96e803c2832add880cb964b105c86e1c"
+  },
+  "harsha547__indian-premier-league-csv-dataset/Season.csv": {
+    "sha256": "c28cf1e979af94eb71cf8a3400cea5d3026b987cc047ca68318bba25656ea7e2",
+    "size": 239,
+    "xetHash": "bf45f844a39a50891ee0619b4d9b3641d4cff367ea774a94b7e496c56f1dd6ca"
+  },
+  "harsha547__indian-premier-league-csv-dataset/Team.csv": {
+    "sha256": "8163ca9dcfc8d417c70651e36d9c9dc9742b6b78d8312b50a412d69af9c17c21",
+    "size": 369,
+    "xetHash": "a9addb3cb115ba6cfc873ee70f1b36c8d82af3dc1670e90a105712689cc97a59"
+  },
+  "harunshimanto__titanic-solution-a-beginners-guide/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "hb20007__gender-classification/Transformed Data Set - Sheet1.csv": {
+    "sha256": "89f06059d3f0915cdac2e167ddf128fe6ba5f3fd2be1f89b9f9ae89218a544ce",
+    "size": 2418,
+    "xetHash": "dfa08ac512c2fe22c479f1a87b25729fb349a32a2cfa55571eb081a4b9b7f6dc"
+  },
+  "heptapod__titanic/train_and_test2.csv": {
+    "sha256": "5c3c684032fa169dcc8b4853e06a9a5296fbb2f1b8061a5527710c418f5feac4",
+    "size": 83879,
+    "xetHash": "2b8b558f9c6a6b9e0f99d7cc103ece011a457f6797e6340566182520b145321c"
+  },
+  "hesh97__titanicdataset-traincsv/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "hj5992__restaurantreviews/Restaurant_Reviews.tsv": {
+    "sha256": "2b432f36bc7c7ed77312187a9afd6531dfa3d16be48b9738131dd5141195b469",
+    "size": 61332,
+    "xetHash": "387f1cf07fd5dd78ae7f809e3ede26824bb55da28e4b78de865ef33cbac8748b"
+  },
+  "holzner__tf-speechrec-deepspeech-train/deepspeech-labels.csv": {
+    "sha256": "edcbe4b02aa8b99109f03130d7227960c6d11935886208befc303732c1a301d0",
+    "size": 3100975,
+    "xetHash": "70f8ce53ea17a2c9611652c94317b368f12f5168de63af00f206caab16f5885b"
+  },
+  "hugodarwood__celebrity-deaths/celebrity_deaths_4.csv": {
+    "sha256": "7719af2e1b4a2064d16b2644f280dbf12c92b693ad740404e6abf70f6211108f",
+    "size": 2153226,
+    "xetHash": "3d6721748255278e39e7b12d7db3e85150a12031df73befb1b1dfb71498afe17"
+  },
+  "hussienelsawy__titanic-training-data/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "iabhishekofficial__mobile-price-classification/test.csv": {
+    "sha256": "e929f5999ffeedec84abf53cc8d35faa1bbd7e8ebd61826881aa62562d37adce",
+    "size": 63850,
+    "xetHash": "ac35018bf8374aa1920314d438ff26d569f74fcd2212afeeee97f934b757241f"
+  },
+  "iabhishekofficial__mobile-price-classification/train.csv": {
+    "sha256": "f9e8cd3154b8684a1be0ff401b1fba7750710af6bd076a399c6ce7ceb979c624",
+    "size": 122403,
+    "xetHash": "4d46990678430980bca466e38b54f315c5d1d323ab89ab45592b82c23366fce5"
+  },
+  "iliassekkaf__computerparts/All_GPUs.csv": {
+    "sha256": "cc43b95e47663d6cf0ac7f26a7917897710b17519f1b107024d5ea029403c83e",
+    "size": 836963,
+    "xetHash": "06db53e17c5aa7d2f59fba60866f4ade200429992d82ef0a294bcd412a4746ee"
+  },
+  "imls__museum-directory/museums.csv": {
+    "sha256": "5ce330cca06844b68fde45815686792f0e369b15bbb401fa5bfa7e1a456993db",
+    "size": 6817303,
+    "xetHash": "b2343a006a3ae42c9a0dbb2ba6ea3bdac86c9e0e2e7fb3872c8a6c395c70c5e4"
+  },
+  "imrandude__studentdropindia2016/studentDropIndia_20161215.csv": {
+    "sha256": "032300ac8ccc3ccd59e0a4fed361c470555523478dc9e971e3c54ca50f98277e",
+    "size": 1383064,
+    "xetHash": "fe3a343d7b48ae3269187029bea42c93685e46b14185eda0f43714298756a76c"
+  },
+  "iramaniparth__a102-big-mart/Test_u94Q5KV.csv": {
+    "sha256": "e41ffab887c5e02d9c8782d3f037c4dfa13c3ec02d1aba1f544fcb8138bfb904",
+    "size": 527709,
+    "xetHash": "8c0d08c037117f116ca21c7ebf1f00df2ff29dd505266e338759b194ad43b1d1"
+  },
+  "iramaniparth__a102-big-mart/Train_UWu5bXk.csv": {
+    "sha256": "6f1b47d794ff393663517a075c3648baf413d0f1d687878b21c806d293ec2e41",
+    "size": 869537,
+    "xetHash": "559e1c12b781d948f08a09689d9a92f3995a14c20189ddde181cc43159025e52"
+  },
+  "isaacblinder__titanic-data/train.csv": {
+    "sha256": "c62d1adb9d283d1becd9f56b4cf9a2b56b6489febd7d2b2636209c3f2f5094d2",
+    "size": 61192,
+    "xetHash": "bbc4389c091cea14a8d943eba1e406c22beaa09e582e642a84c890f7e60c639f"
+  },
+  "ishaanv__ISLR-Auto/Advertising.csv": {
+    "sha256": "69104adc017e75d7019f61fe66ca2eb4ab014ee6f2a9b39b452943f209352010",
+    "size": 5166,
+    "xetHash": "df3b430ab656ec793d0942c52b4bf7e286d25334834f74c095e5e0cc00546539"
+  },
+  "ishaanv__ISLR-Auto/Credit.csv": {
+    "sha256": "1ba1be5c85421f59dffe61794190513ae14a0c9caed6da24da229a57ca384d97",
+    "size": 26585,
+    "xetHash": "3b5f5844ab7482c04444d31b88ee9940acbdd9fac3ec6a1604a04d7d3d5f9cae"
+  },
+  "ishnoor__poetry-analysis-with-machine-learning/all.csv": {
+    "sha256": "17a188e62f12dd198452c09695d9b88761a472a01c81d731e8cf95aa2241b363",
+    "size": 605913,
+    "xetHash": "7d307e784f92ac6c13a01c3e47421158b5b2224c2f1277291e51187a6571612d"
+  },
+  "janiobachmann__bank-marketing-dataset/bank.csv": {
+    "sha256": "c25bf6ac8ef9e37119427fce9a32923baf57cb466ca27b34b2c930e88035d2fe",
+    "size": 918960,
+    "xetHash": "10bd711c74c79fe20213bdc3d10a544efd603b1d64e91d9644d8d769e3610578"
+  },
+  "janiobachmann__math-students/student-mat.csv": {
+    "sha256": "659f3984643c2def53ba5e49f551c6ce3657039f9c25306cacb8f43b818a5190",
+    "size": 41983,
+    "xetHash": "63d7f80d8a4bd84c0eeb9497591159c995a00965556a75e22cba02af70b544ac"
+  },
+  "jatindersehdev__poetry-analysis-data/all.csv": {
+    "sha256": "17a188e62f12dd198452c09695d9b88761a472a01c81d731e8cf95aa2241b363",
+    "size": 605913,
+    "xetHash": "7d307e784f92ac6c13a01c3e47421158b5b2224c2f1277291e51187a6571612d"
+  },
+  "jboysen__mri-and-alzheimers/oasis_cross-sectional.csv": {
+    "sha256": "059f0c5ea237a20e1455c2a22decac1224f542bf108d7befd0e12a9b48abfe57",
+    "size": 21720,
+    "xetHash": "c3bdd2c6763f825d1e8180cf220ee848e2df40a2947d3bf1c55cab4401808270"
+  },
+  "jboysen__mri-and-alzheimers/oasis_longitudinal.csv": {
+    "sha256": "d2f0a15ff35fa4a65c35c064b848fc1b396e9d2f4aec935c88d6e1588d31d40e",
+    "size": 28290,
+    "xetHash": "ba4689a9bafece16445e1ab9ef3a4be2fd2c86ac394ed01646497e499f3efd6b"
+  },
+  "jerrinv__nfl-offense-cleaned-2017to2007/nfl_offense_cleaned.csv": {
+    "sha256": "f41cc587493390c7b910280e184c68cf2c9f273ff05f553f1819cd08f8311d0e",
+    "size": 70284,
+    "xetHash": "2f3ddc10868b04bc74b0539fbafb1e196f35d4773dac03593226fb99210bbe8d"
+  },
+  "jiangzuo__hr-comma-sep/HR_comma_sep.csv": {
+    "sha256": "2510e274a90547f34c7b0db5a4ab70282c2710eb54252f14921bf980b81a928c",
+    "size": 566778,
+    "xetHash": "c803e8503559e7dd27feb8f03763ac3eec5f643c7752fdd2bf27a382e932cddb"
+  },
+  "jinxbe__wnba-player-stats-2017/WNBA Stats.csv": {
+    "sha256": "57a391861e903161a71dafbe6c05eccc977682c9774d37757a67fe4a30be5e50",
+    "size": 20793,
+    "xetHash": "3b38ed830e577ae98560ca56c498c9124a104d6d8da0bb7321b543771a420d5a"
+  },
+  "jiuzhang__ninechapter-breastcancer/breastCancer.csv": {
+    "sha256": "1425d9affa78ba8e53afc81d0ef8a19069ee10c4b21fe89b3cf514071b12ee33",
+    "size": 125204,
+    "xetHash": "54cb2157970c379f2f0da7b59e4198b083898903f24ff1f32af77c3c7c8901ad"
+  },
+  "jiuzhang__titanic-subset/titanic.csv": {
+    "sha256": "71b0e55450bd2faf256e76733c658711abfff9e142746519fcc0723c38fe04fc",
+    "size": 116946,
+    "xetHash": "20262c6e11b93926a6d6f752e586e67753ffc7e9ad47ad2a9bec1c40bd40db10"
+  },
+  "jmataya__missingmigrants/MissingMigrantsProject.csv": {
+    "sha256": "0fcdcec6008caedb356c1b528e06eeecf7fd392fdf31fbc3513f79c674b4b558",
+    "size": 334006,
+    "xetHash": "4a37432ffbe8a59b2efef8f225049eec74f695930bdd925313bbf73f48789beb"
+  },
+  "joaoevangelista__wta-matches-and-rankings/matches.csv": {
+    "sha256": "a23563d158dc6fe910c7514be5bdc5446ba314aee56fe0cd33e31dcc55f574fb",
+    "size": 10351669,
+    "xetHash": "67b0caeb1be5ebb282484a3c58010f466ed18ce473c80fa30930c95cfb02102d"
+  },
+  "joaoevangelista__wta-matches-and-rankings/players.csv": {
+    "sha256": "cfed5709d39f54dfa8061b508f6276e3634e5f55d7f118936b7b15700ff2a5fe",
+    "size": 800615,
+    "xetHash": "af05bed9cbeef51c533d9f0c7c75ab16e4fdf06f5fc2b914df65203e9f663f8f"
+  },
+  "jolhe006__twitsdsplatzi/Pokemon.csv": {
+    "sha256": "02eabc49d3c70bc1e150891bdb9acb254910adfdfc12a6020c7b7117b2eca32f",
+    "size": 44028,
+    "xetHash": "24a6ff7737b3e077962c64ea0b6e739e5359c63dfdc6d70c52cd4fd961dd09d6"
+  },
+  "jonavery__incomes-by-career-and-gender/inc_occ_gender.csv": {
+    "sha256": "4377f57991b60ed7e73e359919cbaee43fa5f5d6f543ce877b1c94e347518632",
+    "size": 31336,
+    "xetHash": "3b811ba4096f57307fae7e6dae17664e9e0d52e1043a69bad9d2913f28d96f91"
+  },
+  "kabure__german-credit-data-with-risk/german_credit_data.csv": {
+    "sha256": "42be3b82a2e5073bd5ca23bce1d1c31426b78f72d20cd892f3aacaa2ba30a075",
+    "size": 53393,
+    "xetHash": "11346fe1c43ee1f0d5bf5a435cd2e47320a3c1083eaf1be84e8f0186c89419bb"
+  },
+  "kagglecitizen__demo-dress-classifier/spoolOut.csv": {
+    "sha256": "dcf8017460d03f0000dc8dec5034c6466bc655f0ffc16665771df9edcb3a08e5",
+    "size": 35425,
+    "xetHash": "38551c3332f965ee07b5b4e2a49d1767c09070e5cfcfa1ca60f9bcccfc5fefbc"
+  },
+  "kamrankausar__iris-data/Iris.csv": {
+    "sha256": "600ac44f23c2e6e0ae37daac8ceb2baba4df963efa580eb31b3b576b28e34c55",
+    "size": 5107,
+    "xetHash": "c18b11083a90dd878bbabc1121fe54c6a6e080e42788a405a0fa7baad5b9f050"
+  },
+  "karrrimba__movie-metadatacsv/movie_metadata.csv": {
+    "sha256": "ee65e153a601b2fe6ff4f4db87cabf715d304635bb7a662a0f7fd6db21c621bc",
+    "size": 1494688,
+    "xetHash": "f0bf487357225cf635e882d324b1273f68eba3867b3f3b1e59527d68a195a009"
+  },
+  "karthickveerakumar__boston-housing/boston.csv": {
+    "sha256": "99d0a7320ab1dfba28ecb937556ceb3772226a35e88b9fbaad495a38d88173da",
+    "size": 45082,
+    "xetHash": "309652f4bd5ef632f85397c02c9168b7407ef211dcd0acfeeffe4e29cca92e6c"
+  },
+  "karthickveerakumar__salary-data-simple-linear-regression/Salary_Data.csv": {
+    "sha256": "fcd097de033ea757809930a6b71df0bb3783f45b72a2d068d988e18305308c2d",
+    "size": 454,
+    "xetHash": "6086635ff8bd8241018b3e5a8e63b3af3d4d39dc9ac50b00af893407007c1e29"
+  },
+  "karthickveerakumar__spam-filter/emails.csv": {
+    "sha256": "a5d0d75d15d370ef2dd3229b30204b18deab6d3fd249206e89a2c58f901bcc77",
+    "size": 8954755,
+    "xetHash": "ed6d6dad75743fb696900c1679b114f9e5d9bebc6dd4ef0c31e5198a0427b341"
+  },
+  "karthickveerakumar__startup-logistic-regression/50_Startups.csv": {
+    "sha256": "c6075ca5a7551243b31193bad9228f0a1b9468cdde2475c6586c56dcfac5630d",
+    "size": 2436,
+    "xetHash": "992ab66a8afd49139dec6a640261df8146508f4dd8f6f7994aab4ea6df9dcf5f"
+  },
+  "kedokedokedo__vgsales/vgsales.csv": {
+    "sha256": "d7aa476472a7cbbc883a65c1732331ab18241c602dab210db32c4b1b313ee077",
+    "size": 1351260,
+    "xetHash": "496e56c4c67083ca6e12edd175519c2072ce51c730e9ffdcd8b5dcfdf067858d"
+  },
+  "kendallgillies__nflstatistics/Basic_Stats.csv": {
+    "sha256": "2ebc5ff3bc3a5693f666c818ee88be60db9741bf060d166a987e2ed7023ec6b0",
+    "size": 2107799,
+    "xetHash": "321896f0f7b59edb8057e301d5ae21245fe0ac3a51fa3a639758dea66afb4e48"
+  },
+  "kendallgillies__video-game-sales-and-ratings/Video_Game_Sales_as_of_Jan_2017.csv": {
+    "sha256": "a175ccc3cdc0dfa64d34ff05ef20d865ccedce5a7f53d4d5c9d7e3bf4785abdb",
+    "size": 1515957,
+    "xetHash": "3a9a7dc08864d4de60185769855d4b5a1004fea091ebd87f670997acf145c348"
+  },
+  "kingburrito666__basic-computer-data-set/Computers.csv": {
+    "sha256": "c68518692b59a30c6394a103fc88b1d269ab2e8d18899f7ddc99873ae42e4250",
+    "size": 296595,
+    "xetHash": "ef49857fca6d2d93517ab18b21dc6a6a98ac6fe17488e45322acdfb526153359"
+  },
+  "kingburrito666__cannabis-strains/cannabis.csv": {
+    "sha256": "f55584ca28d09896f24a3224540348b994d0ea95810f87f18c8c284b65fe5505",
+    "size": 1267451,
+    "xetHash": "bb4877e240357bd91305bb275eabbde66ebe8a9391553735808b8663746d6f5a"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2007.csv": {
+    "sha256": "473a169694e0c8c044d11964316e8dd83df0b25130f127d0b3d944f81ce83069",
+    "size": 2494521,
+    "xetHash": "0509c30b6dc9a155697e37c598c31a97a66f03494abe4a887ef1dc8fca60cdc9"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2008.csv": {
+    "sha256": "555733c5a6f7853bc21f6ba2521904a921c3ec687fe30202df304dd335a3aba2",
+    "size": 3047994,
+    "xetHash": "208d7056f9679fcac76fba5a0f1fc73c38e15fa5c8ea50eb939a1472a4338293"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2009.csv": {
+    "sha256": "f23d9dfeb257f4759cae20898b5a4bf0ddc8eda18cf96ad1a33aa899e32dba0e",
+    "size": 2616856,
+    "xetHash": "4b3e72f303f9f728957bbb59b0332227ef35f5e4176e7b27344f60b88c7102b0"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2010.csv": {
+    "sha256": "71b900741e355dfd2e2baef628cae1bc2a1128a92fd9903bd9fea5a5ff38a2d2",
+    "size": 2403729,
+    "xetHash": "432783d1f013cfa63c23a09f4cd9debe57ca00dc26601421e4a6ba5efeac9a8c"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2011.csv": {
+    "sha256": "ded07a285e42b3b84c5b3fd668241ee251eef403dac06b19ce3314f074819314",
+    "size": 2489091,
+    "xetHash": "58127ffd0b80526cb23790755b13303e6d55cec3048bd7c2fd683011bd750dce"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2012.csv": {
+    "sha256": "b3c97ce3c39ce16c873a96628acb5f80ffbd901b0e1f3ccfc94862705a6e5b29",
+    "size": 2506783,
+    "xetHash": "8196e56757fbae425a359dad1135c7be098fe2e39a726176e18fb0925bff2191"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2013.csv": {
+    "sha256": "1b090502c4d07e041512d188b141570a1b4642d4e4f65a283b0779b8bf3f83e7",
+    "size": 2334323,
+    "xetHash": "7e2fd4f230cc3b3cfe2d1f5aa7abf6c4cf1ad3007060a9cde14688c7d4b20a89"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2014.csv": {
+    "sha256": "49e5dab8a23ba418f75613e6ca9bf17eddf987d43bbae8a3154462a45744f643",
+    "size": 2447359,
+    "xetHash": "9a7263208902cfce6acb0bcdb8d2d1fe9a5fb6f24be05e1a3d3cc45453050ab5"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2015.csv": {
+    "sha256": "b64c10c7603facf78001e00f980ccae27d1e3f18f512bff1b2d71f9305291de4",
+    "size": 2525545,
+    "xetHash": "b08538b766142ca365f5fa28a07b6fa9ec2e90d1c6a02124c462b33a7f68709c"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2016.csv": {
+    "sha256": "0f5654593d461836decc399fe4a06e2c85b59cd683828dc3d249e5b16051fb58",
+    "size": 2325842,
+    "xetHash": "2333acced152661a87bf4351f5c1036ff6924390af4ab2078c2b76223601bb36"
+  },
+  "kingburrito666__largest-dog-breed-data-set/2017.csv": {
+    "sha256": "98f4c5899777a73f2b30eaf5854a04d8c494f22463479790e01361539740df24",
+    "size": 1893680,
+    "xetHash": "86240849a567536be6476c5798ee70a357bc7c6c1d09ed15ba71af0e2c086809"
+  },
+  "kittisaks__testtitanic/titanic_data.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "kkanda__communities and crime unnormalized data set/cities.json": {
+    "sha256": "321d9c539aa2e65081721fab11aa5840f301bd903f7b1bc2666f52ab643236ce",
+    "size": 31028,
+    "xetHash": "863565b9545472cab8fcc4221c39b0de9391abb07a053c5f8dcd7b84c9e0f08f"
+  },
+  "kkanda__communities and crime unnormalized data set/crimedata.csv": {
+    "sha256": "e7a5b4a784a5201804b088ec26dfd5b215f80137bb3eea09002e17bdae96bf9b",
+    "size": 1555523,
+    "xetHash": "7e3aaf5bda95c6e94bbbb3b6333f6d4e7bb4bf3b8b85ce5e9767cfddc90b174c"
+  },
+  "kondla__carinsurance/carInsurance_test.csv": {
+    "sha256": "95399071af05b864f9f6c08f291de73e002f8225583c298424f3ab5ea04b1e88",
+    "size": 94375,
+    "xetHash": "1e3d463bb423a326b14de5bfe8e03e8bc4ea60b31ef6d5d6b393777b34301ccb"
+  },
+  "kondla__carinsurance/carInsurance_train.csv": {
+    "sha256": "2b63a3b2d5c03704cd361ac9a9ed14bbc51c852cd00260670a5ee4a3ea0ea261",
+    "size": 427567,
+    "xetHash": "1538a2ced307ee4729fedd4d7a1192d6cce33c6d95bf62436bafe987972449c6"
+  },
+  "kumarajarshi__life-expectancy-who/Life Expectancy Data.csv": {
+    "sha256": "872125dd1dd0f9140fbead61df20585a815f5cf47db68f08bf54efaf87963b11",
+    "size": 333442,
+    "xetHash": "34f2bb3b02bbada022eb79d5151411b61f3ea7beac1e7a64d8192808110b814a"
+  },
+  "kumargh__pimaindiansdiabetescsv/pima-indians-diabetes.csv": {
+    "sha256": "c1e0f7d59d2e366cff1ab9fee1796e1e381ea5da64c6d96ef4baabf1eda5f238",
+    "size": 24045,
+    "xetHash": "70a8c9ca571a8db804cc9d7f37ee6c6a17f41c2d3689fc646a014176b5075f33"
+  },
+  "kwullum__fatal-police-shootings-in-the-us/MedianHouseholdIncome2015.csv": {
+    "sha256": "4428253716d173b8ff6754f6dd39a5c754db9f374318ed19f6b094051daf3bdb",
+    "size": 708982,
+    "xetHash": "30df0d58352ec49c2c6bc5f7b576250654117920e887d9b9efe0776f68a4681f"
+  },
+  "kwullum__fatal-police-shootings-in-the-us/PercentOver25CompletedHighSchool.csv": {
+    "sha256": "cbdab32e2d0370d20485bc3bbbebc1e6902b3d7eba766956b7e2b27cd0881d70",
+    "size": 676324,
+    "xetHash": "15230e1ecc2cdfaa979b3620aa06f9e3546a7c95e64375aa00b5aa740c8c2f2f"
+  },
+  "kwullum__fatal-police-shootings-in-the-us/PercentagePeopleBelowPovertyLevel.csv": {
+    "sha256": "6338cfd0411a30545a301ad66c75f0e135f773d4b203294f24587aa990da02ce",
+    "size": 664420,
+    "xetHash": "f105e070ab3a0a1d56987eb1bace6430c04c894ccb3156061cef87244d5351bb"
+  },
+  "kwullum__fatal-police-shootings-in-the-us/PoliceKillingsUS.csv": {
+    "sha256": "5791e3478b4ad1d26b136096ba0d182e4084d8e465aaaeccc935256f1d435dc3",
+    "size": 227653,
+    "xetHash": "1d70c48e53822ca0cbb129ffe750ceb9b6b313484ec2a6947e57a786e3c8501d"
+  },
+  "kwullum__fatal-police-shootings-in-the-us/ShareRaceByCity.csv": {
+    "sha256": "12f67faba992f9505d61e4e154d3e095d2aa7a5caf1742c340f7c5eefdc436d9",
+    "size": 1094378,
+    "xetHash": "ade2bcd72e3ebfc6881451ac8df949aec68824ef67cbff26612676c53d83b5b2"
+  },
+  "kyanyoga__sample-sales-data/sales_data_sample.csv": {
+    "sha256": "6a20c7e5ce9d8a2d196f8247b6d92c1e2dc8716c5c135d737cd2465e801ca7c1",
+    "size": 527958,
+    "xetHash": "e60de829a2b448959a6063e02017f3252430dd00f4f8b9f1204eae395f0252d2"
+  },
+  "lespin__house-prices-dataset/test.csv": {
+    "sha256": "8fdd3d829d4d986b58f845c9553b225e67dd8383624d90fb6ca1d4bed5798c1e",
+    "size": 451405,
+    "xetHash": "9196aeb4e5270764b41157ef578e1e3e33aeb15022e73ae2273ce0d4637fc6a2"
+  },
+  "lespin__house-prices-dataset/train.csv": {
+    "sha256": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+    "size": 460676,
+    "xetHash": "db990d8a6eba5aa39a7342bb274f043d195dc4e534bab3c1a0786e2a5a1b98c9"
+  },
+  "limkongkong__airpassengers/AirPassengers.csv": {
+    "sha256": "5f8b316b84545d9cfb05612298df8415ce4c44421c7012d109465564b07ebc06",
+    "size": 1746,
+    "xetHash": "f735f139f51ec507b10a6dc32b9965b364cc3da6cc0dd14487672b1306c78361"
+  },
+  "loveall__cervical-cancer-risk-classification/kag_risk_factors_cervical_cancer.csv": {
+    "sha256": "8df193ad5c9ff4288fb4c401eef70dcd2cbda404ce7f82ac74c68cfc960ab063",
+    "size": 102059,
+    "xetHash": "817b1c0194ef887e1d29d13c1d7a5096828cba1f3b5bd60a7c2be46e405f0067"
+  },
+  "loveall__clicks-conversion-tracking/KAG_conversion_data.csv": {
+    "sha256": "2ee88488b5229562e8814b08e95e09e675aa939f69fc16f124eefe2bfdfa7cf8",
+    "size": 60522,
+    "xetHash": "5143d676ef0646ba032d99c83f79b1e22b63510e9fdd2ed4ca46e1a869f5924f"
+  },
+  "lyuyanhan__spookyauthordata/test.csv": {
+    "sha256": "46d670fa178a1701722b71f0c7140bdbcd36ddef4e1f36b52a2077cdedabe8b2",
+    "size": 1351241,
+    "xetHash": "796d3c602688c35fc1f469be94bad476212bfda56edce65141b4f72743863c34"
+  },
+  "lyuyanhan__spookyauthordata/train.csv": {
+    "sha256": "8bdfe94b21975a5d3b345367eb302223b156b4b1907f8d6ce1ac4137c9d9c23e",
+    "size": 3295644,
+    "xetHash": "c5112638836bf149dcd6d35ac6014faad4ab65aca0509f6c101930e8830164a1"
+  },
+  "m3financial__atp-tennis-data-from-201201-to-201707/ATP Dataset_2012-01 to 2017-07_Int_V4.csv": {
+    "sha256": "cd13fc0b778c70b5b7271c4112ad451bfcbfc2f7b40f670613d57215a2dcf323",
+    "size": 2579313,
+    "xetHash": "7660756e325be1c005b50535cbc84452136976eeb2a7a0071f33b78acff97367"
+  },
+  "maitree__wine-quality-selection/winequality-red.csv": {
+    "sha256": "1690064a8476bb0dc4323e73ee86eb26f20579e8f8834c703e3e8b7e8ab42a61",
+    "size": 85771,
+    "xetHash": "9233f8e651a464da6af83159b63aac6081a0768bd9d7ee2749b4f26750937fda"
+  },
+  "manasgarg__ipl/matches.csv": {
+    "sha256": "813b61f95c07978918ed4d0ed2ddf4887ec99a5df89037d54723884df9e18e10",
+    "size": 117096,
+    "xetHash": "33b52af05a0e57c44f111126e1414fd8da402890f9c248b4d04691ef625ea551"
+  },
+  "mansoordaku__ckdisease/kidney_disease.csv": {
+    "sha256": "835c57ec100db2d3751165fae615fec425caf444cca23bab6a853d4c08bf5556",
+    "size": 48551,
+    "xetHash": "a95a8f37731f963da7b3354f8b4412295a462907774719da919ad7a891d03337"
+  },
+  "masoodhussain__80-cereals-nutrition-data-on-80-cereal-products/cereal.csv": {
+    "sha256": "d01ef75feff5ac2d6534500809f5fd569c09123f2d8d93df8018e8472c505884",
+    "size": 5063,
+    "xetHash": "3941e7134539815577ce9599c5e0e5c2a906fa40553f1e26d8180c044feb9724"
+  },
+  "mattcarter865__mines-vs-rocks/sonar.all-data.csv": {
+    "sha256": "e90434cdbf00fcf93ffa911fe447ae25606979658e60f1d32e155c3b5240234d",
+    "size": 87776,
+    "xetHash": "46d7ed707df1a832614ac100d38bb30fed4f07e3189405d99d81780fc1f182a9"
+  },
+  "mcdonalds__nutrition-facts/menu.csv": {
+    "sha256": "59f629b392eb6fb302d0a0aeca2002fe3a725a55265c599c7926b6747b848966",
+    "size": 29988,
+    "xetHash": "86648c4964fff273f4054c4c56d6a43ea026583d3510d0a23c8efdee671273d0"
+  },
+  "mirichoi0218__insurance/insurance.csv": {
+    "sha256": "388eff679557d08ac19f463d025de5e0b4adc482537c8456d19934d78621fd47",
+    "size": 55628,
+    "xetHash": "5832299647fbe86953783c37e332fa73b2e5764940a3e50b40d5f06341d62bed"
+  },
+  "miroslavsabo__young-people-survey/columns.csv": {
+    "sha256": "4422e3f7bb33e020211c6d0599e39d9d85b4d852b6f66a2a64dba7bf20704e4c",
+    "size": 6408,
+    "xetHash": "40fb7ee73b0417f3d3251c13c311a74a294f0cea31f245fd0ec7a395c7c77081"
+  },
+  "miroslavsabo__young-people-survey/responses.csv": {
+    "sha256": "e6b2297a06292c439f58d33ea11e35d154dbe4ebdad0e2bff032ddf07d14af01",
+    "size": 452332,
+    "xetHash": "1b2d8c83c4685ad696a78f02b618e37e0e12749900f6f6f09e694062a8e0d158"
+  },
+  "mit__pantheon-project/database.csv": {
+    "sha256": "16599882309b1b16e8faad04e50a33e0b2a2515cc648172ad36cea0ba77045ff",
+    "size": 1530565,
+    "xetHash": "dcf4ce53a864c278aa7e510b2184be9680362fc664806d38e45a549291f3afb4"
+  },
+  "mlshff__red-wine-quality-wihout-first-line/winequality-red.csv": {
+    "sha256": "2413004a7c8985b2c955fbe189c1d904cdf7e13ad20d42018a40055be5716323",
+    "size": 100805,
+    "xetHash": "91e092520e362cdc627c721b4d057983bd01a29368a55ce75ffc0e5d4741b76d"
+  },
+  "mokosan__lord-of-the-rings-character-data/WordsByCharacter.csv": {
+    "sha256": "0c26cf6c1c31a9cd76e91a9003691ad142036c0e0f5beecca8bcb063f6febc21",
+    "size": 45592,
+    "xetHash": "bcf66cd043acc0edcfce572ef230792d2f7bad0ca511bf63c7f6be3f8006c412"
+  },
+  "mrisdal__open-exoplanet-catalogue/oec.csv": {
+    "sha256": "3cde5599cabeff40807636e7e007fcce038cf8dcbc4f356d02116419d4c00e42",
+    "size": 466109,
+    "xetHash": "b642b22fd700d031bdead97cc4052f890645e2168fb1d223294161f9be55eb65"
+  },
+  "mrpantherson__board-game-data/bgg_db_2017_04.csv": {
+    "sha256": "292a0380f170a5f686a135e65bb6e2c01d1c7c5280ac2d50a27f5e90b06dcf41",
+    "size": 1490899,
+    "xetHash": "8811b78c974f2c1456088b33a61024b9ec832fff9b151a823bc60c8cb349a8b1"
+  },
+  "muonneutrino__us-census-demographic-data/acs2015_county_data.csv": {
+    "sha256": "daa3d82910b99fb5925d0a78e2909c0d88195a7a75bf849bdd4aaebd515acf72",
+    "size": 613237,
+    "xetHash": "434a5142fc2b2eb7c9fa1a851bb6a814bcc5d2e20746f1b2e922f2a1e2fabb98"
+  },
+  "mylesoneill__game-of-thrones/battles.csv": {
+    "sha256": "71955bcdaf668990fb8524a2b5a23d74d28d5f77629aaa8a2a19e0975a62d00c",
+    "size": 8550,
+    "xetHash": "dd9420c830fdeb71fae03f6033b79d034f44a830aface088da9bbd388a643f13"
+  },
+  "mylesoneill__world-university-rankings/cwurData.csv": {
+    "sha256": "657a9d8b94c500927d4d9f565ba148971cd0c56e7a53d1d4bae3427706de0bce",
+    "size": 186384,
+    "xetHash": "69d4a497860eecc3bcdddb9bbe98bfe5f4f0f7857778caf9d3ff9c39be39bb94"
+  },
+  "nasa__kepler-exoplanet-search-results/cumulative.csv": {
+    "sha256": "b77f7332b7fe9fbc5ce4650b7d9f7aea035082ddd2b5701039eaadad2396db65",
+    "size": 3695322,
+    "xetHash": "247ffecdaa030d072bc1dcbb4119382eb72771cf6206d816ccab8f6593110934"
+  },
+  "nasa__landslide-events/catalog.csv": {
+    "sha256": "0dea9d51bf126efbf73b7d861273a419fed494c0a07fda8c26749a4b883d492d",
+    "size": 441762,
+    "xetHash": "4b51c3dbbc7c51b69116cb83f2d07b947ecbcea21f8dad8afa80bb58e62d4407"
+  },
+  "navneethc__chipotle/chipotle.tsv": {
+    "sha256": "75ddc959e732e2fcfab9e689cdaada32bbe64296f1857c4aa7ee5a54abb6b1d3",
+    "size": 364975,
+    "xetHash": "c50e307dc311d1cf98f5cc58450a9ba41ad0eaf4c31fec1aafb31cc0e335aa2d"
+  },
+  "new-york-city__nyc-east-river-bicycle-crossings/nyc-east-river-bicycle-counts.csv": {
+    "sha256": "b02acb07b77092d7c89cebe08e9889dd105d4ac86f6b2c41b9d17a6fc750bc4b",
+    "size": 18446,
+    "xetHash": "ba5ea2a241931bd74b0b37095547a63d125c525528a16f9cdd8b5c296d43ee6e"
+  },
+  "nguyen17__uci-wholesale-customers-data/Wholesale customers data.csv": {
+    "sha256": "c3d018c643565b85cee733c4a2ac76dd76e080e857cb23f0ccfcc2e15a6c17ef",
+    "size": 15021,
+    "xetHash": "a4d81c0457c083abc0c58489c1b60dac8d37176115a7d4fa9715ea270b80a94c"
+  },
+  "nicapotato__womens-ecommerce-clothing-reviews/Womens Clothing E-Commerce Reviews.csv": {
+    "sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+    "size": 8483448,
+    "xetHash": "1ccb85a24772925f83cc9df2d785c74347fb02b33ffaa9196df42679e159a6fb"
+  },
+  "nickhould__craft-cans/beers.csv": {
+    "sha256": "cdbe1d9eeaad5ac2fe92510ffd45f41885820c100d27a17e0360c91a4cf6e93d",
+    "size": 159533,
+    "xetHash": "73b8b4ddc2ed769d8205ff0e801b0d7190cd40a7309023547dbe157efb894eec"
+  },
+  "nickhould__craft-cans/breweries.csv": {
+    "sha256": "1301c2f6fbea34bc574d68eed51f8ba35e130881b8d33fe75d2c4bed4d8f1195",
+    "size": 23063,
+    "xetHash": "00534767186c26307e2b712b59dc164ada9b04594410787102337cc0f273b8bc"
+  },
+  "nickptaylor__iowa-house-prices/test.csv": {
+    "sha256": "8fdd3d829d4d986b58f845c9553b225e67dd8383624d90fb6ca1d4bed5798c1e",
+    "size": 451405,
+    "xetHash": "9196aeb4e5270764b41157ef578e1e3e33aeb15022e73ae2273ce0d4637fc6a2"
+  },
+  "nickptaylor__iowa-house-prices/train.csv": {
+    "sha256": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+    "size": 460676,
+    "xetHash": "db990d8a6eba5aa39a7342bb274f043d195dc4e534bab3c1a0786e2a5a1b98c9"
+  },
+  "ninzaami__loan-predication/train_u6lujuX_CVtuZ9i (1).csv": {
+    "sha256": "8c2cc67a13279ec746b15f76f14e8503154274ef7f221d2437033b4407c80ca8",
+    "size": 38013,
+    "xetHash": "4e234bcb4b9be5e2c270280b209e6e5bc46e69746a7871a8b35608da653cc92a"
+  },
+  "nishant4k__chennai-house-pricing-/test.csv": {
+    "sha256": "c732f48cb6e1e1441f9307580f1e61a1fec0f44db6e36bdac962a1b0aa9dabb9",
+    "size": 352890,
+    "xetHash": "427bb82d83a21410c0ec47a8403f7fe75918fc667af48144aed798efc8c0959b"
+  },
+  "nishant4k__chennai-house-pricing-/train.csv": {
+    "sha256": "f7ba74d1e7aa4f7ad3bd66a8b4b9331d9bc5b8c135213289c4fd8391f6b96a64",
+    "size": 917857,
+    "xetHash": "9a916666a35d4e3775b870f4ec3939652b67be0138d10d46b983393d1f259eea"
+  },
+  "nishanta__big-mart-sales/Test.csv": {
+    "sha256": "e41ffab887c5e02d9c8782d3f037c4dfa13c3ec02d1aba1f544fcb8138bfb904",
+    "size": 527709,
+    "xetHash": "8c0d08c037117f116ca21c7ebf1f00df2ff29dd505266e338759b194ad43b1d1"
+  },
+  "nishanta__big-mart-sales/Train.csv": {
+    "sha256": "6f1b47d794ff393663517a075c3648baf413d0f1d687878b21c806d293ec2e41",
+    "size": 869537,
+    "xetHash": "559e1c12b781d948f08a09689d9a92f3995a14c20189ddde181cc43159025e52"
+  },
+  "noaa__hurricane-database/pacific.csv": {
+    "sha256": "f6e159cbe4c6552bfb8207f7e4ada982493262960424390355f733b746ddcc4c",
+    "size": 3214690,
+    "xetHash": "52a4801975cb418c1c1bb433cec46a7b671fe9e9e67ce2a8855c18fcb222830a"
+  },
+  "noaa__seismic-waves/sources.csv": {
+    "sha256": "ee2aff861d7e2c5fc8811f3dbca2d2092662a6d2e733bd04d0b2b7b53835cd6e",
+    "size": 255820,
+    "xetHash": "7adeefb95cfd26af31b0d98d9ebd2c7c9212e8d9d823ee9f936bdfab14e97cd5"
+  },
+  "noahgift__social-power-nba/nba_2016_2017_100.csv": {
+    "sha256": "7bfdfa124e1b507cfc9f34be894985fca3f0b9df57d86bb183d00b7aeed9cef3",
+    "size": 32673,
+    "xetHash": "2e651321cfe16428c0fc84d06087d0ad68da74a2a77aff42a0a47f327769ae39"
+  },
+  "noahgift__social-power-nba/nba_2017_att_val.csv": {
+    "sha256": "f9a159f4b657ffff89c94b32a92aaf8a3d0c30d9b1ae8bf66b78869a77c1e073",
+    "size": 1431,
+    "xetHash": "1b75ceda1089daf21bb3d6e10babb976ecc1ef813540f112a952fb900eaa473b"
+  },
+  "noahgift__social-power-nba/nba_2017_att_val_elo.csv": {
+    "sha256": "6e7e8f61f4d8a8e2d6f36e722b372a04afcec0383e6863f32705631e6dc195e5",
+    "size": 1777,
+    "xetHash": "65b00f42d572dd47686325e32383bc3372f9b78876705bfb9c7f8380e51392bc"
+  },
+  "noahgift__social-power-nba/nba_2017_att_val_elo_with_cluster.csv": {
+    "sha256": "2f6800304bc21d7839f7ee09a929f25cc4651e0a047f40a85552dbcc601c3484",
+    "size": 1845,
+    "xetHash": "b9990116a6262c20eede9ab83b123a7411206aca45980848e607e5c1280cfd01"
+  },
+  "noahgift__social-power-nba/nba_2017_attendance.csv": {
+    "sha256": "99bbb030850fce2ffe50e45c759643e865ed8e8e8f5fcaf2cb086f3009d58ca0",
+    "size": 1206,
+    "xetHash": "7aefdd3aa655dec909ff5ca55f6a69a573fdcda8159d55fc3c36967964cb7241"
+  },
+  "noahgift__social-power-nba/nba_2017_br.csv": {
+    "sha256": "7a15f970f92b011311b03b669ec8fab5dded5611659ce454ece766a88af4a726",
+    "size": 63228,
+    "xetHash": "e560c1bd24db1b7e81e4ae5455ca0f87830ad5611df8c986b88e8134f24602c2"
+  },
+  "noahgift__social-power-nba/nba_2017_elo.csv": {
+    "sha256": "e9819f61b7287da4ac8a71ecfc14e08c1be59d936d3cb054b148569046209ab8",
+    "size": 855,
+    "xetHash": "f71ad7fdb8e71a68f84c8798e7826b6c4f5f79e6ef5a30ca9f9b7e7883f93cc2"
+  },
+  "noahgift__social-power-nba/nba_2017_endorsements.csv": {
+    "sha256": "2d4640ff639877080a106c25a5c9191e466258feab53b49ef0068534186bbbd1",
+    "size": 699,
+    "xetHash": "6dfbfc64f7c05aebdcf2a82af5b86614dddd078fa553b0805b02fede79e5334e"
+  },
+  "noahgift__social-power-nba/nba_2017_nba_players_with_salary.csv": {
+    "sha256": "d282c57c02374405082f4c9643eafbdb42d052b367592a8157df9db6a81afab9",
+    "size": 68056,
+    "xetHash": "dc539c27233dbcb9eae4a5753cf51ff6820cd0de88959451b3f8d036886297ab"
+  },
+  "noahgift__social-power-nba/nba_2017_pie.csv": {
+    "sha256": "12a5ce3c19d7d1977a49cc91123d5b24853d8d9f317e1cdcee6fa235383c3462",
+    "size": 51182,
+    "xetHash": "185ab2d071c75d357cfa6069489460210c33eb3bc299686cd35ff1b25b13e844"
+  },
+  "noahgift__social-power-nba/nba_2017_player_wikipedia.csv": {
+    "sha256": "d90c16ffcc497795a5dfcebd240d93e84ecb8006475214c605286fccf5dcca6f",
+    "size": 7997591,
+    "xetHash": "cfe0ea56692d34580a952f2647a11c887125f232c371b97edb2f09f7f66fb202"
+  },
+  "noahgift__social-power-nba/nba_2017_players_stats_combined.csv": {
+    "sha256": "1b33525643f2c8917ac718e6572827cf7506724b71b023b341cae42a1bd6c309",
+    "size": 86394,
+    "xetHash": "7bb12b6fb478c91e0ce665dfe0248efbe95eff82b2e6f489f253d2eecff645ff"
+  },
+  "noahgift__social-power-nba/nba_2017_players_with_salary_wiki_twitter.csv": {
+    "sha256": "0c2ccc0dd69a063fbae8bb1b015fc2a8f1ae7d4b11868ed46e280cc28590bad0",
+    "size": 51688,
+    "xetHash": "cc5cf8c10d87c72b38d0caa21a7b50e4f7d2eed93b3fba6a62c5b1eadedfe1d5"
+  },
+  "noahgift__social-power-nba/nba_2017_real_plus_minus.csv": {
+    "sha256": "0ccc51767ef05eaa17120d191dd76ddfb44854fc4fb9f7c5d09b5d9ca9737a40",
+    "size": 25040,
+    "xetHash": "6ba0d2faaa4d0d581b0b41c6180597296b51123a64eee4586b255f5bb8b8ba0e"
+  },
+  "noahgift__social-power-nba/nba_2017_salary.csv": {
+    "sha256": "f8edc3ad4437eb701e7a99396cf81a91452f242d962c005efa83a6809811513f",
+    "size": 21002,
+    "xetHash": "e130c76ab60145c2850c5f41fd2735b549ca0b6ddb49dfde415acd45b70b1ff9"
+  },
+  "noahgift__social-power-nba/nba_2017_team_valuations.csv": {
+    "sha256": "1425cf8f4267fafb9c34a741b9c8d83e0ecd5b0c06872fca980f5355cbc83e2c",
+    "size": 762,
+    "xetHash": "9db9119f1463df358b4cc6bf67949f45e5aba8e7e35aabda4f16717d3c8995cd"
+  },
+  "noahgift__social-power-nba/nba_2017_twitter_players.csv": {
+    "sha256": "2615f41e807007f9102489856b96aa4b6770cd494cd29df69db23df3e9802f67",
+    "size": 7094,
+    "xetHash": "c098f941d2f9401ebffbbd4cf561746c999f8d24fbc71bd46a8d8a42c4fdaf95"
+  },
+  "nobelfoundation__nobel-laureates/archive.csv": {
+    "sha256": "cca071e71cb7c704d50d3f061da07b6f21ebfc788dd43d5c86319b4b309dd72d",
+    "size": 289963,
+    "xetHash": "0fb8e2294cd324af71be8c15ef71f91b5ccd7b1dbbd5e27217cb162d9abccecd"
+  },
+  "notgibs__500-greatest-albums-of-all-time-rolling-stone/albumlist.csv": {
+    "sha256": "88f05531455653fd073cf4bdf6d2962dfeba020d43f7dd64a7755555ed5b0bfa",
+    "size": 37423,
+    "xetHash": "a1d554988e9aa29c40e73e9177a9f8517b32d96ff361023386a4778b88a9b3a3"
+  },
+  "nsaikn__titanic/gender_submission.csv": {
+    "sha256": "7a262a7f4cb807f53911dccc84257ed3976b21b7b50ffc468b58446bff8bb6a4",
+    "size": 3258,
+    "xetHash": "91f6f7a8008dca8e489a1d89df52f06f20f1982695763574123b7def5b32cfa2"
+  },
+  "nsaikn__titanic/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "nsaikn__titanic/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "nsrose7224__crowdedness-at-the-campus-gym/data.csv": {
+    "sha256": "490412204d0d90c58036788adaaba1a16968dfab525fad3fefe78a18bc998ff4",
+    "size": 3447605,
+    "xetHash": "b35116f8a032383f15b9ea06db335193dd831ef0f6078ae5ab83f3992eda33eb"
+  },
+  "nycopendata__high-schools/scores.csv": {
+    "sha256": "950e67e54395d069f3808b9d0067f31984d9a5c1f4dbff51cc9eac363b0b85bf",
+    "size": 81172,
+    "xetHash": "5a828896d53db47c82178996404c34ad6a29eb8d5f88bee4838ee554f3604a67"
+  },
+  "okfn__world-cities/world-cities.csv": {
+    "sha256": "4d2469729be61b55fcc758ab16bf590196733ff99f1c80e361623decb34ac35d",
+    "size": 872568,
+    "xetHash": "0a5c15a1d770e7c7f637a283b15339032c81849ae4fa6612a465690154abbbde"
+  },
+  "osmi__mental-health-in-tech-survey/survey.csv": {
+    "sha256": "3c4e3e16917f74b5e219ba01caecd09f9dc464c4848becdd018c9442d627abb4",
+    "size": 303684,
+    "xetHash": "003c3639ab788b3b25762b3c69ce274f4e8001349538cb8d3e60410ae5dbb769"
+  },
+  "oswinrh__bible/bible_version_key.csv": {
+    "sha256": "c4c2f406733057664f9444821c72758e897a99b9e954ee0ae47bd0a2941e9a39",
+    "size": 866,
+    "xetHash": "d485249fa4d6e8cbd83ffd80c07016625cd999f32d617ebead93484abe777212"
+  },
+  "oswinrh__bible/t_asv.csv": {
+    "sha256": "7d477e7af82e9ea8f33b49ccbe4ac26b853939bede2cc9454aba6fae9986fc5c",
+    "size": 4766458,
+    "xetHash": "61fe359dbb47a4ce1a39594b3b718090f1e27c4f07b7a9b1199d3a4591e8767e"
+  },
+  "oswinrh__bible/t_bbe.csv": {
+    "sha256": "442501b321bf193e4f612ed1e91d0ef7e0a8059a431434f37ad52b2a8d7d64b0",
+    "size": 4783773,
+    "xetHash": "3a7ce51ac0ac5fc6977b85dbcc97674d1607782dae9fe55660d1684fb48df07b"
+  },
+  "oswinrh__bible/t_dby.csv": {
+    "sha256": "5547362e48afdae4b6e54d621b8c1690f1a0e824fd41ff9787d476941b63630a",
+    "size": 4711149,
+    "xetHash": "cddd083050ed3f92820f571e7bf80dfd0549fc4b791b0a2512bd189e5561137e"
+  },
+  "oswinrh__bible/t_kjv.csv": {
+    "sha256": "404c3932bef169edf712ef896453a1861f77529d6cac02903fce2959274b8732",
+    "size": 4745443,
+    "xetHash": "8e4d04ea7233d9d652f3de54d302246d2acd2f1af379024651eb5d8b268c3022"
+  },
+  "oswinrh__bible/t_wbt.csv": {
+    "sha256": "05f58cbf4e247964a17eb7b62dc21fdbef318786242fa8b66e27bcab0c710cca",
+    "size": 4729981,
+    "xetHash": "f2e0ef4d46075f409e0cbf2bd53a20a11277731788f2523c49be139302538276"
+  },
+  "oswinrh__bible/t_web.csv": {
+    "sha256": "f84ca6600bff3628f204e0d55b019d531acaeb872b1aed52737e5954e4b7e666",
+    "size": 4662747,
+    "xetHash": "9f8b1d6817d6e507dabb6b146abf6377cb3f9fc72c075ae3496ab998c6456cf7"
+  },
+  "oswinrh__bible/t_ylt.csv": {
+    "sha256": "ee63caefcc69caf8eab9657a2b770baaffd0fd767ed208fa6d9fbeb2a5f05098",
+    "size": 4779317,
+    "xetHash": "bbf239debcf932c89871c066d3e6ff7fa776633add212b3a51845ed4caf07c91"
+  },
+  "overload10__adult-census-dataset/adult.csv": {
+    "sha256": "24d42319846e8b6536e22d1ed8c7299e6fe7d2ca587b1f4755aaecac5ee6bc65",
+    "size": 3844210,
+    "xetHash": "a4e04b760b7a1b05c1d68a6e41432ab160244e14fd7a40035f0d50a3cf109713"
+  },
+  "overratedgman__mammographic-mass-data-set/Cleaned_data.csv": {
+    "sha256": "34ee748be60bc793b7e99a28f5fcefaa1c418e5d9bc7bb8e5aa9313861b6f42a",
+    "size": 11662,
+    "xetHash": "a6a7372171164d5e84eabd9d86019a0f6f0282bbffb6f215052e71a4a576888d"
+  },
+  "patelprashant__employee-attrition/WA_Fn-UseC_-HR-Employee-Attrition.csv": {
+    "sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "size": 227977,
+    "xetHash": "5b2cce396ecb49b7ea2f09f2952190365a05e33c27179c49df51f3e5b8a0cf45"
+  },
+  "patrickmurphy__nfl-arrests/ArrestIncidents.csv": {
+    "sha256": "20015aaa86d0821d2fed9201e94a798f074eef757275c7922541e240cacb63c4",
+    "size": 177852,
+    "xetHash": "d121116b1aaf5f3c4d02374a128bb509862e58bd6cf954ce287f010c059ad505"
+  },
+  "pavansubhasht__ibm-hr-analytics-attrition-dataset/WA_Fn-UseC_-HR-Employee-Attrition.csv": {
+    "sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "size": 227977,
+    "xetHash": "5b2cce396ecb49b7ea2f09f2952190365a05e33c27179c49df51f3e5b8a0cf45"
+  },
+  "piyushgoyal443__red-wine-dataset/wineQualityReds.csv": {
+    "sha256": "c68c9b440a4c154b38141e4dfb6bd8ca664bc48cba5cb27dc5a64f05f75b03d2",
+    "size": 94286,
+    "xetHash": "bb96ef29298940084b7bdac25ff26184287bdbb5ea89658cc585ad48d56c5433"
+  },
+  "pkabir__imdb-movie-ratings/imdb_1000.csv": {
+    "sha256": "40891faab5f5333d15570f344ab8e95a97267f8a9bd0c9fa1742dcfadd13b9e9",
+    "size": 91499,
+    "xetHash": "98e95ee2f8f9540f7831a3c2de79af0981b2d768ba0ba066c2f7c8077496ff81"
+  },
+  "primaryobjects__voicegender/voice.csv": {
+    "sha256": "96303b30acb620724daea3f71cdf27d0ab5818342ab9825add0a7a4e0a898a22",
+    "size": 1065381,
+    "xetHash": "946d659bdc4ea5d079d73e4eb27b9ea3408eae07c42b4726940ab50e7dd049b0"
+  },
+  "priya2908__chopsticks-1992/chopstick-effectiveness.csv": {
+    "sha256": "0fefdc8baab5a83d88d36183bb1151faddc28886792feabd9056b32087890a56",
+    "size": 2590,
+    "xetHash": "daace364b47b474914bdd47ce31207d8e1821614c596de90f437d93c29af7004"
+  },
+  "prkukunoor__TitanicDataset/titanic_data.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "purbar__advertising-data/Advertising.csv": {
+    "sha256": "69104adc017e75d7019f61fe66ca2eb4ab014ee6f2a9b39b452943f209352010",
+    "size": 5166,
+    "xetHash": "df3b430ab656ec793d0942c52b4bf7e286d25334834f74c095e5e0cc00546539"
+  },
+  "rajanand__crime-in-india/20_Victims_of_rape.csv": {
+    "sha256": "d9af3b8f1a48f9d6af52820cfe1861e37025246604aa9edcd8f46e9446ff213f",
+    "size": 62962,
+    "xetHash": "81685711d25ce5d3b5cf343ae0115dcd68bd707aa546857a37b1d3ec1cc0aa2d"
+  },
+  "rajanand__education-in-india/2015_16_Statewise_Elementary.csv": {
+    "sha256": "352c1c5f71866c61bd469080188796c9b4b038ff4b6739e6b5aa96dcc26851e6",
+    "size": 129247,
+    "xetHash": "6df160ab1b4e7f851eebac0f7f31053836601dec3b5c9e9714095f8e06ecbd5f"
+  },
+  "rajanand__education-in-india/2015_16_Statewise_Elementary_Metadata.csv": {
+    "sha256": "a52b82bd89cb51bc69eb86943c5d793e1822fc8c3c0fb5c872f54a37d04205a9",
+    "size": 58528,
+    "xetHash": "f044143769c867066d9603880e3729168abf004f6c29a83f99b1995ba21a91a6"
+  },
+  "rajanand__fdi-in-india/FDI_in_India.csv": {
+    "sha256": "b7435e1d95e63fe5b2013aaaefd13e10e0ddc3f29f67e88eb4b84450a3327659",
+    "size": 7992,
+    "xetHash": "c0c5558e5b79e9d92316097a65d1f0d47b393139713c7bf2caffc36601e4800b"
+  },
+  "rajanand__international-air-traffic-from-and-to-india/Airlinewise Monthly International Air Traffic To And From The Indian Territory.csv": {
+    "sha256": "ff572c52197204a0730f5adb52fc3307fe49e9a574eeeb18b27e7378087af169",
+    "size": 133889,
+    "xetHash": "7839ad3a62c201b3283ec1f07b0f8086a1d8e91a686ebf2b7a0535be4292c6e8"
+  },
+  "rajanand__rainfall-in-india/rainfall in india 1901-2015.csv": {
+    "sha256": "635c98a69f07e6ab028414d2411a1e3b4c9ac4b7a5ee4748701a32297d939de7",
+    "size": 528115,
+    "xetHash": "1201bd4031a7009e7338ba96dfd85b8efd77669614f1c9d2b85c40b400e5b8dd"
+  },
+  "rakannimer__air-passengers/AirPassengers.csv": {
+    "sha256": "5f8b316b84545d9cfb05612298df8415ce4c44421c7012d109465564b07ebc06",
+    "size": 1746,
+    "xetHash": "f735f139f51ec507b10a6dc32b9965b364cc3da6cc0dd14487672b1306c78361"
+  },
+  "rakeshrau__social-network-ads/Social_Network_Ads.csv": {
+    "sha256": "0904954f013068b32ce10606bb26ef45da020732cdd48d0f1d61f4bcc14b3742",
+    "size": 10926,
+    "xetHash": "565e8f3ca7efd14367ab054f3e0434771612ab37f50bc1b978d57f8edd48d069"
+  },
+  "rashigoel__titanic-machine-learning-from-disaster/gender_submission.csv": {
+    "sha256": "7a262a7f4cb807f53911dccc84257ed3976b21b7b50ffc468b58446bff8bb6a4",
+    "size": 3258,
+    "xetHash": "91f6f7a8008dca8e489a1d89df52f06f20f1982695763574123b7def5b32cfa2"
+  },
+  "rashigoel__titanic-machine-learning-from-disaster/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "rashigoel__titanic-machine-learning-from-disaster/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "regivm__retailtransactiondata/Retail_Data_Response.csv": {
+    "sha256": "3b2c1a314434330895be94e9b170d5593efcfd33158d249be87c8a2eee363de6",
+    "size": 68862,
+    "xetHash": "acfb97e02b5426a9a1efb99b42bbbb28adf210906d8ac7a1fac6b1d47c2aa1d3"
+  },
+  "regivm__retailtransactiondata/Retail_Data_Transactions.csv": {
+    "sha256": "b71c5cff699bc7fba7f2e3369b559084032349ff021623e6e6353b9a4b97ed8c",
+    "size": 2633502,
+    "xetHash": "2cf7ceb544cecc95a1554ffe99d1b1f1154472c6eb63604510e02a7ae82e354d"
+  },
+  "residentmario__ramen-ratings/ramen-ratings.csv": {
+    "sha256": "24cae6482d3e3e8a144cb13e3f8fd16f7bc9281d367c4f3afce7bfc5fce38d9f",
+    "size": 158316,
+    "xetHash": "2ef0d76605e631d04905f7b3313db78cb7a2f6c0721b9092c4843b7b1ed75425"
+  },
+  "residentmario__us-veteran-suicides/2005.csv": {
+    "sha256": "3a4d2d81ae700a44f05241c0694b5149c5cc98752816decae635fb3188f145ee",
+    "size": 8282,
+    "xetHash": "55ce89453d05a66552d804045d4368c90cf68ab708864c5a7207e82d82409f94"
+  },
+  "residentmario__us-veteran-suicides/2006.csv": {
+    "sha256": "7ce47ad4aa715b3f1a7a93e2fe34978e6cbcb2810d92ca3d8eedd8333c51dd99",
+    "size": 8278,
+    "xetHash": "bfe22ce978262f0ce0927d886a197df46a34aade6da5710cf9787fea67e56263"
+  },
+  "residentmario__us-veteran-suicides/2007.csv": {
+    "sha256": "9d3016535990dc5c142ec98131499ec19c20893cb8870a4f1ac4b61e5101e9e6",
+    "size": 8479,
+    "xetHash": "dd4fa4a90e16d087569f5259616fc4ec3797ee21dbb5d67fa5db3b2fbd641163"
+  },
+  "residentmario__us-veteran-suicides/2008.csv": {
+    "sha256": "663da2d3ec7e1c2946c2d233435b8edb8a41c88d57e4ad33c0a9a6d1f55d77e6",
+    "size": 8429,
+    "xetHash": "40eaecd2609c540c45b3262e74139c674e39d836be5c9846c6c8da4c87affece"
+  },
+  "residentmario__us-veteran-suicides/2009.csv": {
+    "sha256": "522ff6fb5fef882482752817d7dae0a2536e4e05f36eff0fec887a8be23911ba",
+    "size": 8553,
+    "xetHash": "49c39149e4c890dd359c3877b35ea25b2e8a3ad29fc733c368cabae4e7212116"
+  },
+  "residentmario__us-veteran-suicides/2010.csv": {
+    "sha256": "0918860380eeb43717db20b31788854d855f3a1cc04a44c3b096975a2c893298",
+    "size": 8549,
+    "xetHash": "3c669c4aa541d7137cabd74aa0dfb8cbb2476b7ff022fbbaa5cbab0cb006296b"
+  },
+  "residentmario__us-veteran-suicides/2011.csv": {
+    "sha256": "aa5ca105afa4915477002e1819e7b79a6a255bdc931a11bc20a733a25ff222f2",
+    "size": 8461,
+    "xetHash": "e588df4564e984fecd12c465aceeab84dd1e8a19fc59addfac4dd53a8082c030"
+  },
+  "ricardomoya__football-matches-of-spanish-league/FMEL_Dataset.csv": {
+    "sha256": "0a48319ac25fa332f33b7480ee7bafadb2d07b98bd801f0d8a21258153172e09",
+    "size": 2449326,
+    "xetHash": "d41badaf48e1839708b84b5aab594015bb5cbcd7e8a166a1a18b7ba02d5875ae"
+  },
+  "rio2016__olympic-games/athletes.csv": {
+    "sha256": "c4cc59a36d6cfb8ce9c9b2800a267cb5d326dcf41b2173ac5aad11328715431e",
+    "size": 764969,
+    "xetHash": "09a7560afd0006970fab4ee8b6e2a6a03c0911dc9a46a725a5788ee94818cb8f"
+  },
+  "rio2016__olympic-games/countries.csv": {
+    "sha256": "cfb0f39a36b32029ab54fa7c322dbf67da770de04d707c2903fab5ff9499599a",
+    "size": 7624,
+    "xetHash": "f6e43bbe73702457c00135787fba85ebfa5f80d4437d851bf59d29ae1fefd657"
+  },
+  "rio2016__olympic-games/events.csv": {
+    "sha256": "c5aa436525cec53e7ac16e7208c6dc620f7d4672296f3dd1af1373272da6b67a",
+    "size": 21457,
+    "xetHash": "8e28901c5c21df2b7401b89a4d116fb910d7e0fcc4d20e2bf7db7560b9b1dd3c"
+  },
+  "rleplae__derivatives-trading/pred2016l.csv": {
+    "sha256": "de902b6141edd1978bfa49b843675008287a5b4d06fb236fc76e5f2216f41ecd",
+    "size": 914366,
+    "xetHash": "167a173ea46017e0bcad051d61f966897fbc035df9f1f042c5b992bd4aef224d"
+  },
+  "rleplae__derivatives-trading/pred2017l.csv": {
+    "sha256": "55f8e11fe0bcbeeb38f4df893cf6df06d28909db45e16bc07365561403072ae9",
+    "size": 208241,
+    "xetHash": "5a6b6204f789077fa25a391795051f3cfd6fd54982cfc1f6cdcd24588f4d81b9"
+  },
+  "robinreni__titanic-dataset/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "robinreni__titanic-dataset/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "rohankayan__years-of-experience-and-salary-dataset/Salary_Data.csv": {
+    "sha256": "fcd097de033ea757809930a6b71df0bb3783f45b72a2d068d988e18305308c2d",
+    "size": 454,
+    "xetHash": "6086635ff8bd8241018b3e5a8e63b3af3d4d39dc9ac50b00af893407007c1e29"
+  },
+  "rojour__boston-results/marathon_results_2016.csv": {
+    "sha256": "887061e47dbc0b34c9ac74df584ae8cfebf09facf0e64a891fcede9b6e7320a7",
+    "size": 4244383,
+    "xetHash": "e3de9de54b478ec1be9cc5189600009ff42e201bd67e28624352bd5cfbb3e0e7"
+  },
+  "rounakbanik__pokemon/pokemon.csv": {
+    "sha256": "d11af5a43aeb5a3661060f1eddc5c63ec4b4657ffe0a8018ba5aa6b260b4c97a",
+    "size": 160616,
+    "xetHash": "988774300755c293b650fe5a99032efd76e8de0c6a8612305189797823d6e7d2"
+  },
+  "rounakbanik__ted-talks/ted_main.csv": {
+    "sha256": "801c01b1f88181bce3dc1af7d4416df45d45f5729e6384eccb60368c00fabd6e",
+    "size": 7579795,
+    "xetHash": "6f0b15aeb42c953006dc585b6b744829f122ca4f6df185247763e67439ec28ed"
+  },
+  "rounakbanik__the-movies-dataset/ratings_small.csv": {
+    "sha256": "821795331fd974bbe7a8416f2a7eec2b548a485dedb47a073580b0a9a8a0a8d2",
+    "size": 2438266,
+    "xetHash": "0bb1a18924bc3dd2c00af31732dcb2705b6b151bb91aff922a31a1bdca4e1e41"
+  },
+  "rouseguy__bankbalanced/bank.csv": {
+    "sha256": "c25bf6ac8ef9e37119427fce9a32923baf57cb466ca27b34b2c930e88035d2fe",
+    "size": 918960,
+    "xetHash": "10bd711c74c79fe20213bdc3d10a544efd603b1d64e91d9644d8d769e3610578"
+  },
+  "roustekbio__breast-cancer-csv/breastCancer.csv": {
+    "sha256": "40d927b9cad1e434b92aab3fcbbc76207b7df98a1a31a42baf274847f68ce9b6",
+    "size": 20057,
+    "xetHash": "4093bc6686af9c9376fd5816967b598ed2f4c366e9e584b5a34b60f81a244785"
+  },
+  "rpaguirre__tesla-stock-price/Tesla.csv - Tesla.csv.csv": {
+    "sha256": "9c7d9740971efde65ada0e920831b1f49c51a5920e6b9dd76e92ca1eb7a3623c",
+    "size": 109953,
+    "xetHash": "c08829f74dd8f260461d1eba53f0f98d26f5b3b6b1691d9b26a178d424a7c0dc"
+  },
+  "rtatman__5day-data-challenge-signup-survey-responses/anonymous-survey-responses.csv": {
+    "sha256": "966ad0f81420339c33b9afdf62a55bf4de25e5055b5dabb390fc0e91a659dd0c",
+    "size": 121107,
+    "xetHash": "2a0b3a42a01af4441c5ead98b2fedb79ea6eaa1698549d66ee90fe18867d40cb"
+  },
+  "rtatman__animal-bites/Health_AnimalBites.csv": {
+    "sha256": "94b1b990e789e452e894f69049c4b1d7d112cd8c0a5ccbf8b082b3f5e11c6ad8",
+    "size": 691381,
+    "xetHash": "62a3cff7567601f647b3f1bf424e42c607446d3b5e64b43ee72676a30ee04af3"
+  },
+  "rtatman__chocolate-bar-ratings/flavors_of_cacao.csv": {
+    "sha256": "93afe97a8da5ca823e7b598d2866ef334b038aea7a28dfa179cc10660e0d5cbc",
+    "size": 127723,
+    "xetHash": "c12417a4807c8bd932a6b3c6e371c8462ec15ddee4109d4738722d6088092a6f"
+  },
+  "rtatman__did-it-rain-in-seattle-19482017/seattleWeather_1948-2017.csv": {
+    "sha256": "f2024bd654ebf3de1007882ae511f7f61ce00aac12dc450469938cfa3b928f78",
+    "size": 761976,
+    "xetHash": "78dbf8da9162e81b0d8fcf4af1a257125d50b27fcf243b13468bc41432938b89"
+  },
+  "rtatman__digidb/DigiDB_digimonlist.csv": {
+    "sha256": "c15165b176b13f13c75b17a34655a63f40aba70c4c6f91322186990e92be4947",
+    "size": 15354,
+    "xetHash": "a87ced67d71762a68f88086cca3aab0f07be72d64bbf21c5ab519fc091a9c3b3"
+  },
+  "rtatman__digidb/DigiDB_movelist.csv": {
+    "sha256": "86203b0bac0056e3ba3eb35f475cf4b7810098d37fade31d3ec6a74ae5dc78cf",
+    "size": 39386,
+    "xetHash": "e69b4c932f45349442c8d225f1e8160ee7396b66827cb69d7e1efab75563ab0e"
+  },
+  "rtatman__digidb/DigiDB_supportlist.csv": {
+    "sha256": "3bcf6cb69e98db0236e877307b0e322ab856440f2438d8bc2c14bbbbc807270d",
+    "size": 5158,
+    "xetHash": "20aa22b1f754d193319daa3d1559f3031551b3475818fa590c69cf44abe5b793"
+  },
+  "rtatman__ironic-corpus/irony-labeled.csv": {
+    "sha256": "11f4d0964bd9c5c8363de2920612f5d926a4e6b3a8ab9187da2c33cfc0fdd02b",
+    "size": 483759,
+    "xetHash": "e183f5710c2850bd8cab53c9ac3af28b99bef64fbfd56f79c1b5cf22a8ce1403"
+  },
+  "rtatman__lego-database/colors.csv": {
+    "sha256": "4766eb485ab9abac18fa75681400618d4d9aa3492ffb7da853bc4a36eb001cf3",
+    "size": 3533,
+    "xetHash": "83a95e8a27663678c27ed2fdc9cae98adc7360a57c619f860d8492bd56e51284"
+  },
+  "rtatman__lego-database/sets.csv": {
+    "sha256": "43001e019b112f0b5888044013a0e42cd77be4e69f438082cbb0ef529242bed8",
+    "size": 507514,
+    "xetHash": "a696869258feca9582d49cfd554ae0366957fb0b75157286fe571789dff5c466"
+  },
+  "rtatman__lego-database/themes.csv": {
+    "sha256": "7ca7076c216d8987779f1c4597dc6617c15564740cfe4867a9cbef6c8b547535",
+    "size": 11341,
+    "xetHash": "56ffdfff22bdef70628cfd817d3fd77713278df99c83b7bfd9d2c4f80e1a0c12"
+  },
+  "rtatman__the-umass-global-english-on-twitter-dataset/all_annotated.tsv": {
+    "sha256": "734c88deab0c13be493b0f01eae8e9369fbf85f634bcd667ced806e320253964",
+    "size": 1268243,
+    "xetHash": "ea1688cfe24c4a0ed87af6dc96f49ff5e65914a2409c72e3abac351215135049"
+  },
+  "ruiromanini__mtcars/mtcars.csv": {
+    "sha256": "b7d914b5d47c73b3ea5aab8e7298886d70c6fdf873087df0d4a382393f81065b",
+    "size": 1700,
+    "xetHash": "670787769046f5ef235928471b88c3523e7fb1c50e61772f2cb580518bfba428"
+  },
+  "rush4ratio__video-game-sales-with-ratings/Video_Games_Sales_as_at_22_Dec_2016.csv": {
+    "sha256": "4ad802a9e51792e7a96b84da4501e5f64c97484d937ede9441d2e1145c1d7b03",
+    "size": 1618040,
+    "xetHash": "811fb0c4091e06693f03a0a88d23a5b008e64dca685e96a128337dc402437327"
+  },
+  "sachinkalsi__haberman/haberman.csv": {
+    "sha256": "707605b02a104f5208b433234f8043c3b7a13555b10cce65dc1226bff789ba44",
+    "size": 3140,
+    "xetHash": "65335f2e3e4e91e42210c1fac542c054422bbcbf6bc226b2053412cbafec7399"
+  },
+  "sammy123__lower-back-pain-symptoms-dataset/Dataset_spine.csv": {
+    "sha256": "ca6c711621f5262464f1b14b158c9cb76e65cc967a9a06f94a7730b9946f2a79",
+    "size": 42534,
+    "xetHash": "cd07bbc3260682bcd0b6a045605e4df981058e3973395c77f27edd24f328520b"
+  },
+  "samratp__bikeshare-analysis/Chicago-Divvy-2016.csv": {
+    "sha256": "b65e9e393ce7ef04f9a62ac34f631feb8cc9cefc64aca2ef97959b08956fbeec",
+    "size": 9144427,
+    "xetHash": "cca6c8cb088c475bd2859b86be587c9a8c4e94050de9f9d74da9110fb0e936cd"
+  },
+  "sarahvch__breast-cancer-wisconsin-prognostic-data-set/data 2.csv": {
+    "sha256": "1425d9affa78ba8e53afc81d0ef8a19069ee10c4b21fe89b3cf514071b12ee33",
+    "size": 125204,
+    "xetHash": "54cb2157970c379f2f0da7b59e4198b083898903f24ff1f32af77c3c7c8901ad"
+  },
+  "sarahvch__predicting-who-pays-back-loans/loan_data.csv": {
+    "sha256": "91969386d42aa27a910a464b7987a9b225451282fa2934baf2c1afb9ef6480c7",
+    "size": 751253,
+    "xetHash": "08dee7914d8e9c9965f32bb422a73a257f55682eac2f55b62197c6cda5bae703"
+  },
+  "saurabh00007__diabetescsv/diabetes.csv": {
+    "sha256": "698c203a14aa31941d2251175330c9199f3ccdb31597abbba2a3e35416257a72",
+    "size": 23873,
+    "xetHash": "a9da109b0b2094587dc77b883fd1778f38f2a0e1cc69f9fc7021f7dfbe78acc9"
+  },
+  "saurabh00007__iriscsv/Iris.csv": {
+    "sha256": "600ac44f23c2e6e0ae37daac8ceb2baba4df963efa580eb31b3b576b28e34c55",
+    "size": 5107,
+    "xetHash": "c18b11083a90dd878bbabc1121fe54c6a6e080e42788a405a0fa7baad5b9f050"
+  },
+  "saurograndi__airplane-crashes-since-1908/Airplane_Crashes_and_Fatalities_Since_1908.csv": {
+    "sha256": "b796be21a2da99379ffa42abc80f61adcd5646b966083d8cab1a8bb1ac1a4bbf",
+    "size": 1595468,
+    "xetHash": "c7dd93fd103884d772cf301c3a1a357b06ec1ae3699823faa294316082e0af7a"
+  },
+  "schirmerchad__bostonhoustingmlnd/housing.csv": {
+    "sha256": "2382fadd49b76e0fbe0c168fa71381d892e56130a6c3b4a3dc14da4931dc2124",
+    "size": 12435,
+    "xetHash": "dbcee8354ec569937f0d6a052283ffa7bd74725a32b3a16e7af73798d8a5cc5f"
+  },
+  "seanlahman__the-history-of-baseball/batting.csv": {
+    "sha256": "a99b52328834cdee771c4ef0d38a6713305e60788e9982e013d6ad8e418f5476",
+    "size": 8940852,
+    "xetHash": "3c37474e6033ad174288215c8d4d467b0237c3e7a70078f51e6d518c60cb88a6"
+  },
+  "seanlahman__the-history-of-baseball/hall_of_fame.csv": {
+    "sha256": "08ac8232db80237bc19c085a93581d5c22fef479cf6c3b5ec3f4cb9110548644",
+    "size": 195601,
+    "xetHash": "80d904b55e7894a2afe5663bbfc0130e48f88ba49fb22f04e603a32b08ae7529"
+  },
+  "seanlahman__the-history-of-baseball/player.csv": {
+    "sha256": "fb6a713ff494b2a23182d458725b11534b037b948d46e034b28cd36a5f61a590",
+    "size": 2710164,
+    "xetHash": "fc61a964a1a29bd53179cce6d1a64a08bf395f4c97bada79d83fd807b2187ba5"
+  },
+  "seanlahman__the-history-of-baseball/player_award.csv": {
+    "sha256": "8c825b1b1becfa66ed733d3317e31401310df60b74608c836cdc1c47a35bc7a5",
+    "size": 240695,
+    "xetHash": "ec75ee52f6f7248885997381f4f4641efe49103861f6abd572bc05e162b747ac"
+  },
+  "seanlahman__the-history-of-baseball/salary.csv": {
+    "sha256": "fba6386716bc3d7225c0e645999ec08d6fb0e94fa2f15a0e126ce9618bca9394",
+    "size": 748975,
+    "xetHash": "20b0b667f6b9546021e2b1e8db9a95bac73e43e4c2227ab6cc68800a8f1d70d1"
+  },
+  "seanlahman__the-history-of-baseball/team.csv": {
+    "sha256": "f9c928811923f2b1f02949924fe5c696e0b316c651186b2db5e55e947081f9e1",
+    "size": 579644,
+    "xetHash": "89d4a3006cc618dd5414e874edbadcabc69a6eda2cc20254336c0747cfa471b3"
+  },
+  "sfu-summit__starcraft-ii-replay-analysis/starcraft.csv": {
+    "sha256": "a94d63cf8bc0171c2bc055f250bec1aa25e9c7e04180a31b7085d0194830d1c7",
+    "size": 544981,
+    "xetHash": "2acbaff76252b90c512bbe0b7dd71e32a147453214f366b4517c76037ba2a9f7"
+  },
+  "sgus1318__winedata/winequality_red.csv": {
+    "sha256": "e1c1ba61867d4ffb4238c020e8f2c425af262c5026ac771041bbd76706362ef8",
+    "size": 85743,
+    "xetHash": "62f0625ee863c3490d36e037d86d479ae80fa8089a85ee428aa167bbc6abdc61"
+  },
+  "sgus1318__winedata/winequality_white.csv": {
+    "sha256": "b3ed9c832e4f5c6cb767e14634f8fca0c9e433eecba8a6ce7ccc5202ba8c7890",
+    "size": 269129,
+    "xetHash": "4a559945f77b2fe603dc35a444e5f2865df8cbc563d1f32afbf648a371dac35a"
+  },
+  "shazadudwadia__supermarket/GroceryStoreDataSet.csv": {
+    "sha256": "00cf8bd2f3ccc477ea6dd5fb9e56d58557c41e1105d06bad43ed8da35ee36cea",
+    "size": 478,
+    "xetHash": "328827fc4252b1ba82f72bbdf29a05f656681466e9581b5c0eabfede76753e20"
+  },
+  "shebrahimi__financial-distress/Financial Distress.csv": {
+    "sha256": "a6a13dd647a5ed14f1aaade81d969f3c20a18cfd0b1a742f071840cf917ee14d",
+    "size": 2240427,
+    "xetHash": "886a78ad65d0d421ccb415d2b92bf9c38d25c8b44dea5b0292e2b579b8da7234"
+  },
+  "shivam2503__diamonds/diamonds.csv": {
+    "sha256": "fc2f171cc18eae2138d01dcca7179db3bb30ff047dceae4467a056d52133810a",
+    "size": 3192560,
+    "xetHash": "713d8cd89fe5534c20257be0e7c981d0402b5a4d178f01be643c684b40d850e0"
+  },
+  "shrutimehta__nasa-asteroids-classification/nasa.csv": {
+    "sha256": "55db00905e91f0019a418eb24c8ac0045df88f2224d80e0354edf424cf3518f9",
+    "size": 2425254,
+    "xetHash": "363cd6fe83e4c4c6979abbe57dccf03344e33ac07d185bc10e6200fa389834f3"
+  },
+  "shuchirb__ibm-attrition-analysis/WA_Fn-UseC_-HR-Employee-Attrition.csv": {
+    "sha256": "df7985d643392e2a09fd66a1833d9bb1fc4a6525ffd3934cb61926b4590201e2",
+    "size": 227974,
+    "xetHash": "210e60a40e6ad38d22bfa07aadaef40a9022abd7ba1c24f942af826b6ac8d9c4"
+  },
+  "shuofxz__titanic-machine-learning-from-disaster/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "shuofxz__titanic-machine-learning-from-disaster/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "shwetabh123__mall-customers/Mall_Customers.csv": {
+    "sha256": "293887b3a8de822afa42629d01c2679006adcc8269890b19eba1ff8ab4a49075",
+    "size": 4286,
+    "xetHash": "57f85e45479c007c5b73d8db8469b507c3db900b6a4d4cd4baa9df24d9f98cd3"
+  },
+  "skosterin88__test-dataset-for-titanic-competition/titanic_test.csv": {
+    "sha256": "5c78320a80dc159b35c408363be46a5d93f078183d539db75ee42a796d6a4e95",
+    "size": 28210,
+    "xetHash": "f23fe29caa7b773a0914509db90db5a5a26d27c6a6f273c182ca61a3586d2d2f"
+  },
+  "skosterin88__test-dataset-for-titanic-competition/titanic_train.csv": {
+    "sha256": "4a437fde05fe5264e1701a7387ac6fb75393772ba38bb2c9c566405af5af4bd7",
+    "size": 60302,
+    "xetHash": "87e197742766c20526eb544a9722453d970257878dbd1736ba029a2ca88d8d37"
+  },
+  "smithsonian__volcanic-eruptions/database.csv": {
+    "sha256": "f6d8352566621e7d0d887cb0c386351c5f7747735c790fa4c5680343f14cae06",
+    "size": 259712,
+    "xetHash": "86c1ebeb0b67b67962f166953fc207d6f69c846e80e1f62659b2707010f1719f"
+  },
+  "socathie__kickstarter-project-statistics/live.csv": {
+    "sha256": "0721295a69449bbd8f5afc986fb5a4ea186a53c9089e81d5837d3eb91af788ac",
+    "size": 1264912,
+    "xetHash": "f776e054fc1576a5e6ad70f71cdc5d468a9e692a90ae50f22a84f66badf28751"
+  },
+  "socathie__kickstarter-project-statistics/most_backed.csv": {
+    "sha256": "93afd76579d0d6fee2524f552d352fd58154af4157dee829bf8d75f86193c05e",
+    "size": 1811629,
+    "xetHash": "34d6af45d316f4402088e09ebf2363d9c9434be78acd45aba4377d3df456bff4"
+  },
+  "sovannt__world-bank-youth-unemployment/API_ILO_country_YU.csv": {
+    "sha256": "5d6d624f2df268486b1a9895e80ced02278250f0d123c3045be25122d402a263",
+    "size": 17145,
+    "xetHash": "ada5922646c8912d4a50de47af67187c73d36a933bf2f5a73488d7506c4d1e44"
+  },
+  "spacex__spacex-missions/database.csv": {
+    "sha256": "102bc0e93394b36e6c7433b46a326200f92b37a7e5d4884cbe1b3d412385a7d7",
+    "size": 7610,
+    "xetHash": "480325871143d0e3ac6b1c476b278561f4398488f88900e1c40fa5fdcc88b8e8"
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile (1).csv": {
+    "sha256": "239f720c886c578ead655441652c18d6f2fc8c520455585bd0be0718fc43e3f2",
+    "size": 3239,
+    "xetHash": "4f8ebd4023fbb348e402ee6374ae61962490adf73f6134c5f735a391652ec172"
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile (2).csv": {
+    "sha256": "23d8525ed6df4bc47fd1697d35b14c0297f0637ce33f074dda7dc14505b0b106",
+    "size": 7422,
+    "xetHash": "c2807363fa391b5c291b17e62254b857222bda907a818b84ed6bd9bd0b384050"
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile (3).csv": {
+    "sha256": "64d7977d06db5eaf542964f35d63bb9a59907d849f3697e4a061e7ed400535d7",
+    "size": 10865,
+    "xetHash": "2a54f02c523189acb7ff97084f3d0d9928ec7db5e52fdfb36fa4ebdd88716e5b"
+  },
+  "srinivas1__agricuture-crops-production-in-india/datafile.csv": {
+    "sha256": "c8f5320ab077b6181f2bb2cd9b01f73bda02d0c6cc158beebdb078c9cf117341",
+    "size": 812,
+    "xetHash": "06d4ae43265733640c34da6957a638f5cbd347b044e83949b0006ca3e89a02db"
+  },
+  "srinivas1__agricuture-crops-production-in-india/produce.csv": {
+    "sha256": "8502468c48f1e85ea9e08586a5f99804d80414c1876afdc43b09680b1d864eca",
+    "size": 82658,
+    "xetHash": "346b1acb4785a33b9f2a24ca125083480b07cf5d294f225601f40919b14d48a8"
+  },
+  "starbucks__starbucks-menu/starbucks-menu-nutrition-drinks.csv": {
+    "sha256": "38817c7cab6559ae6a0ccf6132936eb492355c75b64448fb13f4f94252f73e88",
+    "size": 8523,
+    "xetHash": "c3a21ff059ad1f8b58d6cc822174692ab5077eb795feada38a5e6978c35fa636"
+  },
+  "starbucks__starbucks-menu/starbucks-menu-nutrition-food.csv": {
+    "sha256": "dfd466041b716c6a63c71e73e407effd6951a9a4e34e745a685e71f9b9b05023",
+    "size": 9862,
+    "xetHash": "22dda2c4eadbf0d358e944ad40d93917620b7d4d618674d88979d0d8ccf6db02"
+  },
+  "starbucks__starbucks-menu/starbucks_drinkMenu_expanded.csv": {
+    "sha256": "ce0328972963c15c6fef5c7c1f142ed2ec9f46f6d5549352723996edf69ea368",
+    "size": 26898,
+    "xetHash": "aaed0cd898b31ee93a48020e009b113cdb4303eb5abd0f4bc96b60cf2e971a5c"
+  },
+  "starbucks__store-locations/directory.csv": {
+    "sha256": "0f5db6ce1437caab78fb08d608396de2945965c3c85a0e8aa5b441bb7acb5b2d",
+    "size": 4111462,
+    "xetHash": "366e1a302522af1da180e25b03358632c21332ae7a0c7a5c89dc3ed7bbf7d535"
+  },
+  "stephanerappeneau__350-000-movies-from-themoviedborg/spielberg_awards.csv": {
+    "sha256": "5eef757e858b10318c4bbd624c5b554edff53de286de4450f09a7a8efc611b4a",
+    "size": 27550,
+    "xetHash": "372753e493db4f1c53409636010a8d074e600ec3ff08b6f793cee2aae84e7958"
+  },
+  "sudalairajkumar__indian-startup-funding/startup_funding.csv": {
+    "sha256": "03823824b982e814c10df9ccb8b7d811726b91d5fecf8eb846d4889e5f354890",
+    "size": 425801,
+    "xetHash": "ce673f5d9c070837772ae396ad4d56572e629895197f71b100697c8541e55dfc"
+  },
+  "sudalairajkumar__undata-country-profiles/country_profile_variables.csv": {
+    "sha256": "60bfe5d6105f3c099e862d9ba841f8bd35b4ef52b34077a13ba6d4be4c45ba1f",
+    "size": 70182,
+    "xetHash": "e06b3b9dbd533bad402f286efeb0fc4c83c0e4ef8bb65cc341e4243b4f804ce1"
+  },
+  "sumendar__telangana-hospitals/Hospitals.csv": {
+    "sha256": "0f859f98c7c0edeb552d2d73a3d25f14081f1999093f3f5d045fbb1f6723eb68",
+    "size": 1655,
+    "xetHash": "c91da87a6530ff74d2bef7f750b1564fc01fe57f65195e5bbdb9800f739e5a3a"
+  },
+  "sureshbhusare__titanic-dataset-from-kaggle/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "sureshbhusare__titanic-dataset-from-kaggle/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "sweetyparmar1__titanic/test.csv": {
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2",
+    "size": 28629,
+    "xetHash": "a7b5044fee672c22c9c81dadaf7fdee9f4258e99425a3a9296f81313fc4938bb"
+  },
+  "sweetyparmar1__titanic/train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "szrlee__stock-time-series-20050101-to-20171231/IBM_2006-01-01_to_2018-01-01.csv": {
+    "sha256": "21ac5471fa68f438dbfc8bf2a9588816bbbdc6cc92e9f119b453459b54103219",
+    "size": 153466,
+    "xetHash": "51a564aba21a7558ee288bc77995512ffebb922ef0e12dd474582bf2599686f2"
+  },
+  "szrlee__stock-time-series-20050101-to-20171231/all_stocks_2006-01-01_to_2018-01-01.csv": {
+    "sha256": "a363163f16a65c5e87b9c9899d095fdf242acf51592dc3973da2151ee6e4cb10",
+    "size": 4572477,
+    "xetHash": "1852c1e72f1c1926e57ac20808d8063a19008de067694bbf2594fbada73b9d3a"
+  },
+  "tamber__steam-video-games/steam-200k.csv": {
+    "sha256": "2464a568e9b6b007d13d34e2e3a6c8de00e5e7443f4913155f365aaa328c2874",
+    "size": 8958107,
+    "xetHash": "bcd159e339dd4d8705b77020c6f0c0a6951722856f75fadded571ea55c8e85b6"
+  },
+  "tbyrnes__advertising/advertising.csv": {
+    "sha256": "00f638aa4103ebf52935d3a62a60328100cc02a8111ca2b4769b4b3596f498f9",
+    "size": 107424,
+    "xetHash": "15786c3073c1b7ee0928ceb380ef141eb6f3b02d6c311e7394554ce8b0a557f4"
+  },
+  "team-ai__bitcoin-price-prediction/bitcoin_price_Training - Training.csv": {
+    "sha256": "eaf1ce4e2af83834966d0b9cf39ab7ee5a72e396e18b5e1dfaa5236668205d07",
+    "size": 111221,
+    "xetHash": "a53dd2368a45f449dce56d904e6f9f18517d87ceb950d7477b86781f28432d8e"
+  },
+  "team-ai__spam-text-message-classification/SPAM text message 20170820 - Data.csv": {
+    "sha256": "1f0573aa3e3e8f5b37a753a454058a9ef9ebb981bcabeeb7ef43cdccedaecf29",
+    "size": 485702,
+    "xetHash": "66cfebe1c84fa5fbcbe9e2a4febf4c51d8e2fb5d418481d36145c82918c33145"
+  },
+  "tedllh__titanic-train/titanic_train.csv": {
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+    "size": 61194,
+    "xetHash": "af11bf1851182c838358128ce326fe11d37619e39ccd93dd9bd8733f6a289419"
+  },
+  "terminus7__pokemon-challenge/combats.csv": {
+    "sha256": "a6cbcbb85c542f347db579f6d22dfd7fb7bd674cff7670517c16cc266bf00753",
+    "size": 580587,
+    "xetHash": "9a36df4e31e7c07ec7ba4af6a2a1926c15c94099c19f7d30d2540f894b9c5d21"
+  },
+  "terminus7__pokemon-challenge/pokemon.csv": {
+    "sha256": "b5eed9715c8350367a1075cdb380bbdcc6793fafae2596954ec2e0186c6c0a97",
+    "size": 40454,
+    "xetHash": "46c2114b32d153b1bb22ea767acffe11263c9394c3bca852d113b09634fa498f"
+  },
+  "terminus7__pokemon-challenge/tests.csv": {
+    "sha256": "4a82760f2ea4fafca0e619f4850c9efec968112d9e77c40b72bed3efc68dd2df",
+    "size": 77342,
+    "xetHash": "d133d6dcd5e6065602421f66a3ea4cbc209497833fb91dc92f2b76b5883ed98d"
+  },
+  "tevecsystems__retail-sales-forecasting/mock_kaggle.csv": {
+    "sha256": "e511e8ebd70520f25adaa92778e5fe581d65c3a3ebfb165391c8ff207247c4a2",
+    "size": 22230,
+    "xetHash": "c11a1ac25a5f5525adeb6eed1c0c4c05486e06189ecbe590b2bba3f7aa86e803"
+  },
+  "the-guardian__extinct-languages/data.csv": {
+    "sha256": "26b55da75fc5a567a974c2c97b0a3f65a951def69da4875ac69696b3dabd0b9f",
+    "size": 754406,
+    "xetHash": "eeb0b69b1f952ca351b7b51f4b970c348912c872f87c30a376d75ecf9944604f"
+  },
+  "the-guardian__olympic-games/dictionary.csv": {
+    "sha256": "6d0110e12351c36d283329a10cd25faa7a4f461c28a7888f54f1dd4b9a7661fa",
+    "size": 7624,
+    "xetHash": "dde49e514ef7f2a7dc3aae1347d7b00d634041b36585ef43b0c2f1932b851a22"
+  },
+  "the-guardian__olympic-games/summer.csv": {
+    "sha256": "c7ff9b00f62a46a434634fa6c957ca15ed0acf7ca78a8c1f595e8eeb4b70ed8e",
+    "size": 2573921,
+    "xetHash": "9e507a018878d0bcd971cfeb63cdca9605d34d465a947142fa710a7f537f3ff4"
+  },
+  "the-guardian__olympic-games/winter.csv": {
+    "sha256": "b8b2b5aeac52a6deea765769d7473b89e7d486ccfe1d1f40614a89dbd0d75e1d",
+    "size": 466225,
+    "xetHash": "e777b3f9ebe7229a19776ce45eaca490330362b9ab5663b558f2a5bddfe789cf"
+  },
+  "the-guardian__the-counted/2015.csv": {
+    "sha256": "ab63a4460d4c5e5beaa11940b35d03c49bc3a4f4723fe08b8d61e15d87772a50",
+    "size": 174622,
+    "xetHash": "e85b8de32cb56d8b040694dd497a36574969a62ff64e4878ae5ed1f44833a0aa"
+  },
+  "the-guardian__the-counted/2016.csv": {
+    "sha256": "52d00af73b46d96d39f3f8fe1b45f622fb84dea4654a01620cd1dc733cfae34c",
+    "size": 166152,
+    "xetHash": "55c2c57f6230ccbef2beedbc3261fc624ca8e10848ab9a579af7f56d62d87dd0"
+  },
+  "thec03u5__fifa-18-demo-player-dataset/CompleteDataset.csv": {
+    "sha256": "b1018e12bea62c715bf09ab838cfa8512ef1e7afcb970be173237117257f84b1",
+    "size": 7695093,
+    "xetHash": "df8192e2624ad5bf13f517c83904d361c958ef45da3d71d270f4368d5b81bdee"
+  },
+  "theriley106__net-neutrality-accountability/nnDataSet.json": {
+    "sha256": "3ad546dafe456ff0a3550174fdf1b410460ff201ec3c7a723c747a0ff8ab00a8",
+    "size": 73080,
+    "xetHash": "02738b8e8a1add1cc74bb06ad4d8e034eae413ad065786003b2d5f31b2aed317"
+  },
+  "timemagazine__magazine-covers/archive.csv": {
+    "sha256": "4176281b042b19248039d9f4e457a41f8fc64010455086ea6e96fbe77916e101",
+    "size": 11686,
+    "xetHash": "a524bd6bac86a1fc232daf0d5c2722199946f350a274d1d902f9849b9e57738b"
+  },
+  "timoboz__migration-nz/migration_nz.csv": {
+    "sha256": "20b8992b40fa46fbc6b76d445ea7e4364a9d88e25a35068e05e42c07be535cfd",
+    "size": 4110616,
+    "xetHash": "98bb3441023dd6c724536e0869b1acafbe281323ef2295f196cafb98076829e2"
+  },
+  "tmcketterick__heights-and-weights/data.csv": {
+    "sha256": "acf9a57dc14f12ea89cf19efc515893f49b2be65405cff608be3fe758c68e3dc",
+    "size": 189,
+    "xetHash": "b805d210f49f09873f74d694808d0fdcf54ec0095bffbc3ca8e451e1c701b786"
+  },
+  "tmdb__tmdb-movie-metadata/tmdb_5000_movies.csv": {
+    "sha256": "1e0584a8dd374120e4ed4f2b81f0d2bd0eb95a554708e4a350d00ed5c46d2825",
+    "size": 5698602,
+    "xetHash": "f9a512cab76ff8ea08bf9556c6b7e1165e70463ef37dedd6dd20f7ba2cf57dcd"
+  },
+  "toramky__automobile-dataset/Automobile_data.csv": {
+    "sha256": "2c7c43bd00c53112d7766dd825b986b57aa15a0450815ef568d60216fbe5e587",
+    "size": 25070,
+    "xetHash": "429a7e6103e92eb6c5f36bb2d2f2cf8677a2a6ddd0e632d83d6ab89e837dc0c4"
+  },
+  "traceyvanp__airlinefleet/Fleet Data.csv": {
+    "sha256": "4b28c2d3586b7066e1e4f4724ac752cc5adcf7c2b431c5e3b2ff1a7be6dc12fe",
+    "size": 102267,
+    "xetHash": "e8a71673cbbfdd232774011889a17b0daec17ae18d0ecbce60b84d3217e376fa"
+  },
+  "txtrouble__carbon-emissions/MER_T12_06.csv": {
+    "sha256": "30f36d10ba9a56d0a610a29b6bba2eeb819d93457d33128ab3d950f1fd3764f6",
+    "size": 627195,
+    "xetHash": "d8d5041ec29284608d2ac12577a2bcdcb943463ae800da9c4f37482afec28a0e"
+  },
+  "uciml__adult-census-income/adult.csv": {
+    "sha256": "250e154ed75714ae57a564926d66c6319cd6aac1bcd32774cc76841a88d74e53",
+    "size": 4104734,
+    "xetHash": "4265d145ccb17aad02608b85716061c0b46d02bd483093fc2376eee4ee045f72"
+  },
+  "uciml__autompg-dataset/auto-mpg.csv": {
+    "sha256": "09a282cf12c7ab4ffb517b496b0dd1a8bac6e95977178cc7832c32044c32c3f6",
+    "size": 18131,
+    "xetHash": "c7729b264b4772762afc762b4b88e62c8b58490b224ee230b27e5fd37b568ae7"
+  },
+  "uciml__biomechanical-features-of-orthopedic-patients/column_2C_weka.csv": {
+    "sha256": "68dbc717da24e95c387cafcb634c8991d4b24ce3efef7b20b30b80a09c417fd0",
+    "size": 24961,
+    "xetHash": "cfdf471d6e85e91fdc93bb2db480780c9aea5cc7f69267bfa93fb1b6b711ccb3"
+  },
+  "uciml__biomechanical-features-of-orthopedic-patients/column_3C_weka.csv": {
+    "sha256": "40367d7f5489337c44b0448645ec858f65054f137e979d48d42aa5316b90217c",
+    "size": 26183,
+    "xetHash": "0b167a6971159a031927e9f7ca8a74d8189ef44838d3960bb6b88c5db005eb01"
+  },
+  "uciml__breast-cancer-wisconsin-data/data.csv": {
+    "sha256": "1425d9affa78ba8e53afc81d0ef8a19069ee10c4b21fe89b3cf514071b12ee33",
+    "size": 125204,
+    "xetHash": "54cb2157970c379f2f0da7b59e4198b083898903f24ff1f32af77c3c7c8901ad"
+  },
+  "uciml__caravan-insurance-challenge/caravan-insurance-challenge.csv": {
+    "sha256": "34abbf5d619e14ab01eb3d8c3c02cd936d4ba756ad999d32ccf149ffae258f3f",
+    "size": 1762896,
+    "xetHash": "3fac753095fe8b9753811140cec25788daf7c396c286c0a8e0bc7718e7754960"
+  },
+  "uciml__default-of-credit-card-clients-dataset/UCI_Credit_Card.csv": {
+    "sha256": "a0f0ab49d6326671d6cd83be5c88dcf18007025fe9a53ecd699119c871176ca1",
+    "size": 2862995,
+    "xetHash": "7d347be1e85f343c155082605f984b75cd9b6d2a3cde8f340c257e83ca5cf98c"
+  },
+  "uciml__el-nino-dataset/elnino.csv": {
+    "sha256": "0eb6757625aa92fb1dc2c0cacdae57e88854bd58b64ea6c9da6d244dc2b788c1",
+    "size": 10068291,
+    "xetHash": "2e83e0ece804c56a1742ef3f5264f0093fac93f630c17d7c2188bccb5f1f53af"
+  },
+  "uciml__german-credit/german_credit_data.csv": {
+    "sha256": "2b129ca0157266a6439be4fdcc908b18da16261625465d22a7f6f7f1a51d3886",
+    "size": 49689,
+    "xetHash": "d8f9d02f31258612d9dd012bf0b6b33a7d5a3a2cd6c6ccbfde91c6dc56124a90"
+  },
+  "uciml__glass/glass.csv": {
+    "sha256": "1be3d7514e883752c32b4467be2aab04b19c695c3677e7fb26aabb273e705066",
+    "size": 10053,
+    "xetHash": "f5d3449b6983bb45eafae67e2532ec0a17c90ef36a9c0f5f9c86e6cab79196a2"
+  },
+  "uciml__indian-liver-patient-records/indian_liver_patient.csv": {
+    "sha256": "b0deaf3f8b1923a7a8bca4c5c6bd93f0db74f571c40675b7043fe88f3f7cd4fc",
+    "size": 23930,
+    "xetHash": "b22ef456c3384e8d2918c5b15590a5f431fe71986f2cefbd7ae38bb204c16295"
+  },
+  "uciml__iris/Iris.csv": {
+    "sha256": "600ac44f23c2e6e0ae37daac8ceb2baba4df963efa580eb31b3b576b28e34c55",
+    "size": 5107,
+    "xetHash": "c18b11083a90dd878bbabc1121fe54c6a6e080e42788a405a0fa7baad5b9f050"
+  },
+  "uciml__istanbul-stock-exchange/istanbul_stock_exchange.csv": {
+    "sha256": "5c81150476038792b8326ded0f33457217248292d87230ea850a7f381beacb84",
+    "size": 63545,
+    "xetHash": "22c7d8e5681ecb9d54f4799e3b6867dac1bde5b0ff85d1d33c3b855b5263f46d"
+  },
+  "uciml__mushroom-classification/mushrooms.csv": {
+    "sha256": "f0284c7a4210c4b0793713de9c45841d66f9bb27f6408f8bfedb6b34e6d6f53c",
+    "size": 374003,
+    "xetHash": "50887cd21cf9e41a725bf1a0e532623df9fe63014f463b07b773c05f2d5d4d63"
+  },
+  "uciml__pima-indians-diabetes-database/diabetes.csv": {
+    "sha256": "698c203a14aa31941d2251175330c9199f3ccdb31597abbba2a3e35416257a72",
+    "size": 23873,
+    "xetHash": "a9da109b0b2094587dc77b883fd1778f38f2a0e1cc69f9fc7021f7dfbe78acc9"
+  },
+  "uciml__pm25-data-for-five-chinese-cities/BeijingPM20100101_20151231.csv": {
+    "sha256": "12bc0dc800e02a2c11b79c29a246c3a55d8b9516145cd870b3c33b48521f2523",
+    "size": 3173618,
+    "xetHash": "bc654190c290e5c6c921b20f64d1e2a8010800115ebb3d23310e387c2f2699b2"
+  },
+  "uciml__pm25-data-for-five-chinese-cities/ChengduPM20100101_20151231.csv": {
+    "sha256": "bcba1c9e513a2f0fa89101822a5a565a7640a4a221ec62c089173237f5d72a9e",
+    "size": 3005479,
+    "xetHash": "308ed2ca68955864b11cfa4bb5a653127eb2406e87de334467c77f37dd64b5f7"
+  },
+  "uciml__pm25-data-for-five-chinese-cities/GuangzhouPM20100101_20151231.csv": {
+    "sha256": "72ab8389d9967ec32a6d2206cac9275552f81d849200714081359cb3442dfc72",
+    "size": 3351419,
+    "xetHash": "fc186297e54f120dd3bdac4b95520b3c6e401591fbc9b355b31e7ad3b267cc65"
+  },
+  "uciml__pm25-data-for-five-chinese-cities/ShanghaiPM20100101_20151231.csv": {
+    "sha256": "49258afcca08ca1a5c76379c31a439cc0179f53371842f14fd6ee6127ebffc14",
+    "size": 3044776,
+    "xetHash": "21d1c6175bae96d9f42e216c168e8d755801c56331a10d403fa8d645558e9624"
+  },
+  "uciml__pm25-data-for-five-chinese-cities/ShenyangPM20100101_20151231.csv": {
+    "sha256": "3d5a694492b22e4c2405230c1e5dff8d55726a468396b02990302f8312e42046",
+    "size": 3040703,
+    "xetHash": "5f2a25a0ce23a75544dbf56fd50af9ebe5df9f1927ebd935d332755590851a16"
+  },
+  "uciml__red-wine-quality-cortez-et-al-2009/winequality-red.csv": {
+    "sha256": "d6a0d9bd24806944818795f22500c46cb6424cbff517aacda36595d3ed9b2daa",
+    "size": 100951,
+    "xetHash": "0df62c47eb01833e2e2c42a6df0656c0411ca71874be140d15c7d68747eaac6c"
+  },
+  "uciml__restaurant-data-with-consumer-ratings/chefmozcuisine.csv": {
+    "sha256": "70fb1c59250039f00792b49d1c38e64c424935288f10564c463797dc828d533a",
+    "size": 15214,
+    "xetHash": "c9057bf68d867f82a6970ab75f762109edb795fd62643f3e312e7c9cb3227e11"
+  },
+  "uciml__restaurant-data-with-consumer-ratings/geoplaces2.csv": {
+    "sha256": "4eff7a908fd21a95a6058fbecf6143ebda31bec1ff5b726d9a23a486d6eaac5c",
+    "size": 30250,
+    "xetHash": "acdee91727dc51b587c74e7408baaef9107449af9f6aa3640335f1e52a98dece"
+  },
+  "uciml__restaurant-data-with-consumer-ratings/rating_final.csv": {
+    "sha256": "fc994ea4e872365fc63e7f0bc970b36f86edeb4e80218d6a674a3d0e51181901",
+    "size": 22108,
+    "xetHash": "4b279cb2d3e294bbcefe3ecddfee0f06a57129025edd8df0957aec461328fa9f"
+  },
+  "uciml__sms-spam-collection-dataset/spam.csv": {
+    "sha256": "440e6ea9fa825578abfdd7b7932ef8393d72ef86c0c33f64676705ce40b1dfc2",
+    "size": 503663,
+    "xetHash": "cb7c55239829bef42c8ea78fa3497cd8b83a471b92404cbd672d394873bc3f3a"
+  },
+  "uciml__student-alcohol-consumption/student-mat.csv": {
+    "sha256": "659f3984643c2def53ba5e49f551c6ce3657039f9c25306cacb8f43b818a5190",
+    "size": 41983,
+    "xetHash": "63d7f80d8a4bd84c0eeb9497591159c995a00965556a75e22cba02af70b544ac"
+  },
+  "uciml__student-alcohol-consumption/student-por.csv": {
+    "sha256": "3fb408fe4b66d4cdb90ad4ec5e3fb6de94ba662d0471a3d46c03da483069f76b",
+    "size": 68558,
+    "xetHash": "cdbba878e125a7725cf714ef7a3c08031a5212fa368dfd953a8fa151783fb8b9"
+  },
+  "uciml__wall-following-robot/sensor_readings_24.csv": {
+    "sha256": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+    "size": 875878,
+    "xetHash": "94e94f9a24303d6a5aee14d514bbb172b3fa43d897cfd08e152ef3693d922904"
+  },
+  "uciml__zoo-animal-classification/class.csv": {
+    "sha256": "0aa90c23323451f1f221c9c45ec49a708911dbe4aafbdff71ad806d652b98439",
+    "size": 963,
+    "xetHash": "e5179253fda232223bb0ad0a1cb923ea3e8c4a57066499cc301d854bea0ad3b8"
+  },
+  "uciml__zoo-animal-classification/zoo.csv": {
+    "sha256": "f5337c3e63b6a67294bc8a6d3fa7f242aaecfc6997a821d5b5c269fd71cc5ab8",
+    "size": 4368,
+    "xetHash": "40f1ab06b1448bdb71c96699297152778f976bd87eacd4f6bded17f075413800"
+  },
+  "ucsusa__active-satellites/database.csv": {
+    "sha256": "e6b5645b06dd65fff282bc94d1376e19ac58b432a1f11b7bfe1e6399c874804c",
+    "size": 344472,
+    "xetHash": "fe5437462f4a1fcf1443925dea235d6671f339355e4f1862ceb4ef95f9084533"
+  },
+  "ujjwal9__credit-card-applications/Credit_Card_Applications.csv": {
+    "sha256": "e18dc564472ce77c1fe0e189492dc0bf3436ea05b5a00740a35c73899ea9572f",
+    "size": 35641,
+    "xetHash": "2cb133c7daa08189257091b8d7f44de1827a4b321b8d2057772523a3f35c933e"
+  },
+  "umichigan__world-religions/global.csv": {
+    "sha256": "118f88c0bb2647fb545334d5f91c42759acaaf95301ee2538a0bb56b6d1a53cb",
+    "size": 9415,
+    "xetHash": "c6114079d2877467efc818915f4619798c97a576b64ca7c4c6abf5e37148ffa9"
+  },
+  "umichigan__world-religions/regional.csv": {
+    "sha256": "ffb163f9aff82849e8cc4c69437f015051092daefa233abe910ca30531812a5d",
+    "size": 32725,
+    "xetHash": "faf17ae95b4636d2e29eb36ccc05f77444ea11d77fdce52ad63b3aa4ba09b016"
+  },
+  "unsdsn__world-happiness/2015.csv": {
+    "sha256": "d79be64d11b4e36159242055e028e29ee6b4c3da6838e62d7a925bdde26eab5d",
+    "size": 16557,
+    "xetHash": "c11422f5aab8c05c95bddc0a73c43e4744f8bc3a2da838dbd172c2c7e2fbb678"
+  },
+  "unsdsn__world-happiness/2016.csv": {
+    "sha256": "07da808a7f9f5a57366d09746f3be94f9223a8bf6b8b2af749988c3053f76f49",
+    "size": 17132,
+    "xetHash": "3bbafb5519d6cb17634ba0473c0d44dc8f801fb2d423925b66fe8392f2cd9019"
+  },
+  "unsdsn__world-happiness/2017.csv": {
+    "sha256": "94c0137c411ed8c689f75bee2dfe62b677a182a797a804d071e9b581fe0f2fa6",
+    "size": 29536,
+    "xetHash": "800c041655fffdb1c75972442d27a78c7d7dfb30029a1759877aea11cf2d45b0"
+  },
+  "usda__a-year-of-pumpkin-prices/atlanta_9-24-2016_9-30-2017.csv": {
+    "sha256": "b488c62f5cad45005aefd270947a9b0984655a97eb3e72d8ec1be15c28af9580",
+    "size": 5983,
+    "xetHash": "2d83d2c6cabdfce49b1de82107bd0d6c5d8d99fde8971b750db6dfea5eff715a"
+  },
+  "usda__a-year-of-pumpkin-prices/baltimore_9-24-2016_9-30-2017.csv": {
+    "sha256": "273384e270f563f457a557da4a9b3bbea9be4f6e07da465d436a0d4c060eb214",
+    "size": 15701,
+    "xetHash": "2122543fd4c86275f5339243dd00dd4756694c4d02f43c06d2c150bc4e313cb4"
+  },
+  "usda__a-year-of-pumpkin-prices/boston_9-24-2016_9-30-2017.csv": {
+    "sha256": "b47e58526695bc98d679e6236c3213300ac70c1a5e790fedcec8fcb2db62a2bf",
+    "size": 37915,
+    "xetHash": "f7328fcf0da382e7fd0c3c0d4cc3d65b7bd6da67a6f0799cec8b4509b977ec2c"
+  },
+  "usda__a-year-of-pumpkin-prices/chicago_9-24-2016_9-30-2017.csv": {
+    "sha256": "32361f250fdb192f3b8dc6ae4c5fc72a57984bb8e093bd885b43a3676f831cc0",
+    "size": 24993,
+    "xetHash": "64f8e70eb75b8b14b235f9f10dfb91d6503102608db0c27f3395f383ba79902d"
+  },
+  "usda__a-year-of-pumpkin-prices/columbia_9-24-2016_9-30-2017.csv": {
+    "sha256": "2e6f11b6b36c886ff5d236300d6d78c5a6b2ba3eb70bff1446f0f289e1d00778",
+    "size": 28309,
+    "xetHash": "d987da28d5beefed97def66e51e036a4c007e5334c750f407350087ccaafff9b"
+  },
+  "usda__a-year-of-pumpkin-prices/dallas_9-24-2016_9-30-2017.csv": {
+    "sha256": "ba17ee59150b30acb426b2c70f4b57e4644ce368f9eed5e177b5924adfcc8130",
+    "size": 12958,
+    "xetHash": "e3fcb05351acf748ed5b828eff79cc1440e704e00d1782cefefc700c6c98f5e8"
+  },
+  "usda__a-year-of-pumpkin-prices/detroit_9-24-2016_9-30-2017.csv": {
+    "sha256": "3fa11cc1ac15fb142d4ea14fb62ad273938ff8951aa55da1a22e22c655a00f37",
+    "size": 4601,
+    "xetHash": "532b1fc8e964c776071e534ee8e2d4f4768b89f40669ddf1532b04aa56a38d27"
+  },
+  "usda__a-year-of-pumpkin-prices/los-angeles_9-24-2016_9-30-2017.csv": {
+    "sha256": "ba1743fd9ed7bfae3f589e2ef6cf81351093548b3cefd77d164e79d3a29add91",
+    "size": 8176,
+    "xetHash": "bd1fe4c4222af6da992e4588024cc36d99427b1ded2f9fe6b7f2099030bf159d"
+  },
+  "usda__a-year-of-pumpkin-prices/miami_9-24-2016_9-30-2017.csv": {
+    "sha256": "f053672df6e5bf8bf2d53a88a208ac0354a49b34bb4e402a44fc37b4c29bb58d",
+    "size": 537,
+    "xetHash": "c79dda8bb2be1500d283cf377b88936860bc13c5bb0da525f4aceecb3054b68f"
+  },
+  "usda__a-year-of-pumpkin-prices/new-york_9-24-2016_9-30-2017.csv": {
+    "sha256": "64e2d7576db5d6be6db5b775e8b982eede78621eb1997c65cb20053ad8d559c1",
+    "size": 11875,
+    "xetHash": "2fe1b444c300030d4da82cfdaf9097fdbac4a545689c1a837c1ae00b670a916b"
+  },
+  "usda__a-year-of-pumpkin-prices/philadelphia_9-24-2016_9-30-2017.csv": {
+    "sha256": "9fb5725e1fc6b2a9c74a5dc4efb55e0817dddcca160a26a537faae66b88e6ad9",
+    "size": 6277,
+    "xetHash": "4b658bd0ceabbd2ad953c889be1d6208354a5505096b2b0e622f783917667576"
+  },
+  "usda__a-year-of-pumpkin-prices/san-fransisco_9-24-2016_9-30-2017.csv": {
+    "sha256": "e1853c5cd226d63b54cb5d07bf836421a06f9844b7b30657b1c04ca2dae80b73",
+    "size": 18145,
+    "xetHash": "5b9e9eb320f30c4336913f48c244f566cfa2f53ccf77297ea75669d141c1ac51"
+  },
+  "usda__a-year-of-pumpkin-prices/st-louis_9-24-2016_9-30-2017.csv": {
+    "sha256": "e1b917866d3919851a9ca8ed477e13027781c5db95d557a8e3c72d94410fef63",
+    "size": 12618,
+    "xetHash": "38245dcae8b1fe19994c46a5846acbd4d383277ceeb9e5bf91677e0719b576ed"
+  },
+  "usdot__pipeline-accidents/database.csv": {
+    "sha256": "1d4abf457565e2661b70f735c590a793204d59b3537c1995725d376dafc52c76",
+    "size": 908056,
+    "xetHash": "5a7fb47a443ada390a68ed17113d8a51b0624f2599b51fcad64c3219a9c494a9"
+  },
+  "usdpic__execution-database/database.csv": {
+    "sha256": "580adb975129e0efb2318af665585c4735bf3705f6d81418512c14b1e4d108dd",
+    "size": 157451,
+    "xetHash": "6a77c56255d7c5eca0c19abf932f2a78c30767cf563bdfd0b559d87f7b76b39f"
+  },
+  "usgs__earthquake-database/database.csv": {
+    "sha256": "691ff3ab40c1a5c25fb14dd23f92f14c71cd57cb673a5b5b484d4a5fe0866e03",
+    "size": 2397103,
+    "xetHash": "1615b96364a89e7344e1f8f1ef807e0d08086830bc0af3d14399dc21172fd386"
+  },
+  "utathya__smart-city-traffic-patterns/test_BdBKkAj.csv": {
+    "sha256": "f30e9d0d1f8327312af3373221f26bd788f73530e07ad62a6dfae57a205948d4",
+    "size": 413302,
+    "xetHash": "0b08c09e7e438836c2b9afabfab8244f5083f884ea25c0aeba068c922a125ff6"
+  },
+  "utathya__smart-city-traffic-patterns/train_aWnotuB.csv": {
+    "sha256": "9087cc9e6249d80a82f875cbc35a2c71678f1016f52218f8c8bc9f1e3ad21751",
+    "size": 1815392,
+    "xetHash": "89b28de74fbc8afaa6fae91d490f641ae2013792b766207f85e3f657621d1254"
+  },
+  "varunkashyapks__house-data/kc_house_data.csv": {
+    "sha256": "d0875baa0251b21d4bdc9d2ae940a4fe0bb6009824f23dd0e2a5b2bf04557b7e",
+    "size": 2515206,
+    "xetHash": "901248c24c9356aa1f2a30dc2e6d2df43d017381d9fc99edecb8aa8cdbc9849a"
+  },
+  "vedavyasv__usa-housing/USA_Housing.csv": {
+    "sha256": "e82882cdc7e74d4f5ac685f2bffbdb34a0e2fc07c0d5b3a576e0bc9a04af60dd",
+    "size": 726209,
+    "xetHash": "511f7c9ab2826fec25f079e18ecbf04b62159983197e1777cf9caf1d619b3da4"
+  },
+  "vihansp__salary-data/Salary_Data.csv": {
+    "sha256": "fcd097de033ea757809930a6b71df0bb3783f45b72a2d068d988e18305308c2d",
+    "size": 454,
+    "xetHash": "6086635ff8bd8241018b3e5a8e63b3af3d4d39dc9ac50b00af893407007c1e29"
+  },
+  "vikrishnan__boston-house-prices/housing.csv": {
+    "sha256": "baadf72995725d76efe787b664e1f083388c79ba21ef9a7990d87f774184735a",
+    "size": 49082,
+    "xetHash": "acb5ae628f191557720b84e9aff1fbc3cccc9a26a5c6a92deb65615f2e386a2b"
+  },
+  "vikrishnan__iris-dataset/iris.data.csv": {
+    "sha256": "6f608b71a7317216319b4d27b4d9bc84e6abd734eda7872b71a458569e2656c0",
+    "size": 4551,
+    "xetHash": "5d5aea1b3bc53612f4bf715fbd620c732905496e6cf87a3c1c3bf10324b90b06"
+  },
+  "vivekchutke__spam-ham-sms-dataset/sms_spam.csv": {
+    "sha256": "dd275c124899a6e8711d97d9c876ef6df8d3f194b97887c99f80c75872fcd5db",
+    "size": 480877,
+    "xetHash": "6b98b977ec68fc13614ec03e4a82c4c98beb113b3ca52922a878090efd894aaf"
+  },
+  "vmalyi__run-or-walk/dataset.csv": {
+    "sha256": "56ab5e861da22f7b1b4eaefa2d6fdc170f6febc2cf03d5a1883a180dab083271",
+    "size": 7589889,
+    "xetHash": "8b7df151df7b647208e8ee3db49213e7c1d7a2570253e78a5af24a5942824785"
+  },
+  "washingtonpost__police-shootings/database.csv": {
+    "sha256": "09ef93321f8da5e18abb08a7c1250c199bde63800ec2aafade03b080e8a890e2",
+    "size": 196862,
+    "xetHash": "240e158a8d2d7b9e2985e3aeafa7d9833f2a6091ec167b7cd3d2a1c03d36c20c"
+  },
+  "wduckett__moneyball-mlb-stats-19622012/baseball.csv": {
+    "sha256": "3741fc65a8bf1acbf022d872319e459127d89e6f42efdf0a586338729f0e724f",
+    "size": 67157,
+    "xetHash": "fdacc4c3a1d759d4f9ce6a2ae12466cc36133e1fdadd925286955775d552a953"
+  },
+  "wenruliu__adult-income-dataset/adult.csv": {
+    "sha256": "1f13ee2bf9d7c66098429281ab91fa1b51cbabd3b805cc365b3c6b44491ea2c0",
+    "size": 5326368,
+    "xetHash": "367bb40bed898094a3e3b61d78c13637762d7d3581fff6d57b20f315f663e6de"
+  },
+  "wogus934__google-stock/Google_Stock_Price_Train.csv": {
+    "sha256": "6754fc0154e4bf37b52aa2de66cab414945c613db612880539ea4d3bb28558e9",
+    "size": 57521,
+    "xetHash": "02610978074fbd7691daec9a2df0571096e6f9c5a2decc7aac0246f571f440fe"
+  },
+  "wsj__college-salaries/degrees-that-pay-back.csv": {
+    "sha256": "cbaff44316474cf14f4f4fe6671cf15fb6421dc8ff2e01228cce62ee97b06c1f",
+    "size": 5179,
+    "xetHash": "f244d4fb499334604f75f115eaf96faafc6f3adb4a81a14e2518bdef54cc85a0"
+  },
+  "wsj__college-salaries/salaries-by-college-type.csv": {
+    "sha256": "9e0d44b8af78b10bd3e10589cbf8e5de1314f882e445cd7e4ea58754bfefdb86",
+    "size": 31434,
+    "xetHash": "e133fbd6e86a96c887d73a52f281b4bb164ef337e32647a90fb55c741930caf9"
+  },
+  "wsj__college-salaries/salaries-by-region.csv": {
+    "sha256": "d71987aad300c7a225db7bdb56a1c026150656878d2c63287e16a582ee49029a",
+    "size": 37609,
+    "xetHash": "e83d2aa1c374194a4e9e1cc24b9b5fe776455bd2af60e99c0abdfab733b1d4aa"
+  },
+  "yasiradnan__crime-classifcication/Crime1.csv": {
+    "sha256": "9a7ceb3bc34f79ea7c3e2f8a4ce1336c28d0cbda08742c01013bd7b17ea1bab3",
+    "size": 107979,
+    "xetHash": "ae77c3cad710d93cac35afd6d4c8921ebe86f068f81c27471d5c3b9009847b67"
+  },
+  "yatishbn__uci-turkiye-student-evaluation-data-set/turkiye-student-evaluation_generic.csv": {
+    "sha256": "e5c4bf0f98af39adbc0bd23ddbc7ab1d5ffbcf028e7540a464ff6d725cb5f2eb",
+    "size": 391968,
+    "xetHash": "e6ca49344bc0671d96a5847da48208e36cf870c7a617c24a04b7c1a0b33cfec6"
+  },
+  "yuqing01__breast-cancer/breast-cancer.csv": {
+    "sha256": "1425d9affa78ba8e53afc81d0ef8a19069ee10c4b21fe89b3cf514071b12ee33",
+    "size": 125204,
+    "xetHash": "54cb2157970c379f2f0da7b59e4198b083898903f24ff1f32af77c3c7c8901ad"
+  },
+  "zed9941__top-500-indian-cities/cities_r2.csv": {
+    "sha256": "9f40665bfcba9cddb35252f2d8a7223edb81fea517e884b9d55c095fc709edf4",
+    "size": 75089,
+    "xetHash": "c980cbaeddbfc16c3aae442093db9ae25a4a7c19430e4fe704fbb4716caf512a"
+  },
+  "zhangjuefei__birds-bones-and-living-habits/bird.csv": {
+    "sha256": "9d029ba23d2eb3e278d6ae823cbc9f3bdaa1b3c45fe0ec9bb93562d44a5ec0b6",
+    "size": 25520,
+    "xetHash": "133020a396b3f29e02a370c2d4a73aececb32310cde8388d3ef83a8c07e6246d"
+  },
+  "zhaoyingzhu__heartcsv/Heart.csv": {
+    "sha256": "8d2f18114152427beb57b7a4df4ab71fd41c010136fdaeaf6f168770f865b368",
+    "size": 19925,
+    "xetHash": "2374a712646fa5071352a685d59df1cb269cb519ed703f6aa9724f45f7d76ff6"
+  },
+  "zhijinzhai__loandata/Loan payments data.csv": {
+    "sha256": "3f8dfc1510d1fb8570ec7f71b9aa07314f65d72c6015e7d6687574c22ce79175",
+    "size": 44417,
+    "xetHash": "5d6a2a598c750944bb0cdb5e4f472b6963a2afef863a76a21465fc9af9ec6d8a"
+  },
+  "zusmani__pakistanintellectualcapitalcs/Pakistan Intellectual Capital - Computer Science - Ver 1.csv": {
+    "sha256": "ab748a072dfb9e9a7e14298f3061509535e5a4e4ebab2086c4043f32744f0d2a",
+    "size": 332805,
+    "xetHash": "a7d81b64032165ab93dc946172e11b9ccaa571ad3118d536fa5e63af418c4a6b"
+  },
+  "zusmani__the-holy-quran/English.csv": {
+    "sha256": "93e12064d16127e5a5664e6cadd4d5791df6e0cae5bcfcc79803b0f7c47a21bc",
+    "size": 1026043,
+    "xetHash": "ce77e58be1e7ddc670d9a8f6f6620a794db5dd23e07e4898c458314579384746"
+  },
+  "zusmani__the-holy-quran/en.yusufali.csv": {
+    "sha256": "afcbd51c8d5b3429f1bd39ced7a6aedd2309d3fc415a28e70176f4663f9f2f33",
+    "size": 959319,
+    "xetHash": "0097ca880ba2cdc84a7b40d795ee9ef742b8f6adf20e384d628df52a49856fd5"
+  },
+  "zusmani__uberdrives/My Uber Drives - 2016.csv": {
+    "sha256": "e706c2de5c2b014bc8c495b1343baedcb170c9d997eafc042647d93e33356404",
+    "size": 86369,
+    "xetHash": "245e52c27bbf2db5ed5a9d683f47bd5b374fe3792fa91e01eae1e7d482a5a346"
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 2.csv": {
+    "sha256": "4cff8c4f75ae779f89b260d6d52544bb3bc3071d1f806059e62a8070b51d4af4",
+    "size": 125085,
+    "xetHash": "8527a6c281c20e3ff56fb23bfb519227846526c6a6e54bd566b895bc754a1c59"
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 3.csv": {
+    "sha256": "9546280bae6838fb14d1fed22b263356cf8882536983ea5a51e2358d053a3944",
+    "size": 138737,
+    "xetHash": "cb63594e798b5d15791a5487e72e3bfc20aae4bafceaf50fbe6063506fb1b83e"
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 4.csv": {
+    "sha256": "fdab692949c116e142a2a73da3ba4e0407a39deff329d1f7871fce8789211050",
+    "size": 138796,
+    "xetHash": "73106466f69c9bbac0d62ac86d5f7232941b47a13f4512fb306c1ed1bd6fbc66"
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset Ver 5.csv": {
+    "sha256": "577414219c9278b60437e4560f56a38fd84397ea3b24b8b19e12989252976870",
+    "size": 140270,
+    "xetHash": "88ff70b330849c41f45854a1d002bbfb50c52133f2b6dc0b08d9b772cb4a0d87"
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass Shootings Dataset.csv": {
+    "sha256": "669a067d34369d1a2aedb7ab824571557c548024b58e7db6bcdd8ebf174e08aa",
+    "size": 152315,
+    "xetHash": "f35ea0dcb9f5d392a012558ebc3c817c993bc06c64a31ed9f750773eb27ff3d2"
+  },
+  "zusmani__us-mass-shootings-last-50-years/Mass shooting data.csv": {
+    "sha256": "375463553df328de0d8daf2c9621a81efff00aef2a5e229a07e48de9cadf53d8",
+    "size": 155732,
+    "xetHash": "ef532523f4415d87e7ce5ebf38777b9460282b7907e65427fb7ed76efb127949"
+  },
+  "zusmani__us-mass-shootings-last-50-years/US Mass Shootings May 24 2022.csv": {
+    "sha256": "b042ecaabf253db170c4b51e2f730eeafee3c0d00d3d098cb5a3af5981f34412",
+    "size": 158471,
+    "xetHash": "1c69840a0015ef9f90ea0b4cb5ff1d064ec0af1be148037e5ef257bfc7de86d1"
+  },
+  "zygmunt__goodbooks-10k/books.csv": {
+    "sha256": "04ca365d0d36bb9fccb5eb1e534111b889afd77b6367c686735206ea83432d94",
+    "size": 3296741,
+    "xetHash": "2090709d2d537e98ae5fee20fa507072096fa6e151d65c167de0e56b8d6ce657"
+  }
+}

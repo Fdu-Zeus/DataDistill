@@ -1,0 +1,12 @@
+{
+ "phase": "running",
+ "at": "2026-12-17T12:34:49+00:00",
+ "beijing": "2026-12-17T20:34:49+08:00",
+ "remaining": 5950.435018539429,
+ "pid": 1871838,
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "script": "package_r2.py",
+ "args": [
+  "final"
+ ]
+}

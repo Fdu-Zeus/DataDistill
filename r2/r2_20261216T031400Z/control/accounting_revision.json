@@ -1,0 +1,26 @@
+{
+ "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+ "at": 1797401649.8484445,
+ "scope": "postprocessing only",
+ "before": "76c14bc3232202c106779ee29030203c4e8660ada7be4e536e1ec14228d15fdf",
+ "after": "eef5beb34b37d897f7cc6b3ec7fbe4ba5be642271d523bbea05ae073ce80bfcd",
+ "evidence": {
+  "wall_s": 7926.832275629044,
+  "gpu_hours_upper": 17.615182834731208,
+  "device_seconds": [
+   879.7829990386963,
+   6648.62980389595,
+   6648.62980389595,
+   1254.3204832077026,
+   1254.3204832077026,
+   1254.3204832077026,
+   7884.137193918228,
+   7884.137193918228
+  ],
+  "role_gpu_h": 9.363410678969489,
+  "incomplete_windows": 0,
+  "failed_windows": 0,
+  "dual_wall_s": 6648.62980389595
+ },
+ "reason": "Determine duration from the confirmed two-teacher handoff and first watchdog exit. No changes to original events or formal scripts."
+}

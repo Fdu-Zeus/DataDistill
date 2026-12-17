@@ -1,0 +1,336 @@
+{
+  "receipt": {
+    "plan": "8180205eca92b34e877c53fbd9b3bd874f05245ef54c3feab8e9c387817fb567",
+    "sha256": "03b938f7f43dafaf644f3f16cb8d5e12230dfc8d9067d81ceb748e2ec81d4315",
+    "archive": "r2_20261216T031400Z_final.zip",
+    "checked": 1103,
+    "time": 1797511077.791687
+  },
+  "run": "r2_20261216T031400Z",
+  "independently_checked_files": 1103,
+  "start": "2026-12-16T11:14:00+08:00",
+  "delivered": "2026-12-17T20:37:57+08:00",
+  "deadline": "2026-12-17T22:14:00+08:00",
+  "elapsed_hours": 33.39938657972548,
+  "upper_bound_reserved_gpu_hours": 267.19509263780384,
+  "remaining_minutes": 96.03680521647135,
+  "role_device_hours": 187.39593955715497,
+  "paid_api_usd": 0,
+  "lease_extension_s": 0,
+  "diagnostic": {
+    "chosen": 0,
+    "available_minutes": 19.109348289171855,
+    "minimum_minutes": 43.60454457447498
+  },
+  "panels": {
+    "test": {
+      "B0": {
+        "positions": 85,
+        "correct": 23,
+        "environment": [],
+        "model_fail": 62
+      },
+      "B1": {
+        "positions": 85,
+        "correct": 32,
+        "environment": [],
+        "model_fail": 53
+      },
+      "A1": {
+        "positions": 85,
+        "correct": 4,
+        "environment": [],
+        "model_fail": 81
+      },
+      "A2": {
+        "positions": 85,
+        "correct": 39,
+        "environment": [
+          "0001_912_1912867_qa_5"
+        ],
+        "model_fail": 45
+      },
+      "T0": {
+        "positions": 85,
+        "correct": 63,
+        "environment": [
+          "0000_324_324293_qa_2",
+          "0000_407_407872_qa_4"
+        ],
+        "model_fail": 20
+      }
+    },
+    "dev": {
+      "B0": {
+        "positions": 38,
+        "correct": 6,
+        "environment": [],
+        "model_fail": 32
+      },
+      "B1": {
+        "positions": 38,
+        "correct": 12,
+        "environment": [],
+        "model_fail": 26
+      },
+      "A1": {
+        "positions": 38,
+        "correct": 3,
+        "environment": [],
+        "model_fail": 35
+      },
+      "A2": {
+        "positions": 38,
+        "correct": 9,
+        "environment": [],
+        "model_fail": 29
+      },
+      "T0": {
+        "positions": 38,
+        "correct": 14,
+        "environment": [],
+        "model_fail": 24
+      }
+    }
+  },
+  "four": {
+    "n": 84,
+    "clusters": 52,
+    "correct": {
+      "B0": 23,
+      "B1": 32,
+      "A1": 4,
+      "A2": 39
+    },
+    "paired": {
+      "A2-B0": {
+        "win": 19,
+        "loss": 3,
+        "both": 20,
+        "neither": 42,
+        "delta_pp": 19.047619047619047,
+        "ci95_pp": [
+          8.24,
+          30.26
+        ]
+      },
+      "A2-B1": {
+        "win": 12,
+        "loss": 5,
+        "both": 27,
+        "neither": 40,
+        "delta_pp": 8.333333333333334,
+        "ci95_pp": [
+          -1.19,
+          18.82
+        ]
+      },
+      "A2-A1": {
+        "win": 35,
+        "loss": 0,
+        "both": 4,
+        "neither": 45,
+        "delta_pp": 41.666666666666664,
+        "ci95_pp": [
+          27.63,
+          55.7
+        ]
+      }
+    }
+  },
+  "five": {
+    "n": 82,
+    "clusters": 50,
+    "correct": {
+      "B0": 22,
+      "B1": 30,
+      "A1": 4,
+      "A2": 37,
+      "T0": 63
+    },
+    "paired": {
+      "A2-B0": {
+        "win": 18,
+        "loss": 3,
+        "both": 19,
+        "neither": 42,
+        "delta_pp": 18.29268292682927,
+        "ci95_pp": [
+          6.85,
+          29.87
+        ]
+      },
+      "A2-B1": {
+        "win": 12,
+        "loss": 5,
+        "both": 25,
+        "neither": 40,
+        "delta_pp": 8.536585365853659,
+        "ci95_pp": [
+          -1.28,
+          20.0
+        ]
+      },
+      "A2-A1": {
+        "win": 33,
+        "loss": 0,
+        "both": 4,
+        "neither": 45,
+        "delta_pp": 40.24390243902439,
+        "ci95_pp": [
+          26.25,
+          54.55
+        ]
+      },
+      "A2-T0": {
+        "win": 2,
+        "loss": 28,
+        "both": 35,
+        "neither": 17,
+        "delta_pp": -31.70731707317073,
+        "ci95_pp": [
+          -44.09,
+          -19.72
+        ]
+      },
+      "B1-T0": {
+        "win": 1,
+        "loss": 34,
+        "both": 29,
+        "neither": 18,
+        "delta_pp": -40.24390243902439,
+        "ci95_pp": [
+          -52.7,
+          -29.33
+        ]
+      },
+      "A1-T0": {
+        "win": 0,
+        "loss": 59,
+        "both": 4,
+        "neither": 19,
+        "delta_pp": -71.95121951219512,
+        "ci95_pp": [
+          -83.08,
+          -60.24
+        ]
+      }
+    }
+  },
+  "cross": {
+    "n": 79,
+    "clusters": 51,
+    "correct": {
+      "B0": 21,
+      "B1": 30,
+      "A1": 4,
+      "A2": 36,
+      "R1_B0": 21,
+      "R1_B1": 31,
+      "R1_A1": 25,
+      "R1_A2": 31
+    },
+    "paired": {
+      "B0-R1_B0": {
+        "win": 0,
+        "loss": 0,
+        "both": 21,
+        "neither": 58,
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "B1-R1_B1": {
+        "win": 8,
+        "loss": 9,
+        "both": 22,
+        "neither": 40,
+        "delta_pp": -1.2658227848101267,
+        "ci95_pp": [
+          -11.6,
+          7.69
+        ]
+      },
+      "A1-R1_A1": {
+        "win": 0,
+        "loss": 21,
+        "both": 4,
+        "neither": 54,
+        "delta_pp": -26.582278481012658,
+        "ci95_pp": [
+          -37.04,
+          -15.79
+        ]
+      },
+      "A2-R1_A2": {
+        "win": 8,
+        "loss": 3,
+        "both": 28,
+        "neither": 40,
+        "delta_pp": 6.329113924050633,
+        "ci95_pp": [
+          -3.53,
+          15.19
+        ]
+      }
+    }
+  },
+  "gap_closure_pct": {
+    "B1": 19.51219512195122,
+    "A1": -43.90243902439025,
+    "A2": 36.58536585365854
+  },
+  "training": {
+    "B1": {
+      "R2": {
+        "candidates": 656,
+        "effective": 442,
+        "updates": 224,
+        "tokens": 172730,
+        "weighted_mean_loss": 0.20592536081301743
+      },
+      "cumulative": {
+        "candidates": 720,
+        "effective": 481,
+        "updates": 244,
+        "tokens": 187375,
+        "weighted_mean_loss": 0.21018141702215143
+      }
+    },
+    "A1": {
+      "R2": {
+        "candidates": 656,
+        "effective": 654,
+        "updates": 328,
+        "tokens": 43766,
+        "weighted_mean_loss": 0.07532675639486379
+      },
+      "cumulative": {
+        "candidates": 720,
+        "effective": 715,
+        "updates": 359,
+        "tokens": 47927,
+        "weighted_mean_loss": 0.07671158122858658
+      }
+    },
+    "A2": {
+      "R2": {
+        "candidates": 656,
+        "effective": 650,
+        "updates": 325,
+        "tokens": 661603,
+        "weighted_mean_loss": 0.14676230336080978
+      },
+      "cumulative": {
+        "candidates": 720,
+        "effective": 710,
+        "updates": 355,
+        "tokens": 715697,
+        "weighted_mean_loss": 0.148927780108861
+      }
+    }
+  },
+  "verified": true
+}

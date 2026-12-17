@@ -1,0 +1,40 @@
+Using Python 3.11.9 environment at: .runtime
+Checked 76 packages in 2ms
+All installed packages are compatible
+[HAMI-core Msg(1463456:140700524532288:libvgpu.c:837)]: Initializing.....
+{
+  "sha": "89c004d654083c4df565d0bb6200c5a31dcf4d60",
+  "version": "1.21.0.dev0",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "nccl": [
+    2,
+    27,
+    3
+  ],
+  "transformers": "5.8.1",
+  "accelerate": "1.13.0",
+  "defaults": {
+    "beta": 1.0,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "max_tool_calling_iterations": null
+  },
+  "A1": {
+    "valid": 2,
+    "loss": 7.168708801269531,
+    "ref": 7.1687086105055435,
+    "error": 1.9076398771744607e-07,
+    "masked_invariant": true
+  },
+  "A2": {
+    "valid": 4,
+    "loss": 6.964663982391357,
+    "ref": 6.964664259297185,
+    "error": 2.7690582715678147e-07,
+    "masked_invariant": true
+  },
+  "scope": "CPU, supplied masks only, no live rollout"
+}
+[HAMI-core Msg(1463456:140700524532288:multiprocess_memory_limit.c:459)]: Calling exit handler 1463456

@@ -1,0 +1,44 @@
+{"group": "B1", "at": 1797391913.2404106, "mode": "demo", "seconds": 63.10719037055969, "first": 1}
+{"group": "B1", "at": 1797391920.0700114, "mode": "demo", "seconds": 62.20609259605408, "first": 6}
+{"group": "B1", "at": 1797398661.2754076, "mode": "train", "seconds": 111.46837544441223, "cursor": 64, "step": 20}
+{"group": "A1", "at": 1797399967.6581035, "mode": "train", "seconds": 153.0934238433838, "cursor": 64, "step": 31}
+{"group": "A2", "at": 1797405121.4162652, "mode": "train", "seconds": 172.63364100456238, "cursor": 64, "step": 30}
+{"group": "B1", "at": 1797411475.8156838, "mode": "demo", "seconds": 61.78341197967529, "first": 6}
+{"group": "B1", "at": 1797411483.7524395, "mode": "demo", "seconds": 61.45848846435547, "first": 1}
+{"group": "B1", "at": 1797418038.5198724, "mode": "train", "seconds": 83.61490821838379, "cursor": 192, "step": 62}
+{"group": "A1", "at": 1797419417.7102396, "mode": "train", "seconds": 156.7085726261139, "cursor": 192, "step": 95}
+{"group": "A2", "at": 1797424340.876461, "mode": "train", "seconds": 173.65977430343628, "cursor": 192, "step": 94}
+{"group": "B1", "at": 1797431017.7104468, "mode": "demo", "seconds": 69.83388590812683, "first": 6}
+{"group": "B1", "at": 1797431017.737722, "mode": "demo", "seconds": 69.86089897155762, "first": 1}
+{"group": "B1", "at": 1797437981.7285385, "mode": "train", "seconds": 93.70578217506409, "cursor": 320, "step": 107}
+{"group": "A1", "at": 1797439500.5874248, "mode": "train", "seconds": 148.53929162025452, "cursor": 320, "step": 159}
+{"group": "A2", "at": 1797444738.6484978, "mode": "train", "seconds": 153.31839036941528, "cursor": 320, "step": 156}
+{"group": "B1", "at": 1797450994.2627363, "mode": "demo", "seconds": 67.26178121566772, "first": 6}
+{"group": "B1", "at": 1797450999.387866, "mode": "demo", "seconds": 62.13374900817871, "first": 1}
+{"group": "B1", "at": 1797454230.2938612, "mode": "train", "seconds": 107.58097338676453, "cursor": 448, "step": 153}
+{"group": "A1", "at": 1797454694.5565808, "mode": "train", "seconds": 139.05839276313782, "cursor": 448, "step": 223}
+{"group": "A2", "at": 1797457288.990653, "mode": "train", "seconds": 161.86267685890198, "cursor": 448, "step": 220}
+{"group": "B1", "at": 1797460231.4126782, "mode": "demo", "seconds": 68.33984684944153, "first": 1}
+{"group": "B1", "at": 1797460236.3512418, "mode": "demo", "seconds": 64.46921110153198, "first": 6}
+{"group": "B1", "at": 1797463793.546424, "mode": "train", "seconds": 74.90219449996948, "cursor": 512, "step": 174}
+{"group": "A1", "at": 1797464397.3301144, "mode": "train", "seconds": 151.3448028564453, "cursor": 512, "step": 255}
+{"group": "A2", "at": 1797466810.8569982, "mode": "train", "seconds": 162.14740443229675, "cursor": 512, "step": 252}
+{"group": "B1", "at": 1797470055.410171, "mode": "demo", "seconds": 65.20463132858276, "first": 6}
+{"group": "B1", "at": 1797470055.531486, "mode": "demo", "seconds": 72.04771375656128, "first": 1}
+{"group": "B1", "at": 1797472974.8193512, "mode": "train", "seconds": 129.66429996490479, "cursor": 576, "step": 195}
+{"group": "A1", "at": 1797473555.0968206, "mode": "train", "seconds": 138.21592378616333, "cursor": 576, "step": 287}
+{"group": "A2", "at": 1797476098.5753813, "mode": "train", "seconds": 149.7464292049408, "cursor": 576, "step": 283}
+{"group": "B1", "at": 1797478854.662113, "mode": "demo", "seconds": 77.37337112426758, "first": 1}
+{"group": "B1", "at": 1797478856.85529, "mode": "demo", "seconds": 70.81739902496338, "first": 6}
+{"group": "B1", "at": 1797482278.4298987, "mode": "train", "seconds": 86.80403089523315, "cursor": 640, "step": 216}
+{"group": "A1", "at": 1797483031.5118678, "mode": "train", "seconds": 153.8619248867035, "cursor": 640, "step": 319}
+{"group": "A2", "at": 1797485556.2876718, "mode": "train", "seconds": 147.27817010879517, "cursor": 640, "step": 315}
+{"group": "B1", "at": 1797488822.3211224, "mode": "demo", "seconds": 64.56230044364929, "first": 6}
+{"group": "B1", "at": 1797488825.033434, "mode": "demo", "seconds": 64.23115396499634, "first": 1}
+{"group": "B1", "at": 1797489835.8687792, "mode": "train", "seconds": 77.06305861473083, "cursor": 704, "step": 238}
+{"group": "A1", "at": 1797490114.7350235, "mode": "train", "seconds": 158.9660255908966, "cursor": 704, "step": 351}
+{"group": "A2", "at": 1797490823.2639236, "mode": "train", "seconds": 137.78577995300293, "cursor": 704, "step": 347}
+{"group": "B0", "at": 1797491771.6500185, "mode": "eval", "seconds": 16.32659912109375}
+{"group": "B1", "at": 1797498903.6420052, "mode": "eval", "seconds": 78.88835263252258}
+{"group": "A1", "at": 1797503061.2201848, "mode": "eval", "seconds": 103.24852585792542}
+{"group": "A2", "at": 1797506234.2998106, "mode": "eval", "seconds": 113.72979307174683}

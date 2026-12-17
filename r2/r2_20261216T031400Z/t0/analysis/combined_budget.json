@@ -1,0 +1,30 @@
+{
+ "asof_utc": "2026-12-17T12:36:06+00:00",
+ "asof_bj": "2026-12-17T20:36:06+08:00",
+ "deadline_bj": "2026-12-17T22:14:00+08:00",
+ "start_bj": "2026-12-16T11:14:00+08:00",
+ "elapsed_h": 33.368558268878196,
+ "remaining_h": 1.631441731121805,
+ "reserved_upper_h": 266.94846615102557,
+ "reserved_limit_h": 280,
+ "base_device_h_including_original_probe": 178.31401628163127,
+ "teacher_including_load_probe_and_verification_h": 9.081923275523716,
+ "device_h_by_model_role": 187.39593955715497,
+ "teacher_device_seconds": [
+  0.0,
+  8331.380319833755,
+  8331.380319833755,
+  0.0,
+  0.0,
+  0.0,
+  8016.0815761089325,
+  8016.0815761089325
+ ],
+ "student_controller_end_bj": "2026-12-17T20:34:41+08:00",
+ "t0_end_bj": "2026-12-17T17:35:51+08:00",
+ "probe_baseline": 91.27504539489746,
+ "probe_parallel": 81.00684857368469,
+ "test_parallel_effective": 1.9419356623320525,
+ "paid_api_usd": 0,
+ "lease_extension_s": 0
+}

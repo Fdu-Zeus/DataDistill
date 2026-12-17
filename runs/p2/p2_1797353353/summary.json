@@ -1,0 +1,64 @@
+{
+  "run": "p2_1797353353",
+  "ids": [
+    "0001_170_1170198_qa_3",
+    "0001_243_1243037_qa_1",
+    "0001_354_1354131_qa_1"
+  ],
+  "cap": 1280,
+  "turns": 10,
+  "time_s": 944.3570501804352,
+  "load_and_verify_s": 126.43841985240579,
+  "checkpoint": {
+    "path": "/opt/dataagent-opd/checkpoints/smoke_p2_1797353353/state.pt",
+    "bytes": 22582325726,
+    "seconds": 46.934165485203266,
+    "step": 1,
+    "restore_validate_s": 181.7214536704123,
+    "rng_match": true,
+    "moments_match": true,
+    "actor_match": true,
+    "master_match": true,
+    "fresh_process": true
+  },
+  "student_before": "5d8ee78c163e0188d55e4a8f9b6b74a41d5963509f57ac771afd57f94c10197e",
+  "student_after": "5435bfbef1e14588e769561b3b4e9543223259095b36634e37305cfc0f7e0183",
+  "teacher_before": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+  "teacher_after": "a7265fcc5e1ead8aaa15e89713a940919abf8e80674eef1d57ed3578d5f10a4e",
+  "a2_step_s": 24.636652693152428,
+  "b1_step_s": 16.382632464170456,
+  "a2_valid": 409,
+  "eval_seconds": [
+    8.261474587023258
+  ],
+  "teacher_seconds": [
+    82.05267553776503,
+    46.190824810415506
+  ],
+  "student_seconds": [
+    11.42652577906847,
+    9.691142871975899
+  ],
+  "teacher_successes": 2,
+  "peak_mib": [
+    12244.7,
+    8891.2,
+    8879.2,
+    9700.0,
+    5141.6,
+    5238.9,
+    5271.3,
+    5302.9
+  ],
+  "reserved_mib": [
+    16754.0,
+    9132.0,
+    9054.0,
+    9702.0,
+    5154.0,
+    5256.0,
+    5272.0,
+    5304.0
+  ],
+  "host_max_rss_mib": 23474.47265625
+}
