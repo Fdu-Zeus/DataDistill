@@ -107,7 +107,7 @@ def figure(assigned, n5, n8, scores, rounds, contrast):
     parts = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="1088" height="530" viewBox="0 0 1088 530" '
         'role="img" aria-labelledby="title desc">',
-        '<title id="title">DataAgent-OPD test results</title>',
+        '<title id="title">DataDistill test results</title>',
         f'<desc id="desc">R2 accuracy on {n5} common tasks. {summary}. '
         f'Correct answers on {n8} tasks shared across both rounds. {changes}.</desc>',
         '<rect x="1" y="1" width="1086" height="528" rx="18" fill="#FFFFFF" stroke="#D1DDE6" stroke-width="2"/>',

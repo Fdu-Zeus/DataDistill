@@ -1,4 +1,4 @@
-# DataAgent-OPD
+# DataDistill
 
 **一个数据分析 Agent，应该只在第一轮向教师学习，还是在执行 Python、读到反馈、修正代码之后继续学习？**
 

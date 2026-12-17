@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1088" height="530" viewBox="0 0 1088 530" role="img" aria-labelledby="title desc">
-<title id="title">DataAgent-OPD test results</title>
+<title id="title">DataDistill test results</title>
 <desc id="desc">R2 accuracy on 82 common tasks. T0 63/82, B0 22/82, B1 30/82, A1 4/82, A2 37/82. Correct answers on 79 tasks shared across both rounds. B0 21 to 21, B1 31 to 30, A1 25 to 4, A2 31 to 36.</desc>
 <rect x="1" y="1" width="1086" height="528" rx="18" fill="#FFFFFF" stroke="#D1DDE6" stroke-width="2"/>
 <g font-family="Arial, Helvetica, sans-serif">

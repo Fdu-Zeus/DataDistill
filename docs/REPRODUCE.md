@@ -5,8 +5,8 @@
 在有仓库读权限的电脑上克隆项目。以下命令在 Python 3.11 下验证过，无需 GPU、模型、原始题表、网络请求或第三方 Python 依赖。
 
 ```bash
-git clone https://github.com/Fdu-Zeus/DataAgent-OPD.git
-cd DataAgent-OPD
+git clone https://github.com/Fdu-Zeus/DataDistill.git
+cd DataDistill
 python -I -B tools/verify.py
 ```
 
